@@ -1,0 +1,1 @@
+Here are the original libreoffice format documents, which were exported to PDF to be commonly available format on website. These, yet, here, are the originals and some of the formatting might have been lost.
