@@ -1,4 +1,7 @@
 # LaegnaPDFSources  
+
+You can start with [Interactive Introduction to Laegna](https://laegna-cosmos-unfolded.lovable.app/), based on this repository to organize the context, and others such as [laGEOsis18](https://github.com/tambetvali/laGEOsis/tree/main/laGEOsis18) for detailed map of it's particular areas, such as ball and number mapping which is heavily discussed.
+
 A Primary Source Archive of Early Conceptual Texts
 
 This repository preserves the earliest written materials of a larger philosophical and analytical framework known as **Laegna** and **SpiReason**. These documents were created before the system was formalized into structured models, diagrams, and computational tools. They represent the first attempts to describe recurring patterns in human behavior, belief systems, perception, causality, and transformation.
