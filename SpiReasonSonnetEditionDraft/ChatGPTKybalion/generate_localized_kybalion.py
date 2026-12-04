@@ -3,7 +3,10 @@ from __future__ import annotations
 import base64
 import gc
 import html
+import json
+import os
 import re
+import subprocess
 import sys
 from pathlib import Path
 
@@ -42,6 +45,7 @@ LOCALes = [
         "term_modern_reading": "Nüüdisaja käsitlus ja matemaatika",
         "term_example": "Nüüdisaja näide ja matemaatika",
         "term_posetion": "Posetsioon",
+        "formula_information": r"\text{E tingimustes M-i kaudu taastatav teave }x\text{-i kohta}.",
         "book_label": "RAAMAT 3",
         "tag": "HERMETISM • LAEGNA",
         "display_title": "Kybalion",
@@ -68,7 +72,8 @@ LOCALes = [
         "term_modern": "Современное пояснение",
         "term_modern_reading": "Современное прочтение и математика",
         "term_example": "Современный пример и математика",
-        "term_posetion": "Позитивность",
+        "term_posetion": "Посетион",
+        "formula_information": r"\text{информация о }x\text{, восстанавливаемая через }M\text{ при }E.",
         "book_label": "КНИГА 3",
         "tag": "ГЕРМЕТИЗМ • LAEGNA",
         "display_title": "Кибалион",
@@ -96,6 +101,7 @@ LOCALes = [
         "term_modern_reading": "Modern läsning och matematik",
         "term_example": "Modernt exempel och matematik",
         "term_posetion": "Posetion",
+        "formula_information": r"\text{information om }x\text{ som kan återvinnas genom }M\text{ under }E.",
         "book_label": "BOK 3",
         "tag": "HERMETISK TRADITION • LAEGNA",
         "display_title": "Kybalion",
@@ -113,12 +119,39 @@ LOCALes = [
 ]
 
 INLINE = re.compile(
-    r"`[^`\n]*`|\$[^$\n]+\$|https?://[^\s<>\])]+|<https?://[^>]+>"
+    r"`[^`\n]*`|\\\(.*?\\\)|\\\[.*?\\\]|\$[^$\n]+\$|https?://[^\s<>\])]+|<https?://[^>]+>"
 )
+PUNCTUATION = re.compile(r"[—–“”‘’…]")
 SENTENCE = re.compile(r"(?<=[.!?])\s+(?=[A-Z0-9“\"‘])")
 HEADING = re.compile(r"^(\s*#{1,6}\s+)(.*)$")
 QUOTE = re.compile(r"^(\s*>\s*)(.*)$")
 LIST = re.compile(r"^(\s*(?:[-*+]\s+|\d+[.)]\s+))(.*)$")
+FORMULA_INFORMATION = (
+    r"\text{the information about }x\text{ recoverable through }"
+    r"M\text{ under }E."
+)
+MATHJAX_SCRIPT = r"""
+const {mathjax}=require('mathjax-full/js/mathjax.js');
+const {TeX}=require('mathjax-full/js/input/tex.js');
+const {SVG}=require('mathjax-full/js/output/svg.js');
+const {liteAdaptor}=require('mathjax-full/js/adaptors/liteAdaptor.js');
+const {RegisterHTMLHandler}=require('mathjax-full/js/handlers/html.js');
+const adaptor=liteAdaptor();
+RegisterHTMLHandler(adaptor);
+const mathDoc=mathjax.document('', {
+  InputJax:new TeX({packages:['base','ams']}),
+  OutputJax:new SVG({fontCache:'none'})
+});
+const inputs=JSON.parse(require('fs').readFileSync(0,'utf8'));
+const outputs=inputs.map(({tex,display}) => {
+  const rendered=adaptor.outerHTML(mathDoc.convert(tex,{display}));
+  if (rendered.includes('mjx-merror')) throw Error('MathJax failed to parse: '+tex);
+  const match=rendered.match(/<svg\b[\s\S]*?<\/svg>/);
+  if (!match) throw Error('MathJax returned no SVG for: '+tex);
+  return match[0];
+});
+process.stdout.write(JSON.stringify(outputs));
+"""
 
 
 def split_text(text: str, limit: int = 550) -> list[str]:
@@ -178,7 +211,8 @@ def translate_markdown(text: str, locale: dict) -> str:
             protected[token] = match.group(0)
             return token
 
-        chunks = split_text(INLINE.sub(mask, value))
+        value = PUNCTUATION.sub(mask, INLINE.sub(mask, value))
+        chunks = split_text(value)
         start = sum(len(task["chunks"]) for task in tasks)
         tasks.append({"chunks": chunks, "start": start, "protected": protected})
         return task_id
@@ -296,6 +330,8 @@ def translate_markdown(text: str, locale: dict) -> str:
         )
         for token, original in task["protected"].items():
             value = value.replace(token, original)
+        if "\u2047" in value:
+            raise RuntimeError("Translation emitted an unrecognized punctuation marker")
         value = re.sub(r"\]\s+\(", "](", value)
         results.append(value)
 
@@ -316,8 +352,54 @@ def translate_markdown(text: str, locale: dict) -> str:
     return "\n".join(output)
 
 
+def typeset_math(html_body: str) -> str:
+    soup = BeautifulSoup(html_body, "html.parser")
+    nodes = soup.select("span.math, div.math")
+    if not nodes:
+        return str(soup)
+    formulas = []
+    for node in nodes:
+        source = node.get_text().strip()
+        display = node.name == "div"
+        if display and source.startswith("$$") and source.endswith("$$"):
+            source = source[2:-2].strip()
+        elif source.startswith(r"\(") and source.endswith(r"\)"):
+            source = source[2:-2]
+        elif source.startswith("$") and source.endswith("$"):
+            source = source[1:-1]
+        formulas.append({"tex": source, "display": display})
+    result = subprocess.run(
+        ["node", "-e", MATHJAX_SCRIPT],
+        input=json.dumps(formulas),
+        text=True,
+        capture_output=True,
+        check=True,
+        env={
+            **os.environ,
+            "NODE_PATH": "/tmp/laegna-mathjax/node_modules",
+        },
+    )
+    svgs = json.loads(result.stdout)
+    for node, formula, svg in zip(nodes, formulas, svgs, strict=True):
+        image = soup.new_tag(
+            "img",
+            attrs={
+                "class": "math-svg",
+                "alt": formula["tex"],
+                "src": "data:image/svg+xml;base64,"
+                + base64.b64encode(svg.encode("utf-8")).decode("ascii"),
+            },
+        )
+        if formula["display"]:
+            node["class"] = ["math-display"]
+        node.clear()
+        node.append(image)
+    return str(soup)
+
+
 def render_pdf(markdown_text: str, locale: dict, output: Path) -> tuple[int, str]:
     html_body = mistune.create_markdown(plugins=["table", "math"])(markdown_text)
+    html_body = typeset_math(html_body)
     soup = BeautifulSoup(html_body, "html.parser")
     toc = []
     for heading in soup.find_all("h1"):
@@ -389,7 +471,9 @@ a{{color:#245c72;text-decoration:none}}
 .content th{{color:#1f4e5f;font-family:"DejaVu Sans",sans-serif;text-align:left}}
 .content pre{{white-space:pre-wrap;overflow-wrap:anywhere;font:9pt/1.35 "DejaVu Serif",serif;margin:.1in 0}}
 .content code{{font:8.3pt "DejaVu Sans Mono",monospace}}
-.content .math,.content .math-display{{text-align:center;margin:.12in 0;font:9.5pt "DejaVu Serif",serif;white-space:pre-wrap}}
+.content .math-svg{{height:auto;max-width:100%;vertical-align:-.25em}}
+.content .math-display{{text-align:center;margin:.12in 0}}
+.content .math-display .math-svg{{display:block;margin:auto}}
 .content hr{{border:0;border-top:.6pt solid #d5c8a9;margin:.22in 0}}
 </style></head><body>
 <div class="cover"><div class="cover-inner"><p class="cover-kicker">{book_label} &nbsp; • &nbsp; {tag}</p><h1>{display_title}</h1><div class="cover-rule"></div><p class="cover-edition">{edition}</p><p class="cover-subtitle">{subtitle}</p><p class="cover-byline">Tambet Väli &nbsp;•&nbsp; GitHub Copilot</p><p class="cover-role">{author_role} &nbsp; • &nbsp; {editor_role}</p></div></div>
@@ -410,6 +494,11 @@ for locale in LOCALes:
         continue
     print(f"Translating {locale['code']} editorial text", flush=True)
     translated = translate_markdown(EDITORIAL, locale)
+    if translated.count(FORMULA_INFORMATION) != 1:
+        raise RuntimeError("The English formula text is missing or unexpectedly duplicated")
+    translated = translated.replace(
+        FORMULA_INFORMATION, locale["formula_information"]
+    )
     translated += "\n\n> " + locale["note"] + "\n\n" + APPENDIX
     if not translated.endswith(APPENDIX):
         raise RuntimeError("English source appendix changed during translation")
