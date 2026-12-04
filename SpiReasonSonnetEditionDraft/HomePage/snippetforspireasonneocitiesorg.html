@@ -1,0 +1,283 @@
+<!-- Replace the existing welcome heading with this block; the heading is included below the banner. -->
+<style>
+  #spireason-books-banner,
+  #spireason-books-banner * {
+    box-sizing: border-box;
+  }
+
+  #spireason-books-banner {
+    width: 80%;
+    max-width: 76rem;
+    min-height: clamp(15rem, 30vh, 22rem);
+    margin: 1rem auto 0;
+    padding: clamp(0.8rem, 2vw, 1.35rem);
+    border: 1px solid rgba(29, 59, 115, 0.22);
+    border-radius: 1rem;
+    background:
+      radial-gradient(ellipse at 12% 0%, rgba(119, 190, 231, 0.2), transparent 55%),
+      linear-gradient(140deg, #fff 0%, #f5f8fc 55%, #eef4f7 100%);
+    box-shadow: 0 0.6rem 2rem rgba(28, 54, 89, 0.12);
+    color: #242a33;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    scroll-margin-top: 6rem;
+  }
+
+  #spireason-books-banner h2,
+  #spireason-books-banner p {
+    margin: 0;
+  }
+
+  #spireason-books-banner .sr-books-heading {
+    color: #263b5e;
+    font-size: clamp(1.05rem, 2vw, 1.35rem);
+    line-height: 1.2;
+    text-align: center;
+  }
+
+  #spireason-books-banner .sr-books-intro {
+    margin: 0.3rem 0 0.7rem;
+    color: #596575;
+    font-size: 0.8rem;
+    line-height: 1.35;
+    text-align: center;
+  }
+
+  #spireason-books-banner .sr-spireason {
+    color: #1d3b73;
+    font-style: italic;
+    font-weight: 750;
+  }
+
+  #spireason-books-banner .sr-studies {
+    color: #9e2b25;
+    font-weight: 750;
+  }
+
+  #spireason-books-banner .sr-hermetic {
+    color: #4aa9d3;
+    font-weight: 750;
+  }
+
+  #spireason-books-banner .sr-of {
+    color: #222;
+    font-weight: 400;
+  }
+
+  #spireason-books-banner .sr-book-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(0.45rem, 1.2vw, 1rem);
+  }
+
+  #spireason-books-banner .sr-book-card {
+    display: flex;
+    min-width: 0;
+    align-items: center;
+    gap: clamp(0.45rem, 1vw, 0.8rem);
+    padding: 0.5rem;
+    border: 1px solid rgba(40, 61, 89, 0.16);
+    border-radius: 0.7rem;
+    background: rgba(255, 255, 255, 0.84);
+    color: inherit;
+    text-align: left;
+    text-decoration: none;
+    transition: border-color 160ms ease, box-shadow 160ms ease, transform 160ms ease;
+  }
+
+  #spireason-books-banner .sr-book-card:hover {
+    border-color: rgba(29, 59, 115, 0.5);
+    box-shadow: 0 0.3rem 1rem rgba(29, 59, 115, 0.12);
+    color: inherit;
+    text-decoration: none;
+    transform: translateY(-2px);
+  }
+
+  #spireason-books-banner .sr-book-card:focus-visible,
+  #spireason-books-banner .sr-about-books:focus-visible {
+    outline: 3px solid #2876b8;
+    outline-offset: 3px;
+  }
+
+  #spireason-books-banner .sr-book-cover {
+    display: block;
+    width: clamp(3.2rem, 7vw, 5rem);
+    height: clamp(4.6rem, 10vw, 7.1rem);
+    flex: 0 0 auto;
+    border-radius: 0.2rem;
+    box-shadow: 0 0.18rem 0.45rem rgba(0, 0, 0, 0.2);
+    object-fit: cover;
+  }
+
+  #spireason-books-banner .sr-book-copy {
+    min-width: 0;
+  }
+
+  #spireason-books-banner .sr-book-title {
+    margin: 0 0 0.22rem;
+    font-size: clamp(0.74rem, 1.2vw, 0.94rem);
+    line-height: 1.18;
+  }
+
+  #spireason-books-banner .sr-book-description {
+    display: -webkit-box;
+    overflow: hidden;
+    color: #4f5967;
+    font-size: clamp(0.65rem, 0.95vw, 0.75rem);
+    line-height: 1.3;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+  }
+
+  #spireason-books-banner .sr-book-tags {
+    display: block;
+    margin-top: 0.2rem;
+    color: #687587;
+    font-size: 0.63rem;
+    line-height: 1.2;
+  }
+
+  #spireason-books-banner .sr-open-book {
+    display: inline-block;
+    margin-top: 0.34rem;
+    padding: 0.16rem 0.45rem;
+    border: 1px solid rgba(29, 59, 115, 0.3);
+    border-radius: 999px;
+    color: #1d3b73;
+    font-size: 0.65rem;
+    font-weight: 700;
+    line-height: 1.25;
+  }
+
+  #spireason-books-banner .sr-about-row {
+    margin-top: 0.55rem;
+    text-align: center;
+  }
+
+  #spireason-books-banner .sr-about-books {
+    color: #285d91;
+    font-size: 0.78rem;
+    font-weight: 650;
+    text-decoration: underline;
+    text-underline-offset: 0.16em;
+  }
+
+  .sr-welcome-title {
+    margin: 1.2rem auto 2.25rem;
+    padding: 0 1rem;
+    color: #263344;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: clamp(1.5rem, 4vw, 2.4rem);
+    line-height: 1.2;
+    text-align: center;
+    scroll-margin-top: 6rem;
+  }
+
+  @media (max-width: 680px) {
+    #spireason-books-banner {
+      width: 94%;
+      min-height: 0;
+    }
+
+    #spireason-books-banner .sr-book-grid {
+      gap: 0.35rem;
+    }
+
+    #spireason-books-banner .sr-book-card {
+      flex-direction: column;
+      justify-content: flex-start;
+      gap: 0.35rem;
+      padding: 0.4rem 0.3rem;
+      text-align: center;
+    }
+
+    #spireason-books-banner .sr-book-cover {
+      width: 3.2rem;
+      height: 4.55rem;
+    }
+
+    #spireason-books-banner .sr-book-title {
+      font-size: 0.72rem;
+    }
+
+    #spireason-books-banner .sr-book-description {
+      font-size: 0.65rem;
+      -webkit-line-clamp: 3;
+    }
+
+    #spireason-books-banner .sr-book-tags {
+      font-size: 0.58rem;
+    }
+
+    #spireason-books-banner .sr-open-book {
+      font-size: 0.6rem;
+    }
+  }
+
+  @media (max-width: 380px) {
+    #spireason-books-banner .sr-book-grid {
+      gap: 0.2rem;
+    }
+
+    #spireason-books-banner .sr-book-card {
+      padding-right: 0.18rem;
+      padding-left: 0.18rem;
+    }
+  }
+</style>
+
+<section id="spireason-books-banner" aria-labelledby="sr-books-heading">
+  <h2 class="sr-books-heading" id="sr-books-heading">Books: <span class="sr-spireason">SpiReason</span></h2>
+  <p class="sr-books-intro">Three complementary routes through a shared inquiry: narrative, systematic study, and Hermetic commentary.</p>
+
+  <div class="sr-book-grid">
+    <a
+      class="sr-book-card"
+      href="https://github.com/tambetvali/LaegnaPDFSources/blob/main/SpiReasonSonnetEditionDraft/SpiReasonThreeBooksPreview/SpiReason_First_Edition.pdf"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Open SpiReason, the first edition PDF, in a new tab"
+    >
+      <img class="sr-book-cover" src="Assets/spireason-cover.png" alt="Blue cover of SpiReason">
+      <span class="sr-book-copy">
+        <strong class="sr-book-title"><span class="sr-spireason">SpiReason</span></strong>
+        <span class="sr-book-description">Essays, stories, logic, infinity, Laegna, and programming in one broad first edition.</span>
+        <span class="sr-book-tags">Essays · logic · Laegna</span>
+        <span class="sr-open-book">Open the book ↗</span>
+      </span>
+    </a>
+
+    <a
+      class="sr-book-card"
+      href="https://github.com/tambetvali/LaegnaPDFSources/blob/main/SpiReasonSonnetEditionDraft/Kybalion_Studies_CoPilot_Proto.pdf"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Open SpiReason Studies in a new tab"
+    >
+      <img class="sr-book-cover" src="Assets/spireason-studies-cover.png" alt="Reddish-brown cover of SpiReason Studies">
+      <span class="sr-book-copy">
+        <strong class="sr-book-title"><span class="sr-spireason">SpiReason</span> <span class="sr-studies">Studies</span></strong>
+        <span class="sr-book-description">A 194-page source edition bringing three Laegna texts together with study notes.</span>
+        <span class="sr-book-tags">Foundations · definitions · theorems</span>
+        <span class="sr-open-book">Open the book ↗</span>
+      </span>
+    </a>
+
+    <a
+      class="sr-book-card"
+      href="https://github.com/tambetvali/DbZ-Laegna-Division-By-Zero.md/blob/main/Kybalion/SpiReason%20Editions/ChatGPT%20Editions/Alternatives/SpiReason-Kybalion.pdf"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Open SpiReason Edition of Hermetic Studies, the Kybalion commentary, in a new tab"
+    >
+      <img class="sr-book-cover" src="Assets/spireason-hermetic-studies-cover.png" alt="Parchment and blue cover for the SpiReason Kybalion edition">
+      <span class="sr-book-copy">
+        <strong class="sr-book-title"><span class="sr-spireason">SpiReason</span> Edition <span class="sr-of">of</span> <span class="sr-hermetic">Hermetic</span> <span class="sr-studies">Studies</span></strong>
+        <span class="sr-book-description">A SpiReason reading of the Kybalion, separating enduring ideas from dated science.</span>
+        <span class="sr-book-tags">Hermetic text · commentary · Laegna</span>
+        <span class="sr-open-book">Open the book ↗</span>
+      </span>
+    </a>
+  </div>
+
+  <p class="sr-about-row"><a class="sr-about-books" href="books.html">Read about books</a></p>
+</section>

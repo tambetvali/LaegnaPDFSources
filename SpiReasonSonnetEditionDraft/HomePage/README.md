@@ -1,0 +1,1 @@
+This is asset folder for book banner at spireason.neocities.org.

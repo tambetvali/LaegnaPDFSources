@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An introduction to the three books of SpiReason: the first edition, SpiReason Studies, and a SpiReason reading of the Kybalion.">
+  <title>Books: SpiReason</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #28313c;
+      --muted: #596575;
+      --blue: #1d3b73;
+      --brown: #9e2b25;
+      --ice: #4aa9d3;
+      --paper: #f5f7fa;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background:
+        radial-gradient(ellipse at 50% 0%, rgba(120, 185, 225, 0.16), transparent 36rem),
+        var(--paper);
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.05rem;
+      line-height: 1.72;
+    }
+
+    main {
+      width: min(100% - 2rem, 54rem);
+      margin: 0 auto;
+      padding: 2rem 0 4rem;
+    }
+
+    a {
+      color: #285d91;
+      text-underline-offset: 0.16em;
+    }
+
+    a:hover {
+      color: #163d68;
+    }
+
+    .page-heading {
+      margin: 0;
+      color: var(--blue);
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: clamp(2rem, 6vw, 3.2rem);
+      font-weight: 700;
+      line-height: 1.12;
+      text-align: center;
+    }
+
+    .page-intro {
+      max-width: 43rem;
+      margin: 1rem auto 2.2rem;
+      color: var(--muted);
+      font-size: 1.12rem;
+      text-align: center;
+    }
+
+    .book-section {
+      display: grid;
+      grid-template-columns: minmax(8rem, 12rem) minmax(0, 1fr);
+      gap: clamp(1.2rem, 4vw, 2.4rem);
+      align-items: start;
+      margin: 0 0 2rem;
+      padding: clamp(1rem, 3vw, 1.7rem);
+      border: 1px solid rgba(43, 62, 86, 0.14);
+      border-radius: 1rem;
+      background: rgba(255, 255, 255, 0.88);
+      box-shadow: 0 0.5rem 1.8rem rgba(38, 58, 83, 0.07);
+    }
+
+    .book-section img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 0.3rem;
+      box-shadow: 0 0.3rem 0.8rem rgba(0, 0, 0, 0.2);
+    }
+
+    .book-section h2 {
+      margin: 0 0 0.75rem;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: clamp(1.35rem, 3.2vw, 1.8rem);
+      line-height: 1.2;
+    }
+
+    .spireason {
+      color: var(--blue);
+      font-style: italic;
+    }
+
+    .studies {
+      color: var(--brown);
+    }
+
+    .hermetic {
+      color: var(--ice);
+    }
+
+    .of {
+      color: #222;
+      font-weight: 400;
+    }
+
+    .book-section p {
+      margin: 0 0 0.8rem;
+    }
+
+    .book-section .book-note {
+      padding-left: 0.85rem;
+      border-left: 3px solid rgba(29, 59, 115, 0.35);
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    .book-link {
+      display: inline-block;
+      margin-top: 0.25rem;
+      padding: 0.48rem 0.85rem;
+      border: 1px solid rgba(29, 59, 115, 0.3);
+      border-radius: 999px;
+      color: var(--blue);
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: 0.88rem;
+      font-weight: 650;
+      text-decoration: none;
+    }
+
+    .book-link:hover,
+    .book-link:focus-visible {
+      background: #edf4fb;
+    }
+
+    .closing-note {
+      margin: 2rem 0;
+      padding: 1rem 1.2rem;
+      border-radius: 0.75rem;
+      background: #edf2f7;
+      color: #475565;
+    }
+
+    .back-link {
+      display: inline-block;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-weight: 650;
+    }
+
+    @media (max-width: 620px) {
+      main {
+        width: min(100% - 1.1rem, 54rem);
+        padding-top: 1.2rem;
+      }
+
+      .book-section {
+        grid-template-columns: 4.7rem minmax(0, 1fr);
+        gap: 0.85rem;
+        padding: 0.85rem;
+      }
+    }
+
+    @media print {
+      body {
+        background: #fff;
+        font-size: 10.5pt;
+      }
+
+      main {
+        width: 100%;
+        padding: 0;
+      }
+
+      .book-section {
+        break-inside: avoid;
+        box-shadow: none;
+      }
+
+      .book-link,
+      .back-link {
+        color: #222;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1 class="page-heading">Books: <span class="spireason">SpiReason</span></h1>
+      <p class="page-intro">
+        Three books approach a shared landscape from different directions: a broad collection of writing,
+        a systematic study of Laegna, and a contemporary reading of a classic Hermetic text.
+      </p>
+    </header>
+
+    <article class="book-section" id="spireason">
+      <img src="Assets/spireason-cover.png" alt="Blue cover of SpiReason">
+      <div>
+        <h2><span class="spireason">SpiReason</span></h2>
+        <p>
+          The first edition brings together essays, stories, explorations of logic and infinity, Laegna
+          material, and programming-oriented work. Its four-part structure moves from foundational texts
+          through continuing studies and Laegna numbers and logecs to programming for AI. The collection
+          is intended as a broad entry into the ideas and the writing that grew around them, rather than a
+          single narrowly defined textbook.
+        </p>
+        <p>
+          Across the volume, the inquiry returns to how reasoning can hold multiple possibilities open:
+          how claims can be represented, compared, and developed without requiring a reader to begin by
+          accepting a particular philosophical or religious conclusion. Infinity, zero, symbolic systems,
+          and the limits of ordinary descriptions recur as topics and as tools for asking those questions.
+        </p>
+        <p>
+          The current first edition is a substantial working release, about 470 pages, with its overall
+          structure, contents, bookmarks, index, and glossary draft assembled. Its editorial status is
+          deliberately unfinished: the opening chapters have received closer review, while much of the
+          remaining material still needs line-by-line editing, mathematical typesetting, and restoration
+          of some tables and lists. Readers should treat it as a research-capable draft rather than a final
+          proofread edition.
+        </p>
+        <p class="book-note">
+          In brief: a wide-ranging, still-developing collection joining narrative, symbolic reasoning,
+          mathematics, and technical work.
+        </p>
+        <a
+          class="book-link"
+          href="https://github.com/tambetvali/LaegnaPDFSources/blob/main/SpiReasonSonnetEditionDraft/SpiReasonThreeBooksPreview/SpiReason_First_Edition.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+        >Open <span class="spireason">SpiReason</span> ↗</a>
+      </div>
+    </article>
+
+    <article class="book-section" id="studies">
+      <img src="Assets/spireason-studies-cover.png" alt="Reddish-brown cover of SpiReason Studies">
+      <div>
+        <h2><span class="spireason">SpiReason</span> <span class="studies">Studies</span></h2>
+        <p>
+          <span class="spireason">SpiReason</span> <span class="studies">Studies</span> takes a more
+          academic and schoolbook-like route. Its purpose is to gather foundations, definitions, and
+          theorems into a more systematic companion to the broad first book. Rather than asking the reader
+          to follow a long sequence of essays, it aims to make the underlying structure easier to locate,
+          revisit, and study.
+        </p>
+        <p>
+          The linked 194-page prototype brings together three source texts: <i>Laegna</i>,
+          <i>Laegna Base Alphabet</i>, and <i>Bridging Discrete and Continuous Systems</i>. It includes
+          editorial reading notes, notation snapshots, a contents structure with 187 entries, and a
+          register of 47 original lamp blocks. The source passages are presented as the author's
+          material; the accompanying notes encourage readers to distinguish definitions, proposed
+          theorems, analogies, hypotheses, and measured claims rather than treating every statement as
+          established science.
+        </p>
+        <p>
+          This PDF identifies itself as an editorial compilation prototype, separate from a final
+          edition. Its opening notes describe the three source texts and their exports, explain the
+          editorial limits, and offer a suggested study method. It is therefore both a substantial
+          reading volume and an example of how the material might be organized—not a claim that the
+          project has finished standardizing its terms or resolving its open questions.
+        </p>
+        <p>
+          The reddish-brown cover thumbnail here comes from the separate 21-page preview in the
+          three-book preview folder. That preview shows the intended visual identity and a map with a
+          lamp anthology; the linked 194-page prototype is a different file. The broader study project
+          remains open to additional source pages, a notation and definitions chapter, and further
+          mathematical typesetting.
+        </p>
+        <p>
+          Its reddish-brown presentation marks a distinct, scholarly voice while echoing the visual
+          language shared by the three books. The emphasis is on organization and careful distinctions:
+          what is defined, what is asserted, what follows, and how a reader can connect one concept to
+          another.
+        </p>
+        <p class="book-note">
+          In brief: a structured, expanding study guide to Laegna's foundations, with the current preview
+          showing its map and selected central passages.
+        </p>
+        <a
+          class="book-link"
+          href="https://github.com/tambetvali/LaegnaPDFSources/blob/main/SpiReasonSonnetEditionDraft/Kybalion_Studies_CoPilot_Proto.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+        >Open <span class="spireason">SpiReason</span> <span class="studies">Studies</span> ↗</a>
+      </div>
+    </article>
+
+    <article class="book-section" id="hermetic-studies">
+      <img src="Assets/spireason-hermetic-studies-cover.png" alt="Parchment and blue cover for the SpiReason Kybalion edition">
+      <div>
+        <h2>
+          <span class="spireason">SpiReason</span> Edition <span class="of">of</span>
+          <span class="hermetic">Hermetic</span> <span class="studies">Studies</span>
+        </h2>
+        <p>
+          The third book brings SpiReason into conversation with the <i>Kybalion</i> and the Hermetic
+          tradition. It is not presented as a simple reprint of an old text: its intended shape pairs the
+          classic material with commentary and Laegna readings, asking how its ideas can be approached
+          within a modern framework.
+        </p>
+        <p>
+          The editorial direction is to retain the Hermetic text and useful commentary while treating
+          dated scientific language as historical context rather than current science. In particular,
+          the project notes call for distinguishing the old author's claims from present-day scientific
+          terms and for making the interpretive status of a reading visible. That lets the book explore
+          resonance between traditions without presenting analogy as experimental evidence.
+        </p>
+        <p>
+          There are two different files associated with this edition. The linked book is an early
+          prototype; the supplied preview PDF is a design sample for a later, fully rebuilt edition.
+          The preview shows the intended parchment-and-lapis palette and a sample of the layout, while
+          the prototype remains a separate work in progress. The cover image in this page comes from
+          that preview, not from the prototype PDF.
+        </p>
+        <p>
+          This distinction matters for readers: the current link is useful as an early look at the
+          commentary, but it should not be mistaken for the final designed volume. The planned edition
+          can grow into a more complete set of readings and notes as the source text, chapter work, and
+          editorial decisions are developed.
+        </p>
+        <p class="book-note">
+          In brief: a developing SpiReason commentary on a Hermetic classic, with an early prototype
+          available now and a fuller designed edition planned.
+        </p>
+        <a
+          class="book-link"
+          href="https://github.com/tambetvali/DbZ-Laegna-Division-By-Zero.md/blob/main/Kybalion/SpiReason%20Editions/ChatGPT%20Editions/Alternatives/SpiReason-Kybalion.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+        >Open the Kybalion edition ↗</a>
+      </div>
+    </article>
+
+    <p class="closing-note">
+      Read together, the books are complementary rather than interchangeable: the first offers breadth,
+      the second makes room for systematic study, and the third tests a dialogue with an older tradition.
+      Each remains a work in progress, and the notes above distinguish current previews and prototypes
+      from the larger editions still being developed.
+    </p>
+    <a class="back-link" href="index.html">← Back to Laegna &amp; SpiReason</a>
+  </main>
+</body>
+</html>
