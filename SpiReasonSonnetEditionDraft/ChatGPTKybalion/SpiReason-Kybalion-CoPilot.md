@@ -164,7 +164,7 @@ z(t)=z_0e^{i\omega t},
 z(t+T)=z(t)\ \text{when}\ T=\frac{2\pi}{\omega}.
 $$
 
-The real and imaginary components are $ \Re z(t)$ and $ \Im z(t)$. This is a precise way to represent a periodic rotation. It does not show that all numbers rotate or that every physical process has one compensating return swing. A real rhythm claim needs an observed quantity, period, and evidence for the proposed symmetry.
+The real and imaginary components are $\Re z(t)$ and $\Im z(t)$. This is a precise way to represent a periodic rotation. It does not show that all numbers rotate or that every physical process has one compensating return swing. A real rhythm claim needs an observed quantity, period, and evidence for the proposed symmetry.
 
 ## 6. Cause and Effect — law, causal models, and goals
 

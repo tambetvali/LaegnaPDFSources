@@ -46,6 +46,17 @@ LOCALes = [
         "term_example": "Nüüdisaja näide ja matemaatika",
         "term_posetion": "Posetsioon",
         "formula_information": r"\text{E tingimustes M-i kaudu taastatav teave }x\text{-i kohta}.",
+        "claim_tags": {
+            "[TEXT]": "[TEKST]",
+            "[HISTORY]": "[AJALUGU]",
+            "[AUTHOR INTERPRETATION]": "[AUTORI TÕLGENDUS]",
+            "[ANALOGY]": "[ANALOOGIA]",
+            "[MATHEMATICAL IDENTITY]": "[MATEMAATILINE SAMASUS]",
+            "[HYPOTHESIS]": "[HÜPOTEES]",
+            "[EVIDENCE]": "[TÕENDUSMATERJAL]",
+            "[OPEN / METAPHYSICAL]": "[AVATUD / METAFÜÜSILINE]",
+            "[ENGINEERING — NOT VALIDATED]": "[INSENERTEHNILINE — VALIDEERIMATA]",
+        },
         "book_label": "RAAMAT 3",
         "tag": "HERMETISM • LAEGNA",
         "display_title": "Kybalion",
@@ -74,6 +85,17 @@ LOCALes = [
         "term_example": "Современный пример и математика",
         "term_posetion": "Посетион",
         "formula_information": r"\text{информация о }x\text{, восстанавливаемая через }M\text{ при }E.",
+        "claim_tags": {
+            "[TEXT]": "[ТЕКСТ]",
+            "[HISTORY]": "[ИСТОРИЯ]",
+            "[AUTHOR INTERPRETATION]": "[АВТОРСКАЯ ИНТЕРПРЕТАЦИЯ]",
+            "[ANALOGY]": "[АНАЛОГИЯ]",
+            "[MATHEMATICAL IDENTITY]": "[МАТЕМАТИЧЕСКОЕ ТОЖДЕСТВО]",
+            "[HYPOTHESIS]": "[ГИПОТЕЗА]",
+            "[EVIDENCE]": "[СВИДЕТЕЛЬСТВА]",
+            "[OPEN / METAPHYSICAL]": "[ОТКРЫТЫЙ / МЕТАФИЗИЧЕСКИЙ]",
+            "[ENGINEERING — NOT VALIDATED]": "[ИНЖЕНЕРНОЕ ПРЕДЛОЖЕНИЕ — НЕ ПРОВЕРЕНО]",
+        },
         "book_label": "КНИГА 3",
         "tag": "ГЕРМЕТИЗМ • LAEGNA",
         "display_title": "Кибалион",
@@ -102,6 +124,17 @@ LOCALes = [
         "term_example": "Modernt exempel och matematik",
         "term_posetion": "Posetion",
         "formula_information": r"\text{information om }x\text{ som kan återvinnas genom }M\text{ under }E.",
+        "claim_tags": {
+            "[TEXT]": "[TEXT]",
+            "[HISTORY]": "[HISTORIA]",
+            "[AUTHOR INTERPRETATION]": "[FÖRFATTARENS TOLKNING]",
+            "[ANALOGY]": "[ANALOGI]",
+            "[MATHEMATICAL IDENTITY]": "[MATEMATISK IDENTITET]",
+            "[HYPOTHESIS]": "[HYPOTES]",
+            "[EVIDENCE]": "[BELÄGG]",
+            "[OPEN / METAPHYSICAL]": "[ÖPPEN / METAFYSISK]",
+            "[ENGINEERING — NOT VALIDATED]": "[TEKNISKT FÖRSLAG — EJ VALIDERAT]",
+        },
         "book_label": "BOK 3",
         "tag": "HERMETISK TRADITION • LAEGNA",
         "display_title": "Kybalion",
@@ -118,10 +151,15 @@ LOCALes = [
     },
 ]
 
-INLINE = re.compile(
-    r"`[^`\n]*`|\\\(.*?\\\)|\\\[.*?\\\]|\$[^$\n]+\$|https?://[^\s<>\])]+|<https?://[^>]+>"
+PROTECTED = re.compile(
+    r"(?P<inline>`[^`\n]*`|\\\(.*?\\\)|\\\[.*?\\\]|\$[^$\n]+\$|"
+    r"\[[^\]\n]+\]|"
+    r"https?://[^\s<>\])]+|<https?://[^>]+>)|"
+    r"(?P<marker>\*\*|__|~~|(?<!\\)\*|(?<!\\)_)"
 )
-PUNCTUATION = re.compile(r"[—–“”‘’…]")
+PUNCTUATION_TRANSLATION = str.maketrans(
+    {"—": " - ", "–": " - ", "“": '"', "”": '"', "‘": "'", "’": "'", "…": "..."}
+)
 SENTENCE = re.compile(r"(?<=[.!?])\s+(?=[A-Z0-9“\"‘])")
 HEADING = re.compile(r"^(\s*#{1,6}\s+)(.*)$")
 QUOTE = re.compile(r"^(\s*>\s*)(.*)$")
@@ -180,6 +218,7 @@ def split_text(text: str, limit: int = 550) -> list[str]:
 
 
 def translate_markdown(text: str, locale: dict) -> str:
+    lines = text.splitlines()
     model_root = Path(locale["model"])
     tokenizer = spm.SentencePieceProcessor(
         model_file=str(model_root / "sentencepiece.bpe.model")
@@ -187,12 +226,12 @@ def translate_markdown(text: str, locale: dict) -> str:
     translator = ctranslate2.Translator(
         str(model_root), device="cpu", compute_type="int8"
     )
-    tasks: list[dict] = []
+    tasks: list[list[tuple]] = []
+    translation_chunks: list[str] = []
     operations: list[tuple] = []
 
     def add_text(value: str) -> int:
         task_id = len(tasks)
-        protected: dict[str, str] = {}
         terms = {
             "Kybalion — 1908": locale["term_source"],
             "Material correspondence": locale["term_material"],
@@ -205,16 +244,63 @@ def translate_markdown(text: str, locale: dict) -> str:
         }
         for source_term, target_term in terms.items():
             value = value.replace(source_term, target_term)
+        for source_tag, target_tag in locale["claim_tags"].items():
+            value = value.replace(source_tag, target_tag)
+        value = value.translate(PUNCTUATION_TRANSLATION)
 
-        def mask(match: re.Match) -> str:
-            token = f"ZXQMASK{task_id:04d}{len(protected):03d}ZXQ"
-            protected[token] = match.group(0)
-            return token
+        def normalize_inline(match: re.Match) -> str:
+            literal = match.group(0)
+            if literal.startswith("$") and not literal.startswith("$$"):
+                return "$" + literal[1:-1].strip() + "$"
+            if literal.startswith(r"\("):
+                return r"\(" + literal[2:-2].strip() + r"\)"
+            if literal.startswith(r"\["):
+                return r"\[" + literal[2:-2].strip() + r"\]"
+            return literal
 
-        value = PUNCTUATION.sub(mask, INLINE.sub(mask, value))
-        chunks = split_text(value)
-        start = sum(len(task["chunks"]) for task in tasks)
-        tasks.append({"chunks": chunks, "start": start, "protected": protected})
+        parts: list[tuple] = []
+        cursor = 0
+
+        def append_text(segment: str) -> None:
+            if not segment:
+                return
+            leading = segment[: len(segment) - len(segment.lstrip())]
+            trailing = segment[len(segment.rstrip()) :]
+            content = segment.strip()
+            first_word = next(
+                (index for index, character in enumerate(content) if character.isalnum()),
+                None,
+            )
+            last_word = next(
+                (
+                    index
+                    for index in range(len(content) - 1, -1, -1)
+                    if content[index].isalnum()
+                ),
+                None,
+            )
+            if first_word is None or last_word is None:
+                parts.append(("literal", segment))
+                return
+            prefix = content[:first_word]
+            translated_content = content[first_word : last_word + 1]
+            suffix = content[last_word + 1 :]
+            if leading or prefix:
+                parts.append(("literal", leading + prefix))
+            chunks = split_text(translated_content)
+            start = len(translation_chunks)
+            translation_chunks.extend(chunks)
+            parts.append(("translated", start, len(chunks)))
+            if suffix or trailing:
+                parts.append(("literal", suffix + trailing))
+
+        for match in PROTECTED.finditer(value):
+            append_text(value[cursor : match.start()])
+            literal = normalize_inline(match) if match.group("inline") else match.group(0)
+            parts.append(("literal", literal))
+            cursor = match.end()
+        append_text(value[cursor:])
+        tasks.append(parts)
         return task_id
 
     def structural(line: str) -> bool:
@@ -228,8 +314,8 @@ def translate_markdown(text: str, locale: dict) -> str:
         )
 
     i = 0
-    while i < len(EDITORIAL_LINES):
-        line = EDITORIAL_LINES[i]
+    while i < len(lines):
+        line = lines[i]
         if not line.strip():
             operations.append(("literal", line))
             i += 1
@@ -238,9 +324,9 @@ def translate_markdown(text: str, locale: dict) -> str:
             delimiter = "```" if line.lstrip().startswith("```") else "$$"
             block = [line]
             i += 1
-            while i < len(EDITORIAL_LINES):
-                block.append(EDITORIAL_LINES[i])
-                end = EDITORIAL_LINES[i].lstrip().startswith(delimiter)
+            while i < len(lines):
+                block.append(lines[i])
+                end = lines[i].lstrip().startswith(delimiter)
                 i += 1
                 if end:
                     break
@@ -276,11 +362,11 @@ def translate_markdown(text: str, locale: dict) -> str:
             parts = [match.group(2).strip()]
             i += 1
             while (
-                i < len(EDITORIAL_LINES)
-                and EDITORIAL_LINES[i].strip()
-                and not structural(EDITORIAL_LINES[i])
+                i < len(lines)
+                and lines[i].strip()
+                and not structural(lines[i])
             ):
-                parts.append(EDITORIAL_LINES[i].strip())
+                parts.append(lines[i].strip())
                 i += 1
             operations.append(("text", match.group(1), add_text(" ".join(parts))))
             continue
@@ -291,15 +377,15 @@ def translate_markdown(text: str, locale: dict) -> str:
         parts = [line.strip()]
         i += 1
         while (
-            i < len(EDITORIAL_LINES)
-            and EDITORIAL_LINES[i].strip()
-            and not structural(EDITORIAL_LINES[i])
+            i < len(lines)
+            and lines[i].strip()
+            and not structural(lines[i])
         ):
-            parts.append(EDITORIAL_LINES[i].strip())
+            parts.append(lines[i].strip())
             i += 1
         operations.append(("text", "", add_text(" ".join(parts))))
 
-    flat = [chunk for task in tasks for chunk in task["chunks"]]
+    flat = translation_chunks
     translated: list[str] = []
     for start in range(0, len(flat), 24):
         examples = flat[start : start + 24]
@@ -325,14 +411,17 @@ def translate_markdown(text: str, locale: dict) -> str:
 
     results = []
     for task in tasks:
-        value = " ".join(
-            translated[task["start"] : task["start"] + len(task["chunks"])]
-        )
-        for token, original in task["protected"].items():
-            value = value.replace(token, original)
+        parts = []
+        for part in task:
+            if part[0] == "literal":
+                parts.append(part[1])
+                continue
+            _, start, count = part
+            value = " ".join(translated[start : start + count]).strip()
+            parts.append(value)
+        value = "".join(parts)
         if "\u2047" in value:
             raise RuntimeError("Translation emitted an unrecognized punctuation marker")
-        value = re.sub(r"\]\s+\(", "](", value)
         results.append(value)
 
     output = []
