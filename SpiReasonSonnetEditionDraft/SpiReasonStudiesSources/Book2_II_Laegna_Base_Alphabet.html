@@ -1,0 +1,882 @@
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8"/><title>Laegna Base Alphabet</title><style>
+/* cspell:disable-file */
+/* webkit printing magic: print all background colors */
+html {
+	-webkit-print-color-adjust: exact;
+}
+* {
+	box-sizing: border-box;
+	-webkit-print-color-adjust: exact;
+}
+
+html,
+body {
+	margin: 0;
+	padding: 0;
+}
+@media only screen {
+	body {
+		margin: 2em auto;
+		max-width: 900px;
+		color: rgb(55, 53, 47);
+	}
+}
+
+body {
+	line-height: 1.5;
+	white-space: pre-wrap;
+}
+
+a,
+a.visited {
+	color: inherit;
+	text-decoration: underline;
+}
+
+.pdf-relative-link-path {
+	font-size: 80%;
+	color: #444;
+}
+
+h1,
+h2,
+h3 {
+	letter-spacing: -0.01em;
+	line-height: 1.2;
+	font-weight: 600;
+	margin-bottom: 0;
+}
+
+/* Override strong tags inside headings to maintain consistent weight */
+h1 strong,
+h2 strong,
+h3 strong {
+	font-weight: 600;
+}
+
+.page-title {
+	font-size: 2.5rem;
+	font-weight: 700;
+	margin-top: 0;
+	margin-bottom: 0.75em;
+}
+
+h1 {
+	font-size: 1.875rem;
+	margin-top: 1.875rem;
+}
+
+h2 {
+	font-size: 1.5rem;
+	margin-top: 1.5rem;
+}
+
+h3 {
+	font-size: 1.25rem;
+	margin-top: 1.25rem;
+}
+
+.source {
+	border: 1px solid #ddd;
+	border-radius: 3px;
+	padding: 1.5em;
+	word-break: break-all;
+}
+
+.callout {
+	border-radius: 10px;
+	padding: 1rem;
+	/* Paint a complete callout box on every PDF page fragment. */
+	-webkit-box-decoration-break: clone;
+	box-decoration-break: clone;
+}
+
+/* For default-background callouts, render the border outline. */
+.callout.block-color-default_background {
+	border: 1px solid rgba(55, 53, 47, 0.09);
+}
+
+figure {
+	margin: 1.25em 0;
+	page-break-inside: avoid;
+}
+
+/*
+ * Toggles and callouts hold arbitrary content, so they can easily be taller
+ * than a page. They must stay breakable: avoiding breaks inside them makes
+ * Chromium push the whole block onto the next page, which leaves the previous
+ * page mostly empty before every long toggle.
+ */
+details,
+aside {
+	margin: 1.25em 0;
+}
+
+/* Keep a toggle's title on the same page as the start of its content. */
+summary {
+	page-break-after: avoid;
+	break-after: avoid;
+}
+
+/*
+ * Toggle headings render as <h1/h2/h3 style="display:inline-block"> inside
+ * <summary>. Without this reset, the heading's margin-top pushes it below the
+ * ::marker (▼), so the triangle and the title appear on separate lines.
+ */
+summary h1,
+summary h2,
+summary h3,
+summary h4 {
+	margin-top: 0;
+}
+
+figcaption {
+	opacity: 0.5;
+	font-size: 85%;
+	margin-top: 0.5em;
+}
+
+mark {
+	background-color: transparent;
+}
+
+.indented {
+	padding-left: 1.5em;
+}
+
+hr {
+	background: transparent;
+	display: block;
+	width: 100%;
+	height: 1px;
+	visibility: visible;
+	border: none;
+	border-bottom: 1px solid rgba(55, 53, 47, 0.09);
+}
+
+img {
+	max-width: 100%;
+}
+
+@media only print {
+	img {
+		max-height: 100vh;
+		object-fit: contain;
+	}
+
+	table.collection-content {
+		width: 100%;
+		table-layout: fixed;
+	}
+
+	table.collection-content th,
+	table.collection-content td {
+		overflow-wrap: anywhere;
+	}
+
+	table.collection-content td > .user,
+	table.collection-content td > time {
+		white-space: pre-wrap;
+	}
+}
+
+@page {
+	margin: 1in;
+}
+
+.collection-content-wrapper {
+	overflow-x: auto;
+}
+
+@media only print {
+	.collection-content-wrapper {
+		overflow-x: visible;
+	}
+}
+
+.collection-content {
+	font-size: 0.875rem;
+}
+
+.collection-content td {
+	white-space: pre-wrap;
+	word-break: break-word;
+}
+
+.column-list {
+	display: flex;
+	gap: 46px;
+}
+
+.column {
+	min-width: 0;
+	overflow: hidden;
+}
+
+.column > *:first-child {
+	margin-top: 0;
+}
+
+.table_of_contents-item {
+	display: block;
+	font-size: 0.875rem;
+	line-height: 1.3;
+	padding-inline: 0.125rem;
+	padding-block: 0.375rem;
+}
+
+.table_of_contents-indent-1 {
+	margin-left: 1.5rem;
+}
+
+.table_of_contents-indent-2 {
+	margin-left: 3rem;
+}
+
+.table_of_contents-indent-3 {
+	margin-left: 4.5rem;
+}
+
+.table_of_contents-link {
+	text-decoration: none;
+	opacity: 0.7;
+	border-bottom: 1px solid rgba(55, 53, 47, 0.18);
+}
+
+table,
+th,
+td {
+	border: 1px solid rgba(55, 53, 47, 0.09);
+}
+
+table {
+	border-collapse: collapse;
+	border-left: none;
+	border-right: none;
+}
+
+th,
+td {
+	font-weight: normal;
+	padding: 0.25em 0.5em;
+	line-height: 1.5;
+	min-height: 1.5em;
+	text-align: left;
+}
+
+th {
+	color: rgba(55, 53, 47, 0.6);
+}
+
+ol,
+ul {
+	margin: 0;
+	margin-block-start: 0.6em;
+	margin-block-end: 0.6em;
+}
+
+li > ol:first-child,
+li > ul:first-child {
+	margin-block-start: 0.6em;
+}
+
+ul > li {
+	list-style: disc;
+}
+
+ul.to-do-list {
+	padding-inline-start: 0;
+}
+
+ul.to-do-list > li {
+	list-style: none;
+}
+
+.to-do-children-checked {
+	text-decoration: line-through;
+	opacity: 0.375;
+}
+
+ul.toggle > li {
+	list-style: none;
+}
+
+ul {
+	padding-inline-start: 1.7em;
+}
+
+ul > li {
+	padding-left: 0.1em;
+}
+
+ol {
+	padding-inline-start: 1.6em;
+}
+
+ol.numbered-list.numbered-list-digits-2 {
+	padding-inline-start: 2em;
+}
+
+ol.numbered-list.numbered-list-digits-3plus {
+	padding-inline-start: 2.4em;
+}
+
+ol > li {
+	padding-left: 0.2em;
+}
+
+.mono ol {
+	padding-inline-start: 2em;
+}
+
+.mono ol > li {
+	text-indent: -0.4em;
+}
+
+.toggle {
+	padding-inline-start: 0em;
+	list-style-type: none;
+}
+
+/* Indent toggle children */
+.toggle > li > details {
+	padding-left: 1.7em;
+}
+
+.toggle > li > details > summary {
+	margin-left: -1.1em;
+}
+
+.selected-value {
+	display: inline-block;
+	padding: 0 0.5em;
+	background: rgba(206, 205, 202, 0.5);
+	border-radius: 3px;
+	margin-right: 0.5em;
+	margin-top: 0.3em;
+	margin-bottom: 0.3em;
+	white-space: nowrap;
+}
+
+.collection-title {
+	display: inline-block;
+	margin-right: 1em;
+}
+
+.page-description {
+	margin-bottom: 2em;
+}
+
+.simple-table {
+	margin-top: 1em;
+	font-size: 0.875rem;
+	empty-cells: show;
+}
+.simple-table td {
+	height: 29px;
+	min-width: 120px;
+}
+
+.simple-table th {
+	height: 29px;
+	min-width: 120px;
+}
+
+.simple-table-header-color {
+	background: rgb(247, 246, 243);
+	color: black;
+}
+.simple-table-header {
+	font-weight: 500;
+}
+
+time {
+	opacity: 0.5;
+}
+
+.icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	max-width: 1.2em;
+	max-height: 1.2em;
+	text-decoration: none;
+	vertical-align: text-bottom;
+	margin-right: 0.5em;
+}
+
+/*
+ * Render emoji icons using a ::before pseudo-element to keep the glyph
+ * out of the DOM textContent traversal. This avoids double-rendering icons
+ * in callouts and page titles.
+ * NOTE(slim/html-export-pseudo-icons): I can't tagref this because it will
+ * flag as a duplicate tag after codegen.
+ */
+.icon[data-emoji]::before {
+	content: attr(data-emoji);
+}
+
+img.icon {
+	border-radius: 3px;
+}
+
+.callout img.notion-static-icon {
+	width: 1em;
+	height: 1em;
+}
+
+.callout p {
+	margin: 0;
+}
+
+.callout h1,
+.callout h2,
+.callout h3 {
+	margin: 0 0 0.6rem;
+}
+
+.user-icon {
+	width: 1.5em;
+	height: 1.5em;
+	border-radius: 100%;
+	margin-right: 0.5rem;
+}
+
+.user-icon-inner {
+	font-size: 0.8em;
+}
+
+.text-icon {
+	border: 1px solid #000;
+	text-align: center;
+}
+
+.page-cover-image {
+	display: block;
+	object-fit: cover;
+	width: 100%;
+	max-height: 30vh;
+}
+
+.page-header-icon {
+	font-size: 3rem;
+	margin-bottom: 1rem;
+}
+
+.page-header-icon-with-cover {
+	margin-top: -0.72em;
+	margin-left: 0.07em;
+}
+
+.page-header-icon img {
+	border-radius: 3px;
+}
+
+.link-to-page {
+	margin: 1em 0;
+	padding: 0;
+	border: none;
+	font-weight: 500;
+}
+
+p > .user {
+	opacity: 0.5;
+}
+
+td > .user,
+td > time {
+	white-space: nowrap;
+}
+
+input[type="checkbox"] {
+	margin-right: 0.4em;
+	vertical-align: middle;
+}
+
+p {
+	margin-top: 0.5em;
+	margin-bottom: 0.5em;
+}
+
+.image {
+	border: none;
+	margin: 1.5em 0;
+	padding: 0;
+	border-radius: 0;
+	text-align: center;
+}
+
+.code,
+code {
+	background: rgba(135, 131, 120, 0.15);
+	border-radius: 3px;
+	padding: 0.2em 0.4em;
+	border-radius: 3px;
+	font-size: 85%;
+	tab-size: 2;
+}
+
+code {
+	color: #eb5757;
+}
+
+.code {
+	padding: 1.5em 1em;
+}
+
+.code-wrap {
+	white-space: pre-wrap;
+	word-break: break-all;
+}
+
+.code > code {
+	background: none;
+	padding: 0;
+	font-size: 100%;
+	color: inherit;
+}
+
+blockquote {
+	font-size: 1em;
+	margin: 1em 0;
+	padding-left: 1em;
+	border-left: 3px solid rgb(55, 53, 47);
+}
+
+blockquote.quote-large {
+	font-size: 1.25em;
+}
+
+.bookmark {
+	text-decoration: none;
+	max-height: 8em;
+	padding: 0;
+	display: flex;
+	width: 100%;
+	align-items: stretch;
+}
+
+a.bookmark {
+	max-height: none;
+	overflow: hidden;
+}
+
+.bookmark-title {
+	font-size: 0.85em;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	height: 1.75em;
+	white-space: nowrap;
+}
+
+.bookmark-text {
+	display: flex;
+	flex-direction: column;
+}
+
+.bookmark-info {
+	flex: 4 1 180px;
+	min-width: 0;
+	padding: 12px 14px 14px;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+}
+
+.bookmark-image {
+	width: 33%;
+	flex: 1 1 180px;
+	min-width: 0;
+	/* Let the text set the card height, not the cover's intrinsic size. */
+	contain: size;
+	object-fit: cover;
+	border-radius: 1px;
+}
+
+.bookmark-description {
+	color: rgba(55, 53, 47, 0.6);
+	font-size: 0.75em;
+	display: -webkit-box;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 2;
+	overflow: hidden;
+	white-space: normal;
+	word-break: normal;
+	overflow-wrap: anywhere;
+}
+
+.bookmark-href {
+	font-size: 0.75em;
+	margin-top: 0.25em;
+}
+
+.bookmark-info > .bookmark-href {
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.tab {
+	margin: 1.25em 0;
+	padding-inline: 1rem;
+	border: 1px solid rgba(55, 53, 47, 0.09);
+}
+
+.sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol"; }
+.code { font-family: "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace; }
+.serif { font-family: Lyon-Text, Georgia, ui-serif, serif; }
+.mono { font-family: iawriter-mono, Nitti, Menlo, Courier, monospace; }
+.pdf .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK JP'; }
+.pdf:lang(zh-CN) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK SC'; }
+.pdf:lang(zh-TW) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK TC'; }
+.pdf:lang(ko-KR) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK KR'; }
+.pdf .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK JP'; }
+.pdf:lang(zh-CN) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK SC'; }
+.pdf:lang(zh-TW) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK TC'; }
+.pdf:lang(ko-KR) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK KR'; }
+.pdf .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK JP'; }
+.pdf:lang(zh-CN) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK SC'; }
+.pdf:lang(zh-TW) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK TC'; }
+.pdf:lang(ko-KR) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK KR'; }
+.pdf .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK JP'; }
+.pdf:lang(zh-CN) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK SC'; }
+.pdf:lang(zh-TW) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK TC'; }
+.pdf:lang(ko-KR) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK KR'; }
+.highlight-default {
+	color: rgba(44, 44, 43, 1);
+}
+.highlight-gray {
+	color: rgba(125, 122, 117, 1);
+	fill: rgba(125, 122, 117, 1);
+}
+.highlight-brown {
+	color: rgba(159, 118, 90, 1);
+	fill: rgba(159, 118, 90, 1);
+}
+.highlight-orange {
+	color: rgba(210, 123, 45, 1);
+	fill: rgba(210, 123, 45, 1);
+}
+.highlight-yellow {
+	color: rgba(203, 148, 52, 1);
+	fill: rgba(203, 148, 52, 1);
+}
+.highlight-teal {
+	color: rgba(80, 148, 110, 1);
+	fill: rgba(80, 148, 110, 1);
+}
+.highlight-blue {
+	color: rgba(56, 125, 201, 1);
+	fill: rgba(56, 125, 201, 1);
+}
+.highlight-purple {
+	color: rgba(154, 107, 180, 1);
+	fill: rgba(154, 107, 180, 1);
+}
+.highlight-pink {
+	color: rgba(193, 76, 138, 1);
+	fill: rgba(193, 76, 138, 1);
+}
+.highlight-red {
+	color: rgba(207, 81, 72, 1);
+	fill: rgba(207, 81, 72, 1);
+}
+.highlight-default_background {
+	color: rgba(44, 44, 43, 1);
+}
+.highlight-gray_background {
+	background: rgba(42, 28, 0, 0.07);
+}
+.highlight-brown_background {
+	background: rgba(139, 46, 0, 0.086);
+}
+.highlight-orange_background {
+	background: rgba(224, 101, 1, 0.129);
+}
+.highlight-yellow_background {
+	background: rgba(211, 168, 0, 0.137);
+}
+.highlight-teal_background {
+	background: rgba(0, 100, 45, 0.09);
+}
+.highlight-blue_background {
+	background: rgba(0, 124, 215, 0.094);
+}
+.highlight-purple_background {
+	background: rgba(102, 0, 178, 0.078);
+}
+.highlight-pink_background {
+	background: rgba(197, 0, 93, 0.086);
+}
+.highlight-red_background {
+	background: rgba(223, 22, 0, 0.094);
+}
+.block-color-default {
+	color: inherit;
+	fill: inherit;
+}
+.block-color-gray {
+	color: rgba(125, 122, 117, 1);
+	fill: rgba(125, 122, 117, 1);
+}
+.block-color-brown {
+	color: rgba(159, 118, 90, 1);
+	fill: rgba(159, 118, 90, 1);
+}
+.block-color-orange {
+	color: rgba(210, 123, 45, 1);
+	fill: rgba(210, 123, 45, 1);
+}
+.block-color-yellow {
+	color: rgba(203, 148, 52, 1);
+	fill: rgba(203, 148, 52, 1);
+}
+.block-color-teal {
+	color: rgba(80, 148, 110, 1);
+	fill: rgba(80, 148, 110, 1);
+}
+.block-color-blue {
+	color: rgba(56, 125, 201, 1);
+	fill: rgba(56, 125, 201, 1);
+}
+.block-color-purple {
+	color: rgba(154, 107, 180, 1);
+	fill: rgba(154, 107, 180, 1);
+}
+.block-color-pink {
+	color: rgba(193, 76, 138, 1);
+	fill: rgba(193, 76, 138, 1);
+}
+.block-color-red {
+	color: rgba(207, 81, 72, 1);
+	fill: rgba(207, 81, 72, 1);
+}
+.block-color-default_background {
+	color: inherit;
+	fill: inherit;
+}
+.block-color-gray_background {
+	background: rgba(240, 239, 237, 1);
+}
+.block-color-brown_background {
+	background: rgba(245, 237, 233, 1);
+}
+.block-color-orange_background {
+	background: rgba(251, 235, 222, 1);
+}
+.block-color-yellow_background {
+	background: rgba(249, 243, 220, 1);
+}
+.block-color-teal_background {
+	background: rgba(232, 241, 236, 1);
+}
+.block-color-blue_background {
+	background: rgba(229, 242, 252, 1);
+}
+.block-color-purple_background {
+	background: rgba(243, 235, 249, 1);
+}
+.block-color-pink_background {
+	background: rgba(250, 233, 241, 1);
+}
+.block-color-red_background {
+	background: rgba(252, 233, 231, 1);
+}
+.select-value-color-default { background-color: rgba(42, 28, 0, 0.07); }
+.select-value-color-gray { background-color: rgba(28, 19, 1, 0.11); }
+.select-value-color-brown { background-color: rgba(127, 51, 0, 0.156); }
+.select-value-color-orange { background-color: rgba(196, 88, 0, 0.203); }
+.select-value-color-yellow { background-color: rgba(209, 156, 0, 0.282); }
+.select-value-color-green { background-color: rgba(0, 96, 38, 0.156); }
+.select-value-color-blue { background-color: rgba(0, 118, 217, 0.203); }
+.select-value-color-purple { background-color: rgba(92, 0, 163, 0.141); }
+.select-value-color-pink { background-color: rgba(183, 0, 78, 0.152); }
+.select-value-color-red { background-color: rgba(206, 24, 0, 0.164); }
+
+.checkbox {
+	display: inline-flex;
+	vertical-align: text-bottom;
+	width: 16;
+	height: 16;
+	background-size: 16px;
+	margin-left: 2px;
+	margin-right: 5px;
+}
+
+.checkbox-on {
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Crect%20width%3D%2216%22%20height%3D%2216%22%20fill%3D%22%2358A9D7%22%2F%3E%0A%3Cpath%20d%3D%22M6.71429%2012.2852L14%204.9995L12.7143%203.71436L6.71429%209.71378L3.28571%206.2831L2%207.57092L6.71429%2012.2852Z%22%20fill%3D%22white%22%2F%3E%0A%3C%2Fsvg%3E");
+}
+
+.checkbox-off {
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Crect%20x%3D%220.75%22%20y%3D%220.75%22%20width%3D%2214.5%22%20height%3D%2214.5%22%20fill%3D%22white%22%20stroke%3D%22%2336352F%22%20stroke-width%3D%221.5%22%2F%3E%0A%3C%2Fsvg%3E");
+}
+	
+</style><style>@import url('https://cdn.jsdelivr.net/npm/katex@0.16.25/dist/katex-swap.min.css')</style></head><body><article id="1ad75bfc-1154-80f9-9312-f8a4834456f9" class="page sans"><header><h1 class="page-title" dir="auto">Laegna Base Alphabet</h1><p class="page-description" dir="auto"></p></header><div class="page-body"><p id="1ad75bfc-1154-8090-ae9a-f12a2fbcc83c" class="" dir="auto">
+</p><p id="1ad75bfc-1154-80ff-b310-c0c48eab0125" class="" dir="auto"><em><strong>Laegna uttmost basic alphabet with trivial letters</strong></em></p><p id="1ad75bfc-1154-8046-87e1-f5952148ceba" class="" dir="auto">Laegna Essential (symbolizing the ideal world beyond the real world; starting from E read it from down to up, jumping from beginning to end, starting from E and thus ending at I, to form the forecoming next table):</p><table id="1ad75bfc-1154-801d-aa9f-e3f62884d302" class="simple-table" dir="ltr"><tbody><tr id="1ad75bfc-1154-80e9-b0d7-c774610c3485" dir="ltr"><td id="UOg_" class="" style="width:35px">A</td><td id="dQNX" class="" style="width:35px">B</td><td id="m\p~" class="" style="width:35px">C</td><td id="lNDJ" class="" style="width:35px">D</td><td id="=_NU" class="" style="width:35px"></td><td id="zUH|" class="" style="width:35px"></td></tr><tr id="1ad75bfc-1154-8089-82db-f81c76de3d5c" dir="ltr"><td id="UOg_" class="" style="width:35px">E</td><td id="dQNX" class="" style="width:35px">F</td><td id="m\p~" class="" style="width:35px">G</td><td id="lNDJ" class="" style="width:35px">H</td><td id="=_NU" class="" style="width:35px"></td><td id="zUH|" class="" style="width:35px"></td></tr><tr id="1ad75bfc-1154-8021-88ff-e374997d849d" dir="ltr"><td id="UOg_" class="" style="width:35px">I</td><td id="dQNX" class="" style="width:35px">J</td><td id="m\p~" class="" style="width:35px">K</td><td id="lNDJ" class="" style="width:35px">L</td><td id="=_NU" class="" style="width:35px">M</td><td id="zUH|" class="" style="width:35px">N</td></tr><tr id="1ad75bfc-1154-805e-853d-c630fd744c17" dir="ltr"><td id="UOg_" class="" style="width:35px">O</td><td id="dQNX" class="" style="width:35px">P</td><td id="m\p~" class="" style="width:35px">Q</td><td id="lNDJ" class="" style="width:35px">R</td><td id="=_NU" class="" style="width:35px">S</td><td id="zUH|" class="" style="width:35px">T</td></tr><tr id="1ad75bfc-1154-80a7-8740-d671c0792b93" dir="ltr"><td id="UOg_" class="" style="width:35px">U</td><td id="dQNX" class="" style="width:35px">V</td><td id="m\p~" class="" style="width:35px">W</td><td id="lNDJ" class="" style="width:35px">⋂</td><td id="=_NU" class="" style="width:35px"></td><td id="zUH|" class="" style="width:35px"></td></tr></tbody></table><p id="1ad75bfc-1154-804c-b6e2-ea26c4989f07" class="" dir="auto">Laegna Zero-oriented alphabet:</p><table id="1ad75bfc-1154-803d-9e0c-e2a21efc7510" class="simple-table" dir="ltr"><tbody><tr id="1ad75bfc-1154-8013-b082-c4cb107f7c60" dir="ltr"><td id="i}Pq" class="" style="width:35px">E</td><td id="I}zt" class="" style="width:35px">F</td><td id="&lt;qc=" class="" style="width:35px">G</td><td id="ggKj" class="" style="width:35px">H</td><td id="iIm~" class="" style="width:35px"></td><td id="H=yI" class="" style="width:35px"></td></tr><tr id="1ad75bfc-1154-80cf-ab48-f6ccb8d4a8a4" dir="ltr"><td id="i}Pq" class="" style="width:35px">A</td><td id="I}zt" class="" style="width:35px">B</td><td id="&lt;qc=" class="" style="width:35px">C</td><td id="ggKj" class="" style="width:35px">D</td><td id="iIm~" class="" style="width:35px"></td><td id="H=yI" class="" style="width:35px"></td></tr><tr id="1ad75bfc-1154-8062-980e-dd4b3e506f1c" dir="ltr"><td id="i}Pq" class="" style="width:35px">U</td><td id="I}zt" class="" style="width:35px">V</td><td id="&lt;qc=" class="" style="width:35px">W</td><td id="ggKj" class="" style="width:35px">⋂</td><td id="iIm~" class="" style="width:35px"></td><td id="H=yI" class="" style="width:35px"></td></tr><tr id="1ad75bfc-1154-8085-9262-e5217907ef1a" dir="ltr"><td id="i}Pq" class="" style="width:35px">O</td><td id="I}zt" class="" style="width:35px">P</td><td id="&lt;qc=" class="" style="width:35px">Q</td><td id="ggKj" class="" style="width:35px">R</td><td id="iIm~" class="" style="width:35px">S</td><td id="H=yI" class="" style="width:35px">T</td></tr><tr id="1ad75bfc-1154-80e5-9cb7-fd0d51a13fea" dir="ltr"><td id="i}Pq" class="" style="width:35px">I</td><td id="I}zt" class="" style="width:35px">J</td><td id="&lt;qc=" class="" style="width:35px">K</td><td id="ggKj" class="" style="width:35px">L</td><td id="iIm~" class="" style="width:35px">M</td><td id="H=yI" class="" style="width:35px">N</td></tr></tbody></table><p id="1ad75bfc-1154-8033-bb0d-ffbc43c2b500" class="" dir="auto">Laegna Infinity-oriented alphabet (use one or two accents - ´ or ´´ - depending on whether you are having the accent-line in half octaves as in my example or two octaves - btw. “half” in Laegna division operator can mean what “two” means otherwise, meaning that I’m not reversing anything - ideal division and multiplication applies operations from higher octave to lower octave, utilizing the center, the top and bottom frequencies to find an effect, where it does not reverse at zero but the same effect amplifies; while this is linear operation, polar operations are still used - linear and polar in other meaning than in number system logecopositional orders):</p><table id="1ad75bfc-1154-8059-84ee-e7615e9594b2" class="simple-table" dir="ltr"><tbody><tr id="1ad75bfc-1154-800f-af29-f58746c51283" dir="ltr"><td id="\|Y^" class="" style="width:54px">I/Í</td><td id="KXW_" class="" style="width:49.99999237060547px">J/J́</td><td id="[`&gt;&gt;" class="" style="width:56.99431610107422px">K/Ḱ</td><td id="E=Yy" class="" style="width:51.99999237060547px">L/Ĺ</td><td id="bpk;" class="" style="width:51.99999237060547px">M/Ḿ</td><td id=";`Ww" class="" style="width:51.99999237060547px">N/Ń</td></tr><tr id="1ad75bfc-1154-8067-9815-ed11f4722ee2" dir="ltr"><td id="\|Y^" class="" style="width:54px">O/Ó</td><td id="KXW_" class="" style="width:49.99999237060547px">P/Ṕ</td><td id="[`&gt;&gt;" class="" style="width:56.99431610107422px">Q/Q́</td><td id="E=Yy" class="" style="width:51.99999237060547px">R/Ŕ</td><td id="bpk;" class="" style="width:51.99999237060547px">S/Ś</td><td id=";`Ww" class="" style="width:51.99999237060547px">T/T́</td></tr><tr id="1ad75bfc-1154-800a-b293-d7dfc2726a12" dir="ltr"><td id="\|Y^" class="" style="width:54px">U</td><td id="KXW_" class="" style="width:49.99999237060547px">V</td><td id="[`&gt;&gt;" class="" style="width:56.99431610107422px">W</td><td id="E=Yy" class="" style="width:51.99999237060547px">⋂/</td><td id="bpk;" class="" style="width:51.99999237060547px"></td><td id=";`Ww" class="" style="width:51.99999237060547px"></td></tr><tr id="1ad75bfc-1154-80a8-a53e-de7e63ed790a" dir="ltr"><td id="\|Y^" class="" style="width:54px">A</td><td id="KXW_" class="" style="width:49.99999237060547px">B</td><td id="[`&gt;&gt;" class="" style="width:56.99431610107422px">C</td><td id="E=Yy" class="" style="width:51.99999237060547px">D</td><td id="bpk;" class="" style="width:51.99999237060547px"></td><td id=";`Ww" class="" style="width:51.99999237060547px"></td></tr><tr id="1ad75bfc-1154-8089-81ae-e453798c770d" dir="ltr"><td id="\|Y^" class="" style="width:54px">E</td><td id="KXW_" class="" style="width:49.99999237060547px">F</td><td id="[`&gt;&gt;" class="" style="width:56.99431610107422px">G</td><td id="E=Yy" class="" style="width:51.99999237060547px">H</td><td id="bpk;" class="" style="width:51.99999237060547px"></td><td id=";`Ww" class="" style="width:51.99999237060547px"></td></tr></tbody></table><p id="1ad75bfc-1154-8070-81b9-fe8ab7f1624c" class="" dir="auto">Btw. U and ⋂, which should look like upside-down u not well like an union operation I found from utf font, are reflected, but each reflection is possible in Laegna - this reflection is the only one where reflected word is directly in base alphabet and thus in normalized writings.</p><p id="1ad75bfc-1154-807c-bb22-f5cfdf7ab90b" class="" dir="auto">
+</p><p id="1ad75bfc-1154-80a2-a676-c08ec732def0" class="" dir="auto">All the combinations and even transformations of letter are allowed, but consider:</p><ul id="1ad75bfc-1154-807a-8ef1-fac8484cf0a2" class="bulleted-list" dir="auto"><li style="list-style-type:disc">Normalized text is utilizing the base alphabet described here, with accents, but in each word there should be not more than one or two accents, which rather move the line of the whole word (it’s frequency in octave shift) in relations to this; mostly adding more than two letters in a word means that it either sounds or is a number.</li></ul><ul id="1ad75bfc-1154-801a-98a7-c1da0adf6ebd" class="bulleted-list" dir="auto"><li style="list-style-type:disc">Poetic language, for expressivity reasons, can use more accents, reflections and transformations of letters. In intermediate calculations, more letters are also used as you cannot normalize before seeing rather complete answer, even if one letter, and thus while you intuitively select the projection or number representation, it’s allowed that you encounter words, which need letters now outside of your normal space, or similar transformations leading to strange projections. Once you reach to conclusions and results, in my typical script they are written in 1, 2 or 4 digits such as business plan would contain “E” as estimation of income, or if it needs to arrange them in more complex relations, “EEEE” would remind of ideal, where EEAE and EEEA would order near-perfections into some preferration. You express the mathologecal relations rather than real numbers, and you can add the long numbers in brackets in compressed format, rather in background utilizing something like less contrasted colors or fonts, or italic. With this kind of selection you make decisions and choises, and comparisons of estimations of their true value, but you need special time to go through the real science and engineering of numbers. Laegna numbers have “face value”, where different number formats and scripts give number systems with different formats, but the generic rules make the psychological appearance rather similar; for example positive numbers 1-4 in positive natural system would have the median line at the middle, excess at the top and lack in the bottom of frequencies of numbers, where you have created reliable number space - straight UUUU number, for example, would go 4 steps towards U value in infinity, where U would do one step in the same direction (step has character width, measured in angles of edges of mean circles with radius equal to value of your number). In -2 to 2 system, indeed the numbers are very different, but they are rather meant to express scales, where the neutral value is 0, and thus in psychological sense about what you do with this value they are still equal (you get those types of different numbers for real). Before the numbers are balanced in R and T, they can create random forms and not fit, so the psychological effect is weaker, but it does not go away - you can still trust some statistical appearance of basic numbers. Moreover, numbers of different lengths have similar face value if the digits are similar, but repeated more or less time.</li></ul><p id="1ad75bfc-1154-8093-b036-fe104195672e" class="" dir="auto">
+</p><p id="1ad75bfc-1154-8012-a52b-fd4b083c5e0f" class="" dir="auto"><em><strong>Z, X, Y (also uttmost basic to Laegna):</strong></em></p><p id="1ad75bfc-1154-80aa-9b91-ed114c9c14e8" class="" dir="auto">These are frequential zones, where X is your current coordinate system and Z and Y are below and above; exact units of numbers like ZZZ for at least 3 octaves down normally would be given along with calculations, but the psychological behaviour is similar - both Z and ZZZ are more or less kind of positives far below zero (sub-zero) and in psychological approach, the multipliers can be rather related by obvious relations in size, rather than exactly calculated. This is especially true because many Laegna theorems do not depend on exact values, rather on number properties applied on probability scales - you can go deep in science but often, you just want fast impressions, summaries and general understandings, like is it good or evil thing.</p><p id="1ad75bfc-1154-80f3-a4da-dd6c0d29766c" class="" dir="auto">
+</p><p id="1ad75bfc-1154-8018-a387-f54ce4af9b53" class="" dir="auto"><em><strong>Laegna basic extensions to alphabet</strong></em></p><p id="1ae75bfc-1154-80d0-b6bc-d9fa3a15bd2b" class="" dir="auto">
+</p><p id="1ae75bfc-1154-800f-9a08-cb631dc73907" class="" dir="auto">Note: the greek letters, very often are written in words, such as writing Taú instead of ´τ - this, because they are heavily accented letters and it might be insulting to express them with one digits, as if they were small numbers; they are also sometimes highlighted for the same purpose, such as writing <strong>´τ</strong> (empathized, instantly noticeable) instead of ´τ or <em>´τ</em> (miniaturized, less visible, less remarkable or perhaps the boring actual source of the fact you don’t want to read but your professor wants, reading small letters with glasses in your legal documents where titles are really worth it <em>haha joke</em>).</p><p id="1ad75bfc-1154-80bb-8a1d-f29370f40189" class="" dir="auto">
+</p><p id="1ad75bfc-1154-80af-a9fb-db59f72a77e7" class="" dir="auto"><em><strong>Symbols of harmonic growth and synergizing frequencies (starting from realm of God and angels, or a good demon)</strong></em></p><p id="1ad75bfc-1154-80d0-a9b1-e5f87382578b" class="" dir="auto">h-harmony: a letter like m with longer line and 45 degree cross at the top of the line, and with two curved parts like m not one like n (it’s a christian cross - the extraspiritual symbol like this is rather using christian than buddhist symbolics like yinyang symbol of Laegna). This is the harmony, integrity, union or perhaps love.</p><p id="1ad75bfc-1154-8072-9a84-d104bbf0f5d1" class="" dir="auto">step to h-harmony: is the same symbol, but not like m with extended first line and cross, but like n with the same features. This is growth with vision.</p><hr id="1ae75bfc-1154-8040-ae44-c31777be3a00" dir="auto"/><p id="1ae75bfc-1154-803a-8920-fe3a304e4274" class="" dir="auto">While harmonics create ten (four) with disharmonics, forming sequence you can write as mi, mo, ha and he for nü, mü, towards-h-harmonic and h-harmonic, you can extend this by internal opposites:</p><p id="1ae75bfc-1154-80a9-8fb3-e45ed7fe5cbc" class="" dir="auto">
+</p><p id="1ae75bfc-1154-8041-bff5-c5cae6932e9f" class="" dir="auto">Opposites of harmonics have the first line of h or hn harmonics moved downwards so that the highest point fits the highest point of “n-part” of the visual letter, like p, and forms the cross below and not above. If you want to say for example that ideals have opposites, which are not necessarily evil.</p><p id="1ae75bfc-1154-80ad-afa0-ea18a50d342a" class="" dir="auto">
+</p><p id="1ad75bfc-1154-8097-a739-c81ba0fe1820" class="" dir="auto"><em><strong>Symbols of loss and evil will, rather opposites of harmonics (starting from realm of Satan and demons, or a bad demon)</strong></em></p><p id="1ad75bfc-1154-806f-8424-da948a1cd770" class="" dir="auto">nu (est. nüü): this one looks rather like mu in greek, like componentized to |ü. This means that you have wasted so much resources of others that in karmic cycle, you already wasted your resources also as you don’t know more people affected by your past good karma.</p><p id="1ad75bfc-1154-803d-8f55-eee0088fa41e" class="" dir="auto">mu (est. müü): a letter like μ̈ in greek, with this shape and two dots on the part which looks like u, but it’s the Laegna not greek letter and thus this one has two u-parts, looking rather like |üü componentwise. This is rather unreasonable wasting of resources of others.</p><p id="1ae75bfc-1154-80b4-99c0-e6abc8c53877" class="" dir="auto">
+</p><p id="1ae75bfc-1154-80c7-b5b4-c1dffe2850af" class="" dir="auto">Optionally, in Laegna, you can have the first line poining below - μ̈ or above, where it looks more like h with u direction instead of n direction, but the first line in this higher position. While this might be the difference of fonts (I have a few optional elements for style), it could be a four-value or destructive ten, rather direason or dìharmonics, to say “ten” in negative or negotive, but still same-aligned and not reflected downwards through mirror as in decimal system.</p><p id="1ae75bfc-1154-8044-8166-fcbb55992290" class="" dir="auto">
+</p><p id="1ae75bfc-1154-80a5-b948-ec99cd872ad3" class="" dir="auto">Very often, in Estonian you write “müü” and “nüü”, in english “mu” and “nu” or “mü” and “nü” instead of the actual letter. This, because you want it at semantic, not on the acronym level where it would modify one word but not the sentence directly, where the grand conception would be reflected rather on sub-threshold level of semantical analysis.</p><p id="1ad75bfc-1154-80bb-a1da-fd7b1adaf811" class="" dir="auto">
+</p><p id="1ad75bfc-1154-8064-b0bd-f63b94bbda57" class="" dir="auto"><em><strong>Symbol of the last unknown (Õ-õõmega)</strong></em></p><p id="1ad75bfc-1154-80fb-91a4-f65575e7d766" class="" dir="auto">Õ-õõmega in est., where in English think how you write Õ or do you need a replacement for the character: in capital form, omega with tilde (like Ω̃), and in small form laegna-ish with small-caps version of the letter or the greek version, which looks like curved ´w. In alphabet it’s sometimes at position of ⋂, where you are not interested in infinity-long unknowns as the top unknown value, but in absolute, unreachable unknowns in regards to your current state of calculations or context, where you cannot even properly approach the actual values. For example, do stones have cognitive effects would be unreachable without capable combination of physics and biology with psychology and introspective approaches. You work with this number in regards to it’s position and possibilities, but once you get some real values after one operation you replace with ⋂, U or letter with concrete value of it, as it’s not absolutely mystical and unreachable, impossible to calculate now.</p><p id="1ae75bfc-1154-80b2-b376-e020a3f3fa84" class="" dir="auto">
+</p><p id="1ae75bfc-1154-8034-b164-f4561995d630" class="" dir="auto"><em><strong>Symbol of Taú (the contraction of opposites)</strong></em></p><p id="1ae75bfc-1154-8047-85e7-c0ca000df548" class="" dir="auto">Taú (´τ), τ with positive accent upwards (´), means connecting the opposites and could relate to Dao or Tao concept in Taoism and Daodejing.</p><p id="1ae75bfc-1154-80d5-b991-df32d997ea59" class="" dir="auto">
+</p><p id="1ae75bfc-1154-80af-82bc-ecb0ae52e8df" class="" dir="auto">What ´τ means in simple case of two opposites O and A:</p><ul id="1ae75bfc-1154-809b-a19d-ed1688cc78bf" class="bulleted-list" dir="auto"><li style="list-style-type:disc">Do the “compassionate operation” of componentiation of two ten values O and A into the same line so that R would be illuminated as being equal to T; you filter the free variables - each of four directions or two unknowns, also directions given some basic understanding of their relation to numbers, where they behave like normal digits or half-digits in different number types with lower and higher precision U; you need high-precision U to have number for each point between two neighbouring complex numbers, which is huge and each position is one digit -; so you have the positive aspect of both pointing up, the negative pointing down.</li></ul><ul id="1ae75bfc-1154-801a-ae54-cbf0e4fe1601" class="bulleted-list" dir="auto"><li style="list-style-type:disc">You solve the negative and negotive values.</li></ul><ul id="1ae75bfc-1154-8094-a737-cd1dbabd5d19" class="bulleted-list" dir="auto"><li style="list-style-type:disc">You accept the position and resolve the posetion.</li></ul><ul id="1ae75bfc-1154-8003-8598-ebd98486474f" class="bulleted-list" dir="auto"><li style="list-style-type:disc">As a result, one “doing” (experienced negative and negotive values) is replaced with non-doing, as one non-doing (having to choose between two sets of position and posetions) is replaced with doing (you get integrated action to involve both parties of position consequences, but with the same effort).</li></ul><ul id="1ae75bfc-1154-80d2-8909-caeb4b2b7283" class="bulleted-list" dir="auto"><li style="list-style-type:disc">In case you succeed in these operations, for example by introducing new technology or technique, or removing unneccessary complexities, you get the “win-win” property, where “win-win” aligned with “no-loss-no-loss” gives you 1´τ (latin number before a Laegna number is counting it’s whole circles, where after the number comes either the length of the circle (R) or the position (T); this is the Laegna-Latin fractional or the modulus operand “%”; in this context the Laegna number is <em>qualitative unit</em>, where the Latin decimals give you <em>quantitative measures</em> of this <em>quality</em>; you should consider the positional advantage of Latin numbers in indexing, where they have optimal number of digits; and advantage of Laegna numbers in aligned, frequency-based, and <em>meaningful</em> calculations, which are not lost in infinities, where there is less indexing and more pondering over qualities, which make the numbers cyclic and approach the rather dynamic limits and multiple dimensions in one rather “simple” number).</li></ul><ul id="1ae75bfc-1154-80cf-9dbe-cf9302d2ed5c" class="bulleted-list" dir="auto"><li style="list-style-type:disc">If you do it mentally, ´τ easily applies to Taoist <em>Tao</em> or <em>Dao</em>, where you can write tétaú, té taú or té´τ to connect with life vs. do´τ connecting it to computer algorithm, which is achieving mathematically equivalent behaviours and results in strictly and tautologicall qualifiable world, or ta´τ if you run these algorithms manually or operate based on your professional, scientific or well-studies background rather than personal philosophy, emotional intelligence or cognitive experience.</li></ul><p id="1ae75bfc-1154-80d6-804f-cc1943d0fafd" class="" dir="auto">
+</p><p id="1ad75bfc-1154-8060-8659-c2ad7b77adad" class="" dir="auto"><em><strong>Zeta, Xeta (Exceeta) and Yeta (Yeyeeta):</strong></em></p><p id="1ad75bfc-1154-8035-ae81-eab3e3e5cc81" class="" dir="auto">Those three letters are written by corresponsing characters having beauty lines up and downwards, so that they are larger than standard letters - Z, for example has from it’s two tops two lines going slightly upwards and back from top end of the form, and going slightly downwards and front from the bottom end.</p><p id="1ad75bfc-1154-80b3-a9ea-ccadd9e33d6b" class="" dir="auto">This is very poetic part and meant to be often on separate line with explanations as it does not fit normally inside the line without making it higher; it means the other end of infinity, where you start rather from extreme ⋂ and relate everything to this. Laegna infinities become complete after this one more polarity exists.</p><p id="1ad75bfc-1154-8070-9a3e-ce024377d0d9" class="" dir="auto">Exceeta can be used also for a letter, which looks like X, but little half-circles with two ends pointing directly outwards attached so that the center of the curve is connected to each corner of X, fitting it’s last point. This is the outside-extreme as well and it’s allowed to confuse it with xeta in varous ways as it’s complicated how the theorems differ (mainly by this X is to turn XYZ to four as needed, with outside point like ⋂, whereas the “women-system” really looks it from infinity, where the concrete logic is gone and very indirect hints might hit you.</p><p id="1ad75bfc-1154-8001-b87e-d82ddf28fa96" class="" dir="auto">This is special writing because normal Laegna operations are not so men-specific, but rather trivial for women (the transformation in case they express the feminine aspect). The women, they rather see the angles in infinity, social structures and things like altruist help of children and elderly, which relates to very big cycles of humanity; whereas the men see local structures such as technology, science and concrete ethics such as business (Blue Ocean strategy).</p><p id="1ad75bfc-1154-8079-8a01-ca454b87f8d3" class="" dir="auto">
+</p><p id="1ad75bfc-1154-807d-b2f9-d30dc0ac191b" class="" dir="auto">Various characters are more typical, which come often from transformations and other things, but they are not normalized - like you use only a few accents per sentence, you choose only a few of those letters for your whole document, because the reader must study each use case; for example special r with little black filled circle in end of the curve to express some coordinate transformations perhaps, but coordinate transforms come with theory and you cannot do several random transformations in one word just for fun without making the reading of your text extremely slow process, unrelated to normal ability to read some few paragraphs in half minutes or several pages per hour; rather, being stuck with your one word is not a good idea. In Logo design, the mathematics of Laegna numbers and letters and sounds must be reflected more deeply and creatively.</p><p id="1ad75bfc-1154-8096-a8ba-c882e4ec3fad" class="" dir="auto">Hint: if two letters look very similar, or the accepted forms you can create, such as n and upside-down u, you must connect their meanings, which differ only by subtle nuances. While Binary systems work hard to be exact cubics, the information about infinities is lost after given number of operations and rather you work from several ends to balance your number, and cannot expect each operation to continue infinitely and logically. In several places, number system introduces some kind of “disharmonics” - you write Latin numbers and logic in metaphysical sense, looking it from a side and projecting as a square; in this sense you do Laegna logic straight-through, and all kinds of limitations of digits and numbers, as well as contradictions, errors and surrealities - rather than excluding them completely, consider that all those effects happen with real numbers in real infinities, and as you go “straight through it” with your numbers, not looking it in flat form from the side - you create a theory where in addition to you raporting the error, the actual number space is in such angle or projection, that while errors would appear when doing certain operations, they appear in number systems as well with “equivalent operations”, where by circular definition the equivalency comes from the fact that your system design is such that it develops the error into the right place. Most typical thing where to project the real errors into real places is that you work with digits, where information is lost in many cases, while with real continuous spaces and infinities, which at first place do not seem to contain digits - still, there are other effects, which appear like limitations of digits with mathematical certainty and thus design, what you <em>mean</em> with these errors, rather than <em>completely avoiding</em> them. The effect is like going straight through - the number is not a metaphysical concept, but abstract virtual reality reflecting the actual properties in the right places.</p><p id="1ad75bfc-1154-807c-9a5f-f2a0bf5e541a" class="" dir="auto">
+</p><p id="1ad75bfc-1154-8098-b65f-efde339b008b" class="" dir="auto">Compressed into to basic meanings, which might not cover all uses or aspects, but should outline the Laegna system (use sound, letter form and position in alphabet / complex numbers to understand this):</p><ul id="1ad75bfc-1154-8007-a75f-f77b5848274d" class="bulleted-list" dir="auto"><li style="list-style-type:disc">A - this is the material stability, repeating the natural life cycles and cycles of mathematics.</li></ul><ul id="1ad75bfc-1154-8070-8146-da0d19c21646" class="bulleted-list" dir="auto"><li style="list-style-type:disc">B - this is “on the way somewhere”, or alternatively an alternative where A is the real essential solution.</li></ul><ul id="1ad75bfc-1154-8090-86cd-f7214135c05e" class="bulleted-list" dir="auto"><li style="list-style-type:disc">C - this is connecting things into such orders that they are rather in the same coordinate system than distorted in each way; such as the language (rather negatively kee or positively cee unless posetion).</li></ul><ul id="1ad75bfc-1154-808f-9efe-e8b42905b057" class="bulleted-list" dir="auto"><li style="list-style-type:disc">D - this is where your series multiplies to plurar thanks to exponentiation in infinity (such as getting many children over generations), or it’s stopped and obstacled by destructive force, or it’s the natural growth of a tendency (or a “wind” in chinese martial arts) into reality in so subtle way that you won’t notice (D is like a life tunnel).</li></ul><ul id="1ad75bfc-1154-803b-8373-d500f0a5f95d" class="bulleted-list" dir="auto"><li style="list-style-type:disc">E - good outcome, happy end of a story, actual meaning or outcome in infinity. It could be exponent and relate to E in classical mathematics.</li></ul><ul id="1ad75bfc-1154-8066-a2d3-d585cee9f91e" class="bulleted-list" dir="auto"><li style="list-style-type:disc">F - frequency or range of frequencies, small part of infinity, perhaps for example a meaningful vibration.</li></ul><ul id="1ad75bfc-1154-808d-a2a2-f19fb20c8ae8" class="bulleted-list" dir="auto"><li style="list-style-type:disc">G - stable acceleration, opposite of D in sense of providing non-obstacled flow or gravitizing towards something.</li></ul><ul id="1ad75bfc-1154-8003-bef9-ff55623c42cc" class="bulleted-list" dir="auto"><li style="list-style-type:disc">H - the heavenly view, a view to something in such coordinate system where 100% H would mean it’s absolutely vertical number where normal logic is horizontal, transcending all the numbers into relation with very sharp angle upwards.</li></ul><ul id="1ad75bfc-1154-8019-9be3-dcca3a851889" class="bulleted-list" dir="auto"><li style="list-style-type:disc">I - an unit, a shared introspection or philosophical world, an infinitesimal or related to imaginary unit of classical complex numbers, the i component.</li></ul><ul id="1ad75bfc-1154-80b5-9a37-c842f24866d4" class="bulleted-list" dir="auto"><li style="list-style-type:disc">J - connecting things like “and”, so that the result integrates both in meaningful sense.</li></ul><ul id="1ad75bfc-1154-804e-97ee-f09cfc970332" class="bulleted-list" dir="auto"><li style="list-style-type:disc">K - subunit, or so small point that it’s far below zero (it’s zero squared or in laegna rather square rooted in direction of it’s zeroness).</li></ul><ul id="1ad75bfc-1154-800f-9265-fada8128ca65" class="bulleted-list" dir="auto"><li style="list-style-type:disc">L - the “left”, where you map the whole society into one number, and componentize this number to parts, getting numbers for left wing, communist, socialist or rather the unities, where behaviour of each person for example, looking this person, is measured in society in same format as you would measure direct business and ethics in right wing. R is the right wing and L is a very small number compared to R, which allows to contain the little effects you have on society as a while with your little deeds of contribution and rebellion.</li></ul><ul id="1ad75bfc-1154-80de-8862-ce4dcaada16b" class="bulleted-list" dir="auto"><li style="list-style-type:disc">M - a positive difference, a distance between two things, for example me and you, or two different logical units which are kind of unrelated.</li></ul><ul id="1ad75bfc-1154-8013-912d-ff5b96073776" class="bulleted-list" dir="auto"><li style="list-style-type:disc">N - lack of such difference, a positive connection between things.</li></ul><ul id="1ad75bfc-1154-8046-af1a-e9c24b428d7c" class="bulleted-list" dir="auto"><li style="list-style-type:disc">O - unit, a closed area, such as Zero is closed to point, but has an universe inside when you zoom with Z (you could call Z a zoom, where Y is zoomout).</li></ul><ul id="1ad75bfc-1154-8019-8264-cd561d5c36a6" class="bulleted-list" dir="auto"><li style="list-style-type:disc">P - a stepping point, where you step into new reality; or the lack of such step, where you are below the good level of being, thus such step would appear in the future. While this is “fatal” lack of something in the past, where you see at most the Posetion of this potential, a positional version or zero-point is where you overcome this, and in Laegna system of relations of time ´P or position-P, which is used as often, relates to stepping point in now, where such lack of something existed; this could be innovation or act of creativity, overcoming fears or enlightenment or satori.</li></ul><ul id="1ad75bfc-1154-808c-83fe-d23f1bee1aec" class="bulleted-list" dir="auto"><li style="list-style-type:disc">Q - quality.</li></ul><ul id="1ad75bfc-1154-8051-8d5c-f38f20c334b0" class="bulleted-list" dir="auto"><li style="list-style-type:disc">R - this is the maximum reality; ´R, when moved to top octave, sees one four in sequence of A, E, I, O and another one in sequence O, P, Q, R, so if you want maximum infinity or infinity squared, which forms it’s coordinate and also the coordinate system - space of time; this kind of infinity is called R, normally used to oppose T as a Truth or Theorem to R, a coordinate system where it can be broken or reinterpreted; where the meaning appears from your shallow initial conjectures and theorems not covering the whole set of infinite possibilities; often, R is not locally infinite, but the solution moment of your theory for example.</li></ul><ul id="1ad75bfc-1154-80c7-894a-d573f9dbd1a7" class="bulleted-list" dir="auto"><li style="list-style-type:disc">S - this is locally (at O, A) going straight, but in infinity or meaning, rather fading out (if Ie=Uu) or turning back without concrete turning point in your partial math or sensory input, so you can use this rather as observation of a day than doing any generalizations. STR is important cycle as TR is imporant opposite.</li></ul><ul id="1ad75bfc-1154-80b6-beb4-f75c44ef7490" class="bulleted-list" dir="auto"><li style="list-style-type:disc">T - theorem, ^T is Turing complex where your value implies other value to same position.</li></ul><ul id="1ad75bfc-1154-8040-becf-e924657e01cb" class="bulleted-list" dir="auto"><li style="list-style-type:disc">U - unknown.</li></ul><ul id="1ad75bfc-1154-8054-adb5-f4bf9000a315" class="bulleted-list" dir="auto"><li style="list-style-type:disc">V - not unknown, or a negative difference / distance / conflict between two things (in beginning of words especially) or the problem’s solution when in end of the words.</li></ul><ul id="1ad75bfc-1154-8031-b4d1-d20f5e15c919" class="bulleted-list" dir="auto"><li style="list-style-type:disc">W - solution for V.</li></ul><ul id="1ad75bfc-1154-80ed-aa14-f8663f7e41c6" class="bulleted-list" dir="auto"><li style="list-style-type:disc">X - the visible, actual reality as you see it directly.</li></ul><ul id="1ad75bfc-1154-80b2-8e01-e71769370caf" class="bulleted-list" dir="auto"><li style="list-style-type:disc">Y - a futuristic vision, a point in the future where good karmic cycle has been stabilized and as it continues to infinity, this already <em>is</em> infinity or part of it, not being apart from it’s straight function and oneness with itself.</li></ul><ul id="1ad75bfc-1154-80ff-a84f-e587488b866a" class="bulleted-list" dir="auto"><li style="list-style-type:disc">Z - a microscopic world, a potential, or the work and process <em>before</em> something starts to materialize. For example, in relation to building a house and going to live in it as X, the Z of the same activity would be planning to build a house and looking ideas about where to live, which would be directed to given X and thus, where this variable was smaller than itself (remember in Laegna, opposites are not contradicting or creating alternative theories, such as war against peace and prosperity, where binary war seems to get worse, ideally, but in Laegna Logecs while you can create war theorems pointing to Negotion, the Negation itself is going <em>upwards</em> and in the <em>same direction with peace</em>, and you don’t lose the peace variables in opposite operations, where the enemy getting rich for example can not be “false” to war, as “false” to war is equally when you die - having things heads-up, where R=T and they are on the correct line, you don’t have to break all your relationship when you break a part, but naturally you go straight on and don’t wobble between “good and bad”).</li></ul><p id="1ad75bfc-1154-8038-bb90-e3c39f779ba0" class="" dir="auto">
+</p><p id="1ad75bfc-1154-804e-93a6-df2e55be1c0d" class="" dir="auto">Now, use your imagination:</p><ul id="1ad75bfc-1154-802e-aac0-ff2da41b4a45" class="bulleted-list" dir="auto"><li style="list-style-type:disc">Listen the sound, for example does “k” sound like smallest unit, starting but breaking almost at the same moment?</li></ul><ul id="1ad75bfc-1154-80e9-90ed-fcf0257c32c2" class="bulleted-list" dir="auto"><li style="list-style-type:disc">Look at the shape - doesnt K look like you point a little point, perhaps U at the center or specific value, on a short segment of some line? This should be subunit complexity in subzero space.</li></ul><ul id="1ad75bfc-1154-805f-9aac-ce1ceb3d9e61" class="bulleted-list" dir="auto"><li style="list-style-type:disc">Look at the spatial logic - for example K, on real axe, is -2 and in the imaginary axe, is also -2, thus it’s a comfortable space, which is not curved and not spatially contradicting in lower frequencies (number sphere with smaller dimension where they don’t fit); rather, it clearly goes in direction of one-ness or zeroness (depending on whether you use discrete or continuous representation).</li></ul><ul id="1ad75bfc-1154-805e-9284-f069b9c4ba30" class="bulleted-list" dir="auto"><li style="list-style-type:disc">Look at the balanced system, where you need each character and together, they create a whole.</li></ul><ul id="1ad75bfc-1154-802b-a7a3-e9aeeee5c7c9" class="bulleted-list" dir="auto"><li style="list-style-type:disc">You can read those words in various directions, in various spaces and coordinate systems, getting different numbers - not one line of thought, but any complexity of ponegative frames and paradigms should give results.</li></ul><ul id="1ad75bfc-1154-80cb-9d23-cb31dbcfb60d" class="bulleted-list" dir="auto"><li style="list-style-type:disc">Balance the system, for example two-letter words with some one-letter and three-letter counterparts are rather not trivially counting 1, 2 etc, but in regards to all relations they contain a balanced system of mathematecs and logecs, where any meaning is applied and considered, which you really need.</li></ul><ul id="1ad75bfc-1154-8004-b436-f9d2074fc9da" class="bulleted-list" dir="auto"><li style="list-style-type:disc">Words in other languages are rather accepted, providing surprising results - their laegna transformations provide meaningful associations and connotiations, as the sound and shape is really analyzed based on real human vision and senses of connections, thus it’s hard-to-avoid system and it exists based on evolution in older languages, which don’t follow exactly that - reshape the exact meanings and especially viewpoints -, but evolutionarly they fail if the sounds are too different from the meanings; I really did an intuitive operation.</li></ul><h1 id="1ad75bfc-1154-80d8-9cb6-ccddb96bf358" class="" dir="auto">Laegna Spaces</h1><p id="1ad75bfc-1154-801d-b117-cbe5701478fa" class="" dir="auto">Laegna contains ten (4, 5 or 6) types of spaces - the number depends on your framework of Laegna Logic or it’s Latin implementations.</p><p id="1ad75bfc-1154-8077-bce5-e962bab4ba14" class="" dir="auto">The normal space, which is approximately the width of 1 character (1 em in font design theory perhaps), is 4/4 space, whereas 1/4 width of it would be 1/4 space. 4/4 is infinity, whereas (1 to 4) / 4 is range from zero to infinity. We also utilize -1/4, compressing characters slightly closer so that they can overlap - this means negative or subzero first deccelerative space, and it’s meant as separating digits to groups not combining them, unless using special (defined?) units. 5/4 creates an acceleration, and the space is 1.25 em.</p><p id="1ad75bfc-1154-80a4-a594-eebd14140a11" class="" dir="auto">So from -0.25 to 1.25 em, there are space widths of Laegna.</p><p id="1ad75bfc-1154-8082-aa94-ed9127ad8ee4" class="" dir="auto">Space separates words. Space-separated numbers and words are either seen as spaces replacing unknowns, U u ⋂ where with u operation (put it in the middle, in blue square and white text, or black square and white text in case you use minimal colors) means you don’t know at all what number it is, or alternatively that it’s undefined ten (like Boolean number = None in some programming languages, where “number” is the name of the variable).</p><p id="1ad75bfc-1154-80a7-a22c-d74fccf45d6e" class="" dir="auto">In this matrix of words and space-separated numbers, in the following:</p><p id="1ad75bfc-1154-8037-8902-c3be1e02ca6c" class="" dir="auto">12 15 16 19.</p><p id="1ad75bfc-1154-8042-bf2a-e7ce3901469b" class="" dir="auto">We get such structure: we have digits, probably between 00 and 99, when we go one level up in octave to turn these complete numbers into single digits; by Second Spatial Theorem of Infinity we actually don’t need special space or range for the digits, but we use the number space zoom operations or extensions to number range, where the local number is octave-down copy of infinity (which physically, if infinity would have frequencies, would have “God’s frequencies” everywhere, and if our Soul (for our purpose, the logical unit behind the logic of our appearance as separate person, unitary termosystem [vs. some random life force on material level, which is not part of actually anything and in the fractal cannot find any units, but would just float around and do it’s work - it’s not the experience of such units in tautological theory of laegna, but the case that base mathematics creates life force mappings to mathematics based on very general description, and which forms of life exist either unitary persons or also the continuous and non-personal life force, this is now matter to research with this tautological system, which would explain the values logically, and in my case doesn’t trivially and immediately follow, especially into this base theory - I can say answer is more complex than yes or no anyway, and saying that I mean what Buddha meant in similar concepts like God or actually believing something without observation]).</p><aside class="block-color-gray_background callout" data-notion-callout="" data-notion-callout-icon="💡" data-notion-callout-background="gray_background" style="white-space:pre-wrap;display:flex" id="1ad75bfc-1154-8043-ba39-cadae71cc0b7" dir="ltr"><div style="font-size:1.5em"><span class="icon" data-emoji="💡"></span></div><div style="width:100%"><p id="1ad75bfc-1154-80b3-a286-ff2e1db8faac" class="" dir="auto">Okay so with <strong>Second Spatial Theorem</strong> of Infinity we are able to see the limitations of our number scope and resolve into actual, definite meaning of digits where their number space is free; to simplify we can see each value as possible frequencies, as frequency space does not overlap easily with number space - with this, we do the inverse fourier transformation kind of operation in laegna, actually simple combinatorics of letters [binary and especially my system have log and exp in whole numbers unlike decimal system, which has irrational multiplier which is even missing the nice linearities which would give it at least some sense for human psychology and not computer science]. When the digits, seen from outer octave, are separated by infinities it basically rather puts them into infinity-sized ranges, where really any number of X can somehow exist without overcoming this limit. This way, the basic effect would be that you can see this as kind of matrix.</p></div></aside><aside class="block-color-gray_background callout" data-notion-callout="" data-notion-callout-icon="💡" data-notion-callout-background="gray_background" style="white-space:pre-wrap;display:flex" id="1ad75bfc-1154-80e1-b442-dd9e552f58d7" dir="ltr"><div style="font-size:1.5em"><span class="icon" data-emoji="💡"></span></div><div style="width:100%"><p id="1ad75bfc-1154-80e9-be9b-e7203d3459af" class="" dir="auto">Okay if you <strong>don’t understand the Second Spatial Theorem</strong>, imagine that with spaces being like line feeds, you need to normalize each number part of space-separated system into same length, and create a matrix or Laegna “number on multiple lines”, and where it’s mathematically hard to say what now happened, you could find reasonably simple operations without complex mathematical framework. Eventually you can just read the words.</p></div></aside><p id="1ad75bfc-1154-806b-a980-f134629fb5bf" class="" dir="auto"><strong>Words and sequences in numbers and words</strong></p><p id="1ad75bfc-1154-8069-848c-c27b18f981bd" class="" dir="auto">For <strong>Laegna Numbers</strong>, in multidigit number the left digit has bigger, and the right digit has smaller value. Creating the matrix with spaces has virtual digits, which go in opposite direction - starting from smaller value and ending with bigger, so the number which would contain list of historic events would rather map the normal direction of the number, growing upwards, to same equality of number system, where you can map the two axes componentwise (each component is logical element with compass / compassion, heading each letter in it’s correct direction).</p><p id="1ad75bfc-1154-8027-8d8e-fd4145067f91" class="" dir="auto">For <strong>Laegna Language</strong>, in multiletter word (which you might call multiword sentence on this <em><strong>acronym</strong></em> view, where acronym means you look at several one-digit words to turn your actual sentence into one word, where you can see the view where there are words in sentence projected from letters in a word).</p><p id="1ad75bfc-1154-80cf-a5b5-cadad3d6c8b6" class="" dir="auto">First letters of the word are smaller numbers, referring to locality, past or deeper essential meaning of the origin or source of the concept. Last letters are larger numbers, referring to the general thing or the process in infinity. The sentence has first word in the biggest digit representation, and last word in the smallest.</p><p id="1ad75bfc-1154-8088-a26b-e2891fd6e89f" class="" dir="auto">The prefix and the suffix might be present with the fact that “1/7” or pre- and post-infinitum parts of from -0.25 to +1.25 would separate both ends of the word virtually a little over infinity, where you do not change the word but you view it in two possible interpretations or paradigms, one in which words and numbers are exactly infinity-length in their local system at least, even if the infinities could relate being of different sizes, and the other where actually 1/4 over-infinity parts are added to both ends. In reality, this reading is free and you should consider, how many letters from both ends include in the infinity, and evaluate each possible case for the word to cover possible interpretations and contexts you meant; you don’t do this in real time, but contemplate about the words and the results until you have your own simple system with some logical relations (Laegna composition is creative and perhaps you have a personal style, framework or favourite theory, where different emotions or positions apply to words - still the general result should be quite coherent). Now, as pre-infinity is inversed in non-deccelerating coordinate system, whereas post-infinity is backwards inversed or “reversed” (re meaning a cycle) in regards to the middle number; anyway, the coordinate system we use accounts them directly opposites of each other to create real opposition and not cancel it by the fact that if we reverse both, they are not in opposition, but in opposition to the word - rather the outside, bigger or future is kind of conflicting to your personal circle or contributing to it, coming from outer circle. As it’s inversed and reversed in different directions, the case of prefix and suffix themselves being opposites is mathematically stronger than the small opposition they both have to the word itself, and the future or the surrounding scope is rather unknown if you don’t include it in the calculation, in terms and not regards of this calculation.</p><p id="1ad75bfc-1154-80e5-9306-d0427a2f5e1d" class="" dir="auto">So you have a word predetermination. I can see two prefixes - pre <em><strong>and</strong></em> de. One suffix - tion <em><strong>or</strong></em> ion. I can also measu 1/7 or 1/6 relations and relative angles of oppositions. In all cases, trivially I use my language gut or the rules of the etymological root as well, since it matters our psychology about the words and their logic is not limited to Laegna, but also to common reason and evolution of sound, where it needs to fit our symbolic instincts and necessity for common understanding and standardization. Anyway, “ion” and “tion” in reverse are “noi” and “noit”, whereas “pre” and “de” are not reversed. The word deseed would be another case, where suffix do not exist but there must be an infinity, so we can see “ed” as the suffix for consideration that it gives us at least something to analyze. We would see equal prefix and suffix.<div class="indented"><p id="1ad75bfc-1154-800d-9e91-d0f1ad058fea" class="" dir="auto">Given this all, “pre” is the internal, local thing; whereas “tion” is the global thing it belongs into.</p></div></p><p id="1ad75bfc-1154-80a3-8508-f5bdde8a1d60" class="" dir="auto">
+</p><p id="1ad75bfc-1154-8091-acce-dd0c4061aa4c" class="" dir="auto"><strong>Second, we need to utilize our instincts, abilities etc.</strong></p><p id="1ad75bfc-1154-80ca-8933-fe2665023608" class="" dir="auto">For example while S and Z are very similar, and infinities easily reverse things, we can assume that S could be in finity what Z is in infinity, or kind of opposite in relation to x axe. Upper and lower directions are E and I, left and right are O and A, where we rotate or invert numbers. Russian “i” is like mirrored latin “n” and while incorporating Laegna ideas into Russian language, they would resonate a certain composition; while Russian would reanalyze the numbers utilizing the facts that in letters, sharp corners mean infinity angles and round corners mean local angles, less importantly lines can reach infinities while rounds are rather finite, and in regards to coordinate system, heaven is upwards and steady work is frontwards, so imagine what happens in diagonal line front and upwards - indeed, it’s approaching the balance. So now based on the diagonal law, analyze Z and it’s given meaning with function diagrams you can possibly paint, which should resolve into several, equally true, meanings!</p><p id="1ad75bfc-1154-802f-9a8d-d676943b6ff5" class="" dir="auto">Another example is Laegna word “impa”. “Im”, as in “impersonating”, or “immanent”, is coming from outside and penetrating you, and “pa” among other things is related to patents, where it started from lacking the position “a” and broke through with posetion-overcoming or innovative approach “p”; which meanings you can now check in dictionary - remember that “m” separates, but not from you but from universe; “m” and “n” often work where the absolute reality and wholeness is “connected”, and separate entity is “disconnected”, leaving you strong assumption that where relevant, the “unit” you first think of is yourself, the basis of your theory. Imagine that “mi” rather means me in somewhat negotive sense, than you (to achieve componentwise alignment of multidimensional laegna numbers to one dimension, often approaching one letter, opposites are often in reverse or in slight angles so that when you take all the different qualities, normalize the numbers and make sure of the compass that for example “e” value on this component would mean rather innovation or overflow than “inner space”, rather “i” - many dimensional and numerical tricks allow rather to have each component heading up and being natural parts of psychological number system, where they have funny connotiations to Latin meanings, which still allow the contextual use).<div class="indented"><p id="1ad75bfc-1154-8070-8c13-cb97e484aa3f" class="" dir="auto">“Impa”, as a negotive word with bad energy, is impossible to spell without putting the 1/4 space into the middle - it would crack the sound frequencies or something. Only in very specific situation am I able to do this, but if you need logipedic help you should consider it’s rather special case to notice than standard language. This word, whether you write 1/4 space to show there is slight break or pause between “im” and “pa” almost unavoidably and without singing or language stretch; using our language intuition and the fact that sound frequencies, mathematical numbers, poetic meanings and more general theorems you make for your own explanations should all fit in Laegna, and factors such as however you reflect X it will remain X would remind you that if you cannot actually write the reverse, the first level of meanings contains strong U factor in it’s direction not there in Z and Y; while I have made systems to show the direction of X, such things even if they exist are not very normalized. Rather, having reflections of each number does not provide you square or a box, but unavoidable creates a complex shape and your task is sometimes to avoid that, for example not trying to use the whole system or really having notion to show what is meant, but in more normalized, standard Laegna for general readability, you consider deeply what means that “letters are mathematical functions by their shape” and “sounds are actual vibrations of those numbers” and “poetic connotations matter, for example ‘pidi’ means ‘backwards’, but using ‘pede’ for upright is really wrong for all my instincts, rather I see that two ‘e’’s as a sequence, where the growth creates linear non-growing relation, can heavily introduce unremovable posetives and you rather follow your natural instinct than creating perverse words; assuming that the word is rather what you hear“; letters or digits in numerals of complex number space are indeed normalized as computer relies less on the shape and sound, and more on the automata rules of numeric values, where the poetry comes in from the point it starts to interact with life, for example in AI system programmed on simpler math framework. We have general reasons to have both formal language and math; in this context “pede” would really just seem strange, but this is really up to the future what you decide about this strangeness - perhaps it’s not faking your business results for how numbers would remind of words; we almost inevitably have just more or less random factor where all the numbers appear, in income and outcome and other measurements, and thus the meaning of a number, you should treat it as a doctor would treat your ass, with rather professionalism - but a president candidate, with all his effort, would probably be able to normalize the coordinate axes and not write serious insults large below his image, where in infinity really bad sentences would sometimes appear just insulting the same man or calling to crime; I think switch to more dimensional number then ..but if you normalize to end result where you rather use “e”, “o”, “a” and “i”, then i would sound a little bad in contexts, but you really use it adequately then; so with general numbers it’s not a problem. If you manage to normalize your numbers extremely well, “e”-”e” linear could be improbable even in numbers; I tried many things like “tete”, but it’s rather a heavy speedup how one “pede” would measure an age (it’s the actual posetive that the girl is imagined or projected to have bigger age than she has, in Laegna either “posetive age” or “è age” or for example “ogì” which means something like times of when people did eat humans, [if this even exists as people have opinions here, but we can see some bad traits in the past following rather todays standards]).</p></div></p><p id="1ad75bfc-1154-8053-9ff4-d16520004eb1" class="" dir="auto">
+</p><p id="1ad75bfc-1154-80b4-a178-df8761e45687" class="" dir="auto"><strong>Accents</strong></p><p id="1ad75bfc-1154-8052-b52b-c49ad28197ce" class="" dir="auto">Laegna words have numerous accents:</p><ul id="1ad75bfc-1154-8026-b434-f6db9c7c8024" class="bulleted-list" dir="auto"><li style="list-style-type:disc">˝ - e line</li></ul><ul id="1ad75bfc-1154-8011-bd81-ead82780c550" class="bulleted-list" dir="auto"><li style="list-style-type:disc">´ - a line</li></ul><ul id="1ad75bfc-1154-8098-ac71-ee7ed59f67ba" class="bulleted-list" dir="auto"><li style="list-style-type:disc">˙ - u line</li></ul><ul id="1ad75bfc-1154-80ac-bfcf-cbc2188cc3b7" class="bulleted-list" dir="auto"><li style="list-style-type:disc">` - o line</li></ul><ul id="1ad75bfc-1154-80fe-a0db-c9fa0bf879ec" class="bulleted-list" dir="auto"><li style="list-style-type:disc">`` - i line</li></ul><ul id="1ad75bfc-1154-80b6-babd-f104c59d4359" class="bulleted-list" dir="auto"><li style="list-style-type:disc">¨ - ⋂ line, the mystical reality of outside or the women word in one letter (you have to zoom or rather yoom inside).</li></ul><ul id="1ad75bfc-1154-8037-aec6-f83688ee253c" class="bulleted-list" dir="auto"><li style="list-style-type:disc">^ - situation temporarly good (arrow pointing up) or temporarly bad (instead considering the arrow outside to infinity)</li></ul><ul id="1ad75bfc-1154-802d-981b-c79b368ffb43" class="bulleted-list" dir="auto"><li style="list-style-type:disc">ˇ - situation temporarly good, in local interpretation, or temporarly bad in regards to infinity</li></ul><ul id="1ad75bfc-1154-80ed-91d9-c4ea6b63b2a1" class="bulleted-list" dir="auto"><li style="list-style-type:disc">~ - this is waving like S, with local conditions differing from global conditions.</li></ul><ul id="1ad75bfc-1154-8068-881f-e0bf0d7cc6da" class="bulleted-list" dir="auto"><li style="list-style-type:disc">~~ - this is doing it twice.</li></ul><ul id="1ad75bfc-1154-80b7-b630-e0db4a255cce" class="bulleted-list" dir="auto"><li style="list-style-type:disc">As every rule is exact mathematical function representation, with one time meaning local, two times meaning infinity, three times meaning numbers where you already cannot count but which are not exact infinity and four times meaning infinity in power; where below there are two and above one or two accents correspondinly.</li></ul><p id="1ad75bfc-1154-8096-be60-d8b2a6862c3d" class="" dir="auto">
+</p><p id="1ad75bfc-1154-80f3-b1fd-eb7d479cbc44" class="" dir="auto">Important constants are R and T with ^ or ˇ accent, where they mean Turing and Riring or Rering paradoxes: one, where assigning one value to your variable actually gives it another value, so that you cannot catch that it would equal to itself; in other case, once you recognize your way it would change, so you cannot know where you are heading because you are heading only where you don’t know. Tureng or Tareng and Rereng or Rareng are solution codes for different paradoxes, as “ring” is negative or rather neutral, whereas “reng” is the position, the r-engine (english “ing” ending is accomplied by “eng”, which means engine or goaled process instead of something simply happening cycularly or continuously; engine, indeed, wants this to happen. R is the infinity and T would be in this modification an infinitesimal right next to infinity, which would be in infinities scale perhaps smaller than zero, and slowly slow down your number so that when you pass infinity, it would rather switch it’s direction or value, depending on how you exactly prepare the math and the coordinate system).</p><p id="1ad75bfc-1154-8038-bd4b-fe8286e982b8" class="" dir="auto">
+</p><p id="1ad75bfc-1154-80c3-92f9-d54d5e42966e" class="" dir="auto">Accent above is either extravert or about bigger things or the social space in context of psychology and social sciences; in normalized use of Laegna it would be any accent, where negative value makes it point downwards. Where it’s U-position or the accent is alone or additionally below a letter, it’s also more or less normalized but below is the introverted value. The simples thing is to show how a person or the force you describe gives introvert values to it’s conceptions and goals, where the introvert-projected space would be equal or differ to extrovert-projected space, most typically simply meaning that you might be delusional if your personal value is upwards, but real value downwards; it could be denoted by simple posetive, but in non-normalized Laegna we get closer to many nuances, where this writing has simply more digits and dimensions to complify your algorithm.</p><p id="1ad75bfc-1154-8019-9a4e-eddf6941dcb7" class="" dir="auto">Accent left is on O position, and right is on A position, where the number in lower octave like T numbers vs. R numbers (I and E) would also mean space or complex part as under and above mean real part. The A of previous letter might be O of the next - it’s good but if you don’t like, have small spaces of accent-size, which you can still read; if it’s not clearly visible, still the left digits are more connected to left and the right digits to the right bigger digit, where the numbers flow continuously and the U in your vision and psychology is aligned to similar U appearing in math, so you flow frontwards through the math and language, not looking it as a square of logic from the left side or up side when it’s on the floor; the latter view easily becomes to be in Latin, where numbers are not active representers as in taú ponegator (meaning a machine, where the values and opposites can shift without redefinitions, so the machine is able for <strong>Theorem of Incompleteness</strong> - to learn, for example, consciously and to set goals, also to understand concepts of having less precise results and working to make them more precise).</p><p id="1ad75bfc-1154-8083-a5e1-fa2f7a0f39cc" class="" dir="auto">You can replace accents with small letters and digits above and below the letter and write even long sequences / lengths, altough it needs a reason to accept it as normalized; it’s not critical to have normalized Laegna, for example in poetry book you would easily have opposite direction to have a letter so complicated that nobody would understand, or even a letter in kind of paradox perhaps if you can find some.</p><p id="1ad75bfc-1154-8087-b917-ef758a9cf0cf" class="" dir="auto">In diagonals, there are the infinity numbers, you can use I, O, A, E with two upwards digits. The function of growth would mark topright corner as E, bottomleft as I, topleft as O and bottomright as A. Those directions sometimes change, but we need to consider something more “standard” and something more “specific” or “personalized”, where we don’t spend time for any kind of configurations here, or in language in any kind of surrealistic transcendendions where we could finally reach.</p><p id="1ad75bfc-1154-8045-b4b3-ed81b6286e14" class="" dir="auto">The exponent factor and base would be in normal positions, not in diagonals but in upper and lower parts, where the upper part has the upper line equal to the one of the letter, and the lower part has the lower line. On the other side of the base part, on left, there is the I or the case where you take root powers, where imponents are temporarly seen kind of “positions”, going directly that way and utilizing the negative or negotive components of the number; on left side from the exponent factor there is A, which correlates to that number in regards to static truth perhaps the contextual system. “Ta”, for example, would mean “him” like in Estonian but in this context it’s theorem A, an actual theorem space of proven theorems, where “Te” comes from rather chinese (<strong>Tao</strong> (道) and <strong>Te</strong> (德) are fundamental concepts in <strong>Taoism</strong>; Tao visibly connecting the opposites where the theorem would positively fall from position to negation; Taù is the automatic or logical counterpart to Tao, altough also including Tao itself as it’s operations or tautological and intuitive insights; generally it’s the Laegna Tao supporting spireason, where you don’t want to have debates with chinese - the meaning maps Tao, but it’s kind of different to do it in rational and spiritual, rather than mystical scope, so we leave Tao rather for chinese-type of intuitive understanding, and for use of exactly that word one can criticize me in being too technical and rational, too material for such a heavenly vision they could have; so we somewhat disctinct the logical machine and mystical-poetical literature into different intonations, but not exactly and completely into different conceptions).</p><p id="1ad75bfc-1154-808a-a930-e4ba1a78b209" class="" dir="auto">
+</p><p id="1ad75bfc-1154-8042-b342-e67bd084708d" class="" dir="auto">You also have accents for whole words - either on right-top, little bigger than the accent of the last character in the same position would be; you would miss it easily with the character’s own right-top accent in case you are unfamiliar with the font and it’s exact sizes, but the last character of the language is the biggest, and having an accent there would have similar effect, where accent of one letter affects the whole word. Again, visual imperfection and meaningful imperfection fit. Alternatively, to be more clear, draw a curve over the word connecting it like “(” in 90-degree rotation, stretched to be above the word, and have the whole-word accent here. This accent is sometimes unusual, but it would allow to manipulate the semantic structure like you do with acronyms.</p><p id="1ad75bfc-1154-800b-96d2-d14c077228f3" class="" dir="auto">
+</p><p id="1ad75bfc-1154-8082-9aec-e53cc7b9fcc8" class="" dir="auto"><strong>Opposites</strong></p><p id="1ad75bfc-1154-80f9-b6ec-dc55c44a419b" class="" dir="auto">
+</p><p id="1ad75bfc-1154-80b1-ba96-e87d5d28b384" class="" dir="auto">Laegna differs in opposites:</p><p id="1ad75bfc-1154-809b-a371-dbb8b4b93349" class="" dir="auto">
+</p><p id="1ad75bfc-1154-8003-ab31-dfd6a0abd882" class="" dir="auto">Past is negative, future positive, like we would expect.</p><p id="1ad75bfc-1154-804a-b555-c8fc9f1b02ed" class="" dir="auto">
+</p><p id="1ad75bfc-1154-8043-97a8-d79f0cd0dd10" class="" dir="auto">Usually we use destance instead of distance:</p><ul id="1ad75bfc-1154-801b-a7d2-e604fae21a3e" class="bulleted-list" dir="auto"><li style="list-style-type:disc">Destance: E is closer, I is further in terms of distance of two people; altough E is extrovert, connected world and I is introvert, disconnected world where infinity appears as prurality and negative infinity as internal metaconnection, where zero or sometimes negative infinity where we have strong opposites on other axes or another reason. I is also “me” and E is “you”, connecting that “closer” is related to you and “farther” to “me”, a separate part of the whole.<ul id="1ad75bfc-1154-8041-b458-e863f4a3ce4d" class="bulleted-list" dir="auto"><li style="list-style-type:circle">Use this for dimension simplification: where very different meanings of I and E fit, you can do componentwise alignation to have R=T, and then convert for example the median or the average of the resulting numbers into single number or single digit, to remove the number complexities and have the psychological effects and understanding rather than scientific talks and masterpieces of rationality. KISS is the name of engineering principle to apply here.</li></ul><ul id="1ad75bfc-1154-800f-b122-c21cf8a8256e" class="bulleted-list" dir="auto"><li style="list-style-type:circle">Being “apart”, for numbers, sometimes means they are in distant realms and have no connection at all; digitwise, letters “E” would mean any connections and letters “I” any lack of connections, where IIII might mean being in completely separate world - hard to achieve with normal way of distances growing where we are futher apart.</li></ul><ul id="1ad75bfc-1154-80c5-9eb1-f294691921cb" class="bulleted-list" dir="auto"><li style="list-style-type:circle">E is supposed to be good and I to be bad, and here we don’t like that it’s better to not make friends, which would appear.</li></ul></li></ul><ul id="1ad75bfc-1154-80dc-aadb-f6dd328b96e1" class="bulleted-list" dir="auto"><li style="list-style-type:disc">“Distance” in unmodified form means I is closer and E further.</li></ul><p id="1ad75bfc-1154-808f-b4f5-e0ad15a4ed53" class="" dir="auto">
+</p><p id="1ad75bfc-1154-8084-bf31-ff3f1d9256b3" class="" dir="auto">Usually we switch the meanings of small and big:</p><ul id="1ad75bfc-1154-8061-a2e3-e3172d480642" class="bulleted-list" dir="auto"><li style="list-style-type:disc">Small, in Laegna, is positive word: meaning you use less resources for the result.</li></ul><ul id="1ad75bfc-1154-8032-90d0-f2af6d703329" class="bulleted-list" dir="auto"><li style="list-style-type:disc">Big is negotive, like a corporation wasting it all or the monopoly, where we can see inefficiencies.</li></ul><ul id="1ad75bfc-1154-80e2-a665-c6169e6ceaab" class="bulleted-list" dir="auto"><li style="list-style-type:disc">On posetive axe, Smoll is small in the sense of having less of the positive resources or energy.</li></ul><ul id="1ad75bfc-1154-8037-af99-fb7775be1c2f" class="bulleted-list" dir="auto"><li style="list-style-type:disc">On negotive axe, Tec is the positive word of for example, utilizing a technology all over the world or having the science unions; this is correlated to techniques and technologies, which would indeed be applied everywhere and still make it <em>smaller</em>, for example the necessary input.</li></ul><p id="1ad75bfc-1154-8059-87f3-ceafd9b366b2" class="" dir="auto">
+</p><p id="1ad75bfc-1154-80fa-87f8-c26b33a18168" class="" dir="auto">I play a lot with strong and weak:</p><ul id="1ad75bfc-1154-801d-85e9-e56902ca61aa" class="bulleted-list" dir="auto"><li style="list-style-type:disc">Weak could mean delicate, a person who manages to have it all without disturbing others.</li></ul><ul id="1ad75bfc-1154-8038-8756-ddaa95a6be37" class="bulleted-list" dir="auto"><li style="list-style-type:disc">Strong could mean an overprotective person.</li></ul><p id="1ad75bfc-1154-80e8-a68b-f0517f74dd51" class="" dir="auto">These meanings are easy to come when I see people busy with powers they don’t need, the vain attempts for <em>sensory pleasure</em> as Buddhist would call it - the posetive appearances.</p><p id="1ad75bfc-1154-80c1-b1c7-e05dee24364b" class="" dir="auto">
+</p><p id="1ad75bfc-1154-80a0-b878-e3f1eba14e58" class="" dir="auto">Laegna contains a theorem r↔, r switch, which means each word always has a component in opposite direction. “k” is the letter which signifies that once you reach your ideal, relatively you are pressured to reach the opposite ideal - in I Ching, symbol of Heaven, we still see that yang would break when it’s exceed in strength, which is a Taoist theorem <em>of glass and ice</em>. Also, in laegna when you say “opposite”, you mean rather four, but in many cases you have R and T united, componentwise synchronous, into one word and then you use something visually similar to binary, and often understandable in binary terms.</p><p id="1ad75bfc-1154-8009-a7c6-da0532ccc3a0" class="" dir="auto">
+</p><p id="1ad75bfc-1154-80c0-8fe9-f67147633ddb" class="" dir="auto">Consonents and vocals</p><p id="1ad75bfc-1154-80c0-8413-f72a5ce05c3c" class="" dir="auto">Numbers can mean:</p><ul id="1ad75bfc-1154-80c0-a73f-d0d5455fac45" class="bulleted-list" dir="auto"><li style="list-style-type:disc">AE is from A to E, AIE is starting from A pass I and then E. Because each component is mapped with separate infinity or in special combinatoric way, it’s still a straight line not a curve, despite appearing as curve when you are not in the system of octaves but in the one of actual values. There are complex mappings, but despite different directions of words and numbers letter- and wordwise, the time always passes from right to left, in numbers, words, sentences and space-separated numbers; unless your component analysis makes it difficult in which case you have special definitions, but you want to keep the psychological and language values rather meaningful than falling into abstract and surrealistic realm, which might exist in the real problem or number space you must have. With more complex solutions, it’s often more normalized, but indeed there are special cases and preferrations and when I speak about “normalization”, you have rather your unique style and readers, who might be for example so intelligent that they really do not stop at uttmost complexities - remember this might violate KISS unless you are young and just head to some impossible things before you get practical and minimalistic (and this is allowed, as for old <em>success</em> is important, but for young rather <em>educational value</em> matters, where compelx solutions to simple problems could even be of use, despite being the worst case - complex solutions to complex problems are sometimes required even in real world, but we have a population of humans, not geniuses, and population of genius would statistically still have supergenius; rather than growing the complexities of numbers, grow your depth of understanding). Angular numbers end with degree symbol.</li></ul><ul id="1ad75bfc-1154-8032-991c-c3d3afbd8123" class="bulleted-list" dir="auto"><li style="list-style-type:disc">Sometimes, AE means on higher digit (of word) it’s E and on lower, it’s A. Real numbers end with square in position and size of degree symbol.</li></ul><ul id="1ad75bfc-1154-804e-8daf-edc79d253f9c" class="bulleted-list" dir="auto"><li style="list-style-type:disc">Sometimes, they exist in octave space. Where with some letters, such as mapping with Z and X, you project your letters easily there, a pyramid pointing upwards would mean it’s frequential (matematecs space) or octave (logecs space) number.</li></ul><p id="1ad75bfc-1154-807b-be80-e0774a6408be" class="" dir="auto">
+</p><p id="1ad75bfc-1154-8034-bb41-e42db68ec547" class="" dir="auto">Consonants and vocals:</p><ul id="1ad75bfc-1154-806e-b192-fa94ff9f3240" class="bulleted-list" dir="auto"><li style="list-style-type:disc">Ti - i is on axe T, because consonants form axes, on positive side but with negotive value; finally expressing either negotive you, or negotive principle existing in Nature.</li></ul><ul id="1ad75bfc-1154-803b-b2f4-e4e230649ec6" class="bulleted-list" dir="auto"><li style="list-style-type:disc">it - here the negotive value is on negotive position of axe T; this position for this number might be proper, so it’s rather i than ì (dot on i means it can neutrally be both, as lack of action in the world of other priorities is as close to actual counteraction as one can be, unless it’s a completely separate entity or unrelated realm).</li></ul><ul id="1ad75bfc-1154-8032-b347-ec3c462c4e5e" class="bulleted-list" dir="auto"><li style="list-style-type:disc">ere - r, the final infinity, has e both in lows and highs; this is the vivid life, the magical journey or successful career.</li></ul><ul id="1ad75bfc-1154-8067-9948-ccb2a889aa40" class="bulleted-list" dir="auto"><li style="list-style-type:disc">ir - in Laegna, this means such death or disappearance that reincarnations closely do not exist, exist in the sinus vibrations, which tend to be with less and less frequency. You could use “ire” for temporary death. It rather means that i on axe of r is near-nothing. If time consists of four parts on I, O, A, E, and each part expresses an infinity or it’s power, from center point of growing (good) energy function (as for me, information energy is related to entropy, rather than opposite, as I like more memory not bigger chips, and I see energy in information); to backwards, there is the infinity of infinite times, 2013 story is what could be in the middle, and in future there is inside the same length of infinity, but outside I think the actual energy, not perhaps the physical energy in conservation laws, is creating love, integration, unity and synergy, where the effects with and without would give a relation of actual perpetuum mobile, where the rewards are either <em>earned</em>, philosophically or by rosetion coming from inside, not <em>statically there</em>, where you don’t have additional energy forms, but rather direct physical energy of things you can do like fishing and washing dishes rather than serious progress, innovation and growth and development; between those lines there is efficiency, which is comparable to having spiritual perpetuum mobile.</li></ul><ul id="1ad75bfc-1154-8070-a748-ec4df79b2d24" class="bulleted-list" dir="auto"><li style="list-style-type:disc">Two consonant rule: in “real”, it’s hard to say whether it’s prefix “re” with higher (e) r and high l (with l within “a” value). Alternatively, “ea” in relation to r is it’s higher value pointing downwards and in relation to l, the lower value of l is pointing downwards, but not to real lows. When they are not pointing somewhere, but connected to number sometimes the first number is more important than the second one, where each letter expects different directions and projections in it’s own context - “R” can be really strongly on position “e”, coming from “a”, which looks opposite but is supported to fact that “L” as axe is really smaller than “R”, with left being infinitesimal of global number, while right is rather the local number in it’s completeness - then, associating L with bigger and R with smaller number could also mean that we do this backwards, and this is often rather not meaningful - but rael, indeed, related to estonian and the laegna case also that “rae” is the high place where occurs the governing, especially in Estonian old language; we can see that we cannot escape the positive meaning - where “riot” would rather seek to destroy or endanger both reality and the governance, and roit also means something negotive (I don’t have my dictionary here at all now, I think I wrote this one down what I meant back then). You can analyze real languages also about patterns, which exist - as I said, magically, laegna transformations and combinations make sense, so you get existing words or very similar words with not the same, but trickily associated meanings where it’s not impossible to mean the same or to use sentences from older language, where context could matter.</li></ul><p id="1ad75bfc-1154-80c2-aaee-d339a460ccf6" class="" dir="auto">
+</p><aside class="block-color-gray_background callout" data-notion-callout="" data-notion-callout-icon="💡" data-notion-callout-background="gray_background" style="white-space:pre-wrap;display:flex" id="1ad75bfc-1154-8014-9f33-eff2dc269c10" dir="ltr"><div style="font-size:1.5em"><span class="icon" data-emoji="💡"></span></div><div style="width:100%"><p id="1ad75bfc-1154-80de-bddf-c8b99a79e22e" class="" dir="auto">Consonants, letters on imaginary axe except where it’s “1”, represent axes or conceptions. Vocals, only the 6 letters UIOAE⋂ are rather emotional, the numeric qualities rather of good and bad associated with them. Vocals relate to nearest consonants, either arranged to directions of time or having prioritized, real value first or closer, and it’s nuances farther apart from the consonant.</p></div></aside><p id="1ad75bfc-1154-80d9-815e-d90f634ad205" class="" dir="auto">
+</p><p id="1ad75bfc-1154-80c2-936f-f56ea6ec10d8" class="" dir="auto">In Laegna number systems, consonants also as imaginary components introduce space effects very easily, and with the numbers the normal space appears, where the operations see more like abstract number, but with the meaning you give it they behave well if you think consonants create the number space and vocals associate it with some actual, meaningful value of fundamental foundation or emotion not rather the “dead”, cold conception of absolute. Indeed, both have deep meaningful associations and implications / deductions, and both have real values, but it’s hard to say whether “e” is an axe or rather your success, it’s hard to imagine otherwise.</p><p id="1ad75bfc-1154-80c0-bd2e-c1a7140206d1" class="" dir="auto">
+</p><p id="1ad75bfc-1154-80ff-8f3b-cac589fd5932" class="" dir="auto"><strong>Laegna Complex Numbers</strong></p><p id="1ad75bfc-1154-80c7-9fef-daaa50224d2a" class="" dir="auto">
+</p><p id="1ad75bfc-1154-80c6-b952-ecf5e9659d4a" class="" dir="auto">This is the table of Laegna complex numbers of scientific use, where unknowns head to ⋂, rather resolvable value in infinity of measurable scope (when you don’t have a value, you expect to solve it, not having the unknowns in your system):</p><table id="1ad75bfc-1154-8035-a493-d5250933a20a" class="simple-table" dir="ltr"><tbody><tr id="1ad75bfc-1154-8015-b955-f2d04253e90a" dir="ltr"><td id="]thy" class="" style="width:35px"></td><td id="i}Pq" class="" style="width:35px"><strong>A</strong></td><td id="I}zt" class="" style="width:35px"><strong>O</strong></td><td id="&lt;qc=" class="" style="width:35px"><strong>I</strong></td><td id="ggKj" class="" style="width:35px"><strong>E</strong></td><td id="iIm~" class="" style="width:35px"></td><td id="H=yI" class="" style="width:35px"></td></tr><tr id="1ad75bfc-1154-80e5-a166-db2a3f6783dc" dir="ltr"><td id="]thy" class="" style="width:35px"><strong>E</strong></td><td id="i}Pq" class="" style="width:35px">E</td><td id="I}zt" class="" style="width:35px">F</td><td id="&lt;qc=" class="" style="width:35px">G</td><td id="ggKj" class="" style="width:35px">H</td><td id="iIm~" class="" style="width:35px"></td><td id="H=yI" class="" style="width:35px"></td></tr><tr id="1ad75bfc-1154-80c2-863b-c9d280c076eb" dir="ltr"><td id="]thy" class="" style="width:35px"><strong>A</strong></td><td id="i}Pq" class="" style="width:35px">A</td><td id="I}zt" class="" style="width:35px">B</td><td id="&lt;qc=" class="" style="width:35px">C</td><td id="ggKj" class="" style="width:35px">D</td><td id="iIm~" class="" style="width:35px"></td><td id="H=yI" class="" style="width:35px"></td></tr><tr id="1ad75bfc-1154-809e-96ab-f3e483751a31" dir="ltr"><td id="]thy" class="" style="width:35px"><strong>U</strong></td><td id="i}Pq" class="" style="width:35px">U</td><td id="I}zt" class="" style="width:35px">V</td><td id="&lt;qc=" class="" style="width:35px">W</td><td id="ggKj" class="" style="width:35px">⋂</td><td id="iIm~" class="" style="width:35px"></td><td id="H=yI" class="" style="width:35px"></td></tr><tr id="1ad75bfc-1154-80ee-9fe7-d0bd463fd49f" dir="ltr"><td id="]thy" class="" style="width:35px"><strong>O</strong></td><td id="i}Pq" class="" style="width:35px">O</td><td id="I}zt" class="" style="width:35px">P</td><td id="&lt;qc=" class="" style="width:35px">Q</td><td id="ggKj" class="" style="width:35px">R</td><td id="iIm~" class="" style="width:35px">S</td><td id="H=yI" class="" style="width:35px">T</td></tr><tr id="1ad75bfc-1154-80ac-875d-d24b23dfd152" dir="ltr"><td id="]thy" class="" style="width:35px"><strong>I</strong></td><td id="i}Pq" class="" style="width:35px">I</td><td id="I}zt" class="" style="width:35px">J</td><td id="&lt;qc=" class="" style="width:35px">K</td><td id="ggKj" class="" style="width:35px">L</td><td id="iIm~" class="" style="width:35px">M</td><td id="H=yI" class="" style="width:35px">N</td></tr></tbody></table><p id="1ad75bfc-1154-801b-86ee-f8fb05470487" class="" dir="auto">
+</p><p id="1ad75bfc-1154-80e5-adfb-d5a209fcb898" class="" dir="auto">This is the table of Laegna complex numbers of philosophical use (unkowns point to omega with tilde, õ-õõmega while it might differ slightly from letter of greek), where õ-õõmega means the philosophical value you never intent to calculate so you do rather the philosopher’s thing to incorporate the unknown; the table seems very similar to scientific complex, but rather it’s having an important difference in it’s global direction and you use it for a different purpose:</p><table id="1ad75bfc-1154-80ae-9042-d6bce4b3596f" class="simple-table" dir="ltr"><tbody><tr id="1ad75bfc-1154-8035-8d7b-e58dcf5706e5" dir="ltr"><td id="]thy" class="" style="width:35px"></td><td id="i}Pq" class="" style="width:35px"><strong>A</strong></td><td id="I}zt" class="" style="width:35px"><strong>O</strong></td><td id="&lt;qc=" class="" style="width:35px"><strong>I</strong></td><td id="ggKj" class="" style="width:35px"><strong>E</strong></td><td id="iIm~" class="" style="width:35px"></td><td id="H=yI" class="" style="width:35px"></td></tr><tr id="1ad75bfc-1154-804e-b308-dd3d35bca074" dir="ltr"><td id="]thy" class="" style="width:35px"><strong>E</strong></td><td id="i}Pq" class="" style="width:35px">E</td><td id="I}zt" class="" style="width:35px">F</td><td id="&lt;qc=" class="" style="width:35px">G</td><td id="ggKj" class="" style="width:35px">H</td><td id="iIm~" class="" style="width:35px"></td><td id="H=yI" class="" style="width:35px"></td></tr><tr id="1ad75bfc-1154-80c4-83f9-df7acfd08e66" dir="ltr"><td id="]thy" class="" style="width:35px"><strong>A</strong></td><td id="i}Pq" class="" style="width:35px">A</td><td id="I}zt" class="" style="width:35px">B</td><td id="&lt;qc=" class="" style="width:35px">C</td><td id="ggKj" class="" style="width:35px">D</td><td id="iIm~" class="" style="width:35px"></td><td id="H=yI" class="" style="width:35px"></td></tr><tr id="1ad75bfc-1154-8068-a0ae-fd0df4f3b76a" dir="ltr"><td id="]thy" class="" style="width:35px"><strong>U</strong></td><td id="i}Pq" class="" style="width:35px">U</td><td id="I}zt" class="" style="width:35px">V</td><td id="&lt;qc=" class="" style="width:35px">W</td><td id="ggKj" class="" style="width:35px">Ω̃</td><td id="iIm~" class="" style="width:35px"></td><td id="H=yI" class="" style="width:35px"></td></tr><tr id="1ad75bfc-1154-807b-a5c3-c6639008c1f3" dir="ltr"><td id="]thy" class="" style="width:35px"><strong>O</strong></td><td id="i}Pq" class="" style="width:35px">O</td><td id="I}zt" class="" style="width:35px">P</td><td id="&lt;qc=" class="" style="width:35px">Q</td><td id="ggKj" class="" style="width:35px">R</td><td id="iIm~" class="" style="width:35px">S</td><td id="H=yI" class="" style="width:35px">T</td></tr><tr id="1ad75bfc-1154-80f0-acf6-e6e7b922e81a" dir="ltr"><td id="]thy" class="" style="width:35px"><strong>I</strong></td><td id="i}Pq" class="" style="width:35px">I</td><td id="I}zt" class="" style="width:35px">J</td><td id="&lt;qc=" class="" style="width:35px">K</td><td id="ggKj" class="" style="width:35px">L</td><td id="iIm~" class="" style="width:35px">M</td><td id="H=yI" class="" style="width:35px">N</td></tr></tbody></table><p id="1ad75bfc-1154-80f2-90eb-c4c8567e01a0" class="" dir="auto">
+</p><p id="1ad75bfc-1154-80ca-9107-e15e5708f950" class="" dir="auto">Real part: IOAE has the middle, the context or no-value point at A, as the T itself is on position.</p><p id="1ad75bfc-1154-80d0-8c86-d8bc8db2d2ba" class="" dir="auto">Imaginary part: OPQR is having it’s neutral, non-assigned value at O, where it’s rather spatial or contextual or R value, and the <strong>space</strong> in Laegna is <em>under</em> the <strong>time</strong>, such as you using I and E, Z and Y - indeed, when you convert the numbers, you always expect it to be so.</p><p id="1ad75bfc-1154-80f1-80b2-ded2d8fee676" class="" dir="auto">
+</p><p id="1ad75bfc-1154-80f8-bdaf-fed8b8a87ae4" class="" dir="auto">Other letters are all consonants, thus their real number value is hardly A or 1 (neutral), but rather doing something with space and the axes.</p><p id="1ad75bfc-1154-8091-8171-fbaa0c75113c" class="" dir="auto">
+</p><p id="1ad75bfc-1154-802d-b7b7-f579336ee66f" class="" dir="auto">With these tables, you associate the numeric position with meanings, leading you to invent new numbers and combinations - while I have some long laegna words for complex ponegations, I rather still use more or less english and estonian; while for 1, 2 and 3 digits words and some little longer, I have really good vocabulary of the simple, primitive essences, for example:</p><ul id="1ad75bfc-1154-80b4-b4d7-ea0c1f71e4f2" class="bulleted-list" dir="auto"><li style="list-style-type:disc">Tae means theorem heavily upwards, which is heaven like “Taevas” in Estonian, or the Emperors Court like “Tae” in Chinese (I don’t know whether I remembered this from past life, but I checked); since an Emperor in position relates to Heaven, especially in Chinese of given time, and the base meaning of word considers the positions - unless it’s a fake emperor, Heaven and the Highest Court are very related and the King or Emperor follows the “God” meaningfully, whatever is God or whether it even exist; if it’s Universal Truth or Love, sometimes a “definition of God”, indeed an Emperor is rather an imperir if he does not follow, or simply imbecil, which is also a heavy modification to same word - “imb”, in Laegna, definitely is far from the sky meaning that something of really low value or counteraction is approaching something meaningless rather from distance, but m is the connecting-distance so an inferior person would be simply on the way to meaningless solution; as we can interpret in several ways and maybe some are more neutral, where the obvious meaning is like that it’s not “tae”.</li></ul><ul id="1ad75bfc-1154-8026-98a9-ff2f7c5a79e4" class="bulleted-list" dir="auto"><li style="list-style-type:disc">With this you got the two 3-digit words with their triviality. 2 and 3 digit words are rather trivial, and with longer words you are in the beginning really fine having 20 conceptions of Laegna Logecs, and utilizing your existing binary combinations which would be simple to utilize in Logecs given you can do a tricky thing in the middle.</li></ul><p id="1ad75bfc-1154-80d9-b6af-f2b9c77c6247" class="" dir="auto">
+</p><p id="1ad75bfc-1154-80b8-9761-ca218e273136" class="" dir="auto"><strong>Coordinate systems</strong></p><p id="1ad75bfc-1154-80da-b8cc-e7583d22730c" class="" dir="auto">
+</p><p id="1ad75bfc-1154-80b3-b9a2-c0e2be1acd97" class="" dir="auto">Take a circle, draw a straight line around it, another with 90 degree angle to them and third with 90 degree angle to both, finally you have 8 triangles.</p><p id="1ad75bfc-1154-80ee-bd2d-dafe38f9b40e" class="" dir="auto">
+</p><p id="1ad75bfc-1154-80d8-9046-f4431a51e202" class="" dir="auto">In unit sphere of Laegna, which you sometimes map to circle, you use 1 for both the radius or diameter and and circumference equal to 1. You can turn it to a square, where halves of each side can connect to themselves when broken into 180 degree angle to meet themselves, and each corner is connected to other corners, especially directly the opposite corner on straight line.</p><p id="1ad75bfc-1154-808f-89dd-f5dfb477c8fb" class="" dir="auto">
+</p><p id="1ad75bfc-1154-8037-8b23-e7fe6619f62b" class="" dir="auto">With 4 letters, you have 4 two-triangle pairs, which can form unit systems when you connect them, especially you can connect I with E and A with O.</p><p id="1ad75bfc-1154-80ac-8f39-f7663e41a514" class="" dir="auto">
+</p><p id="1ad75bfc-1154-8093-b073-c03e1c6096e2" class="" dir="auto">With 4*4 system, the center 4 are on one polarity and the external four in the corners are the other polarity.</p><p id="1ad75bfc-1154-80a6-96ad-ced43cc581ea" class="" dir="auto">
+</p><p id="1ad75bfc-1154-80c6-80ef-e527442e7049" class="" dir="auto">Sometimes you form squares, but each side is connected to real counterpart connection, and the diagonals connect to complex counterparts of connected squares in multidimensional space.</p><p id="1ad75bfc-1154-80c6-98cd-dd8af8a9d60d" class="" dir="auto">
+</p><p id="1ad75bfc-1154-80a8-bf5a-e6fc74f25f76" class="" dir="auto">Sometimes, complex part is the distance from center, and the real part is the direction; where the complex part approaching infinity would create reverse ball, which closes to infinity and not locally. Properties of complex numbers allow to understand the operations and the meaning behind them.</p><p id="1ad75bfc-1154-80e2-8548-d5f209dead4c" class="" dir="auto">
+</p><p id="1ad75bfc-1154-8014-b47f-cb2115415c56" class="" dir="auto">These ideas are very basic - but as I have really complicated system of multiple coordinate systems, but filtering out the genius and the seed ideas, you would almost definitely reach them all with proofs of elegance over time, starting from those simple assumptions / seed ideas of excellence. Good luck combinating (not really a part of alphabet chapter, but also it’s bad if you imagine <em>nothing</em> or just a <em>version of classical projection</em> in terms of spaces and coordinates)!</p><p id="1ad75bfc-1154-80e2-ae28-c36e172e94ae" class="" dir="auto">
+</p><p id="1ad75bfc-1154-800a-8c50-f386bddc0ae3" class="" dir="auto">Notice that the multidimensional spatial relations and coordinate transformations are many, and before you really understand you go many times through paradox - same time, the essence of it is quite simple and you imagine without heavy math.</p><p id="1ad75bfc-1154-805e-9a78-edbad324d782" class="" dir="auto">
+</p><aside class="block-color-gray_background callout" data-notion-callout="" data-notion-callout-icon="💡" data-notion-callout-background="gray_background" style="white-space:pre-wrap;display:flex" id="1ad75bfc-1154-8030-9f8d-d63bdf1c9abf" dir="ltr"><div style="font-size:1.5em"><span class="icon" data-emoji="💡"></span></div><div style="width:100%"><p id="1ad75bfc-1154-802b-80f1-e2fff20c6b6c" class="" dir="auto">Try: tough distorted, form a square from a ball divided into 8 triangles with equal side lengths; and since there are distortions - imagine unit systems and transformations, where you get only the acceleration function from the curve (exponential space) and no contradictions or distortions; note that it’s not the normal eucleidean space or trivial extension, but rather the Laegna system.</p><p id="1ad75bfc-1154-80e0-a4eb-ec962bf1513c" class="" dir="auto">(this is lamped block as this is really the idea, the rest is the work - indeed, you can find many new things here in the actual world where it’s not impossible to have frequencies without advanced transforms such as Fourier, which in decimals is simply insane!)</p></div></aside><p id="1ae75bfc-1154-8003-bcd7-c2c8bf891c70" class="" dir="auto"><strong>Discrete Number Systems</strong></p><p id="1ae75bfc-1154-80ac-bc52-d7cdc347c523" class="" dir="auto">
+</p><p id="1ae75bfc-1154-8020-84c6-c64eac11dc49" class="" dir="auto">In continuous numbers, you can account that through almost any operation and relation, numbers cannot be infinities or symmetric local frequencies to infinities, directions towards - rather, for example numbers below 1, where dimensionality is not used to express the infinite attributes with units such as 1*1 would be 1 cm^2 where just 1 equals to 1 cm^1 or 1 cm -; here in discrete numbers you find out they are just that very well:</p><p id="1ae75bfc-1154-8064-a4b9-ec2fabf03085" class="" dir="auto">
+</p><p id="1ae75bfc-1154-80f1-9722-c8d05756a710" class="" dir="auto">Using discrete numbers, the symmetries between infinities or their frequencies (where infinity properties reflect - for example musical octaves with simple-fractional harmonics such as 1/2 having two frequencies almost in the same or connected dimension, entangled, reflects in the fractal the actual property of infinity, where you would assume that while I and O differ from Í and Ó, where you have moved them above A and E vs. being just before, the case is that values below zero have the same directions to values above the first infinity line, and the closed sphere of infinity has the octaves pointing to repetition of parallel angles, thus in logical system they would be frequent - as angle just under zero is changed, it’s so close equivalent to angles just before the final 8-infinity that they would interact. The number A, at the same time, is so different from Ó, the higher infinity of the scale, that it fails to compare and the changes are not reflected in meanings of the same environment. This happens with vibrations in infinity, but the properties are reflected to finity scales of symmetric relations and multipliers - since you could actually project them info infinities.</p><aside class="block-color-gray_background callout" data-notion-callout="" data-notion-callout-icon="💡" data-notion-callout-background="gray_background" style="white-space:pre-wrap;display:flex" id="1ae75bfc-1154-80db-86e1-cd37f70c6118" dir="ltr"><div style="font-size:1.5em"><span class="icon" data-emoji="💡"></span></div><div style="width:100%"><p id="1ae75bfc-1154-809b-b301-ea39dcce5b23" class="" dir="auto"><strong>Discrete Number Infinity Alignation Theorem</strong>: the discrete numbers have numeric relations of infinities, which are lost in exponential space or the one of continuous numbers which are not fully R=T aligned unlike latin-based roots, which persist throughout the calculations. In continuous system, the property is lost for example as 0.5 * 0.5 does not give 0.75 but 0.25, but you cannot then have that a square contains more points than one of it’s edges, but it seems to have less points.</p><p id="1ae75bfc-1154-800b-a679-e608b374afee" class="" dir="auto"><strong>Consideration</strong>: if you use discrete numbers for easy infinities, consider that they are very well-represented with their static relations, but not convertible to continous infinities without problems, as you cannot easily separate the component values, where continous numbers tend to change the R/T relation, such as below one the relation of square is -1 (0.5 * 0.5 is square with area being <em>half</em> of the edge length, somewhat impossible referring to information-balanced representation of geometric shapes, where 0.5 * 0.5 should have the result containing more not less information than the base numbers; the information of point location on square needs more digits or coordinates than the information of point location on it’s edge, to represent the harmonic understanding of the values and balanced preciseness, also optimized combinatorics between zeroes and infinities, where towards infinities Laegna has huge number less combinations than Latin, where you get lost in infinity instead of averaging it by having only that number of digits available, trial and error, and some random fluctuations to probe the value space; same operations in decimal system would wobble away from infinity altogether, but if you avoid that would approach it with slower and slower pace and not very practically, as the numbers would get more and more irrational - a short words about “crazy”, something shamanic, magical or mystical, evoking the sense of mysteries in place where you could have a real number as well and do mysteries rather for deeper meaning than for automated combinations), whereas 2*2, 2 squared is 4 - here, the information balance is proper. We can see that on discrete scale, we would have proper relation of infinities, 4 being square of 2, but if we do a continuous operation such as zooming out four times, instead we have a negative reflection of infinity where bigger area instead has two inverse levels (inverse two times down) of information content, with the square having less points than the parallel or horizontal line through it, or being heavily distorted. In such way, we would lack combinatoric power - based on the balance of combinational space, which does not extend into anomaly with many possible tracks -; and we would need to have zoomed-in view of square digits to count the points according to a set of points we counted from a line; we would not have a number type, which would mean each number has reasonable, and the same class has same number of components and compatible units or the same unit.</p><p id="1ae75bfc-1154-8054-9eb8-cd9a2aa552d8" class="" dir="auto"><strong>Simplification</strong>: despite each obvious problem, we have the number space rather discrete, with finite amount of digits and combinations we can do, where infinite is rather the state of mind or a material structure than the way we express it literally; our voice vibrations can be close to infinity limits in their detail, whether we will it or don’t want. Discrete numbers usually help us through as we define that we use consistent coordinate map and do proper transformations where needed.</p></div></aside><p id="1ae75bfc-1154-80f9-8ddc-f4f73585c760" class="" dir="auto">
+</p><p id="1ae75bfc-1154-80ae-9aae-d115f7ca4e4d" class="" dir="auto">Now where in last chapter I gave you a puzzle and despite now giving some solutions I suggest to transcend the paradox of the puzzle if you can, because it actually points to something bigger - the paradox and solution of the puzzle are both welcome as the limits are important attributes of the philosophy; now I describe some discrete geometry, which differs from Eucleidean projections.</p><p id="1ae75bfc-1154-8076-ae47-e079cdcc7319" class="" dir="auto">
+</p><aside class="block-color-gray_background callout" data-notion-callout="" data-notion-callout-icon="💡" data-notion-callout-background="gray_background" style="white-space:pre-wrap;display:flex" id="1ae75bfc-1154-806d-803f-e206158f550d" dir="ltr"><div style="font-size:1.5em"><span class="icon" data-emoji="💡"></span></div><div style="width:100%"><p id="1ae75bfc-1154-8012-a9ee-e83cd5818e6d" class="" dir="auto"><strong>Theorem of information treshold of pixels and bits; Theorem of Information Symmetry of (</strong><em><strong>Square?</strong></em><strong>) Matrices and (</strong><em><strong>Pixel?</strong></em><strong>) Fields</strong>: by <em>information content</em>, each pixel or bit is of the same size with each other, containing one single object of information; despite the pixel being square, it’s information content on diagonals is equal to it’s information content on horizontals and parallels. On screen you have the visible squareness, but in computer memory where you have the pixel matrix without it’s association to direct visual square, you don’t have this.</p></div></aside><p id="1ae75bfc-1154-80d9-8e88-ee719bce533e" class="" dir="auto">
+</p><aside class="block-color-gray_background callout" data-notion-callout="" data-notion-callout-icon="💡" data-notion-callout-background="gray_background" style="white-space:pre-wrap;display:flex" id="1ae75bfc-1154-8081-9800-e24fbabe7580" dir="ltr"><div style="font-size:1.5em"><span class="icon" data-emoji="💡"></span></div><div style="width:100%"><p id="1ae75bfc-1154-80a6-922b-cdd98441afaf" class="" dir="auto"><strong>Theorem of lengths in terms of pixels and bits; Theorem of Informational Distance in Discrete Fields</strong>: on square matrix or screen pixel field, to measure an information distance between two points or given <em>pixels</em>, you find the shortest way using diagonals, horizontals and verticals, each pixel having 8 closest neighbours (good for their <em>Cellular Automation</em>), and the information length is the smallest number of pixels you can use to reach from one to another.</p><p id="1ae75bfc-1154-8091-a950-ecc80b03a436" class="" dir="auto"><strong>Resulting System is not Eucleidic</strong>: as there are several shortest lines you see that the dimension is higher than Eucleid dimension and you would lose information if you use decimal complex numbers, into <em>impossibilies of spatial structures in lower dimension</em>.</p><p id="1ae75bfc-1154-8058-9fbe-d4944ad4ce68" class="" dir="auto"><strong>Resulting System Represents Perfect Acceleration Function</strong>: function E in classical and Laegna mathematics is an accelerating function, and able to reach infinities based on this property; ideal function towards infinity has internal acceleration as zero. In Laegna notation, thus, numbers 1-4 as ie have their center between 2 and 3, ar in the coordinate-system-point[roint, raend]-acceleration from position 2 to position 3. Sphere mapping, by all practical purposes seems to accelerate perfectly as the resulting number systems are suitable to reach extended infinities (Laegna E (infinity-aware digit, exponent) extends infinities compared to classical E (exponent)); this discrete number system behaves similarly.</p><p id="1ae75bfc-1154-80ed-9a73-c4440ce6d863" class="" dir="auto"><strong>Less Irrationals</strong>: while this is <em>projective accelerated space</em>, not a <em>linear space</em>, and you would go mad of it’s initial paradoxes while able to utilize the basics - for advanced use, geometric proportions such as sinus, cosinus, pi, consist of whole numbers in such system because basically you can see which numbers and correlations you need to project the sinus function into triangle wave or square wave, the projection into curved wave is still trivial. This principle of theorem, altough in simple use of Laegna you get those properties in limited, practial amounts, means that on digits in such format, and unit sphere correlations, we use whole digits and not irrationals.<br/><strong>Warning against irrational numbers: they seem sane, but in actuality they are able to do secret things in places where you cannot see, and to hide their dark secrets of messing with infinity, number-karmically very bad activity. For example you don’t know infinite number of digits of Pi, but they still conspire to attack you logically, somewhere there in the hidden space, which creates a satanic illusion that it does not exist until suddenly, you see the infinite purpose as something deeply bad, because the number got bored and went to study the underworld values where still pointing to something decent and great.</strong></p></div></aside><p id="1ae75bfc-1154-80c0-9b8c-fdc0c9dbec30" class="" dir="auto">
+</p><p id="1ae75bfc-1154-8002-b3ad-ef7b3484b468" class="" dir="auto">The symmetric complex numbers:</p><table id="1ae75bfc-1154-8044-9cdf-fc977e427233" class="simple-table" dir="ltr"><tbody><tr id="1ae75bfc-1154-8063-b6c9-e81f82a5c215" dir="ltr"><td id="nwuk" class="" style="width:35px"></td><td id="Kp_W" class="" style="width:35px"><strong>A</strong></td><td id="fCh]" class="" style="width:35px"><strong>O</strong></td><td id="&lt;A?K" class="" style="width:35px"><strong>I</strong></td><td id="@[np" class="" style="width:35px"><strong>E</strong></td></tr><tr id="1ae75bfc-1154-80f4-bd2b-dfff6ae0b20e" dir="ltr"><td id="nwuk" class="" style="width:35px"><strong>E</strong></td><td id="Kp_W" class="" style="width:35px">e</td><td id="fCh]" class="" style="width:35px">f</td><td id="&lt;A?K" class="" style="width:35px">g</td><td id="@[np" class="" style="width:35px">h</td></tr><tr id="1ae75bfc-1154-8019-ade7-e3b008803019" dir="ltr"><td id="nwuk" class="" style="width:35px"><strong>A</strong></td><td id="Kp_W" class="" style="width:35px">a</td><td id="fCh]" class="" style="width:35px">b</td><td id="&lt;A?K" class="" style="width:35px">c</td><td id="@[np" class="" style="width:35px">d</td></tr><tr id="1ae75bfc-1154-80c7-b364-de8c433028c7" dir="ltr"><td id="nwuk" class="" style="width:35px"><strong>O</strong></td><td id="Kp_W" class="" style="width:35px">o</td><td id="fCh]" class="" style="width:35px">p</td><td id="&lt;A?K" class="" style="width:35px">q</td><td id="@[np" class="" style="width:35px">r</td></tr><tr id="1ae75bfc-1154-803d-9e57-d4c5f4d74509" dir="ltr"><td id="nwuk" class="" style="width:35px"><strong>I</strong></td><td id="Kp_W" class="" style="width:35px">i</td><td id="fCh]" class="" style="width:35px">j</td><td id="&lt;A?K" class="" style="width:35px">k</td><td id="@[np" class="" style="width:35px">l</td></tr></tbody></table><p id="1ae75bfc-1154-807c-ac3a-c3e99f7e501d" class="" dir="auto">
+</p><p id="1ae75bfc-1154-8072-b86c-e1ccca94b652" class="" dir="auto">Upfacing real numbers (you have upfacing where A is above, or frontfacing where O is above, empathizing two possible directions the diagonal can be extended with) give you this picture:</p><table id="1ae75bfc-1154-8057-a4b4-ee0914880dad" class="simple-table" dir="ltr"><tbody><tr id="1ae75bfc-1154-80bc-8d82-e6416b4cf5be" dir="ltr"><td id="|drK" class="" style="width:35px"></td><td id="B`jN" class="" style="width:35px"><strong>O</strong></td><td id="Wg{m" class="" style="width:35px"><strong>A</strong></td></tr><tr id="1ae75bfc-1154-8030-a540-e7e4105c58a8" dir="ltr"><td id="|drK" class="" style="width:35px"><strong>A</strong></td><td id="B`jN" class="" style="width:35px">a</td><td id="Wg{m" class="" style="width:35px">e</td></tr><tr id="1ae75bfc-1154-80c6-9b87-d0d75c9b08b8" dir="ltr"><td id="|drK" class="" style="width:35px"><strong>O</strong></td><td id="B`jN" class="" style="width:35px">i</td><td id="Wg{m" class="" style="width:35px">o</td></tr></tbody></table><p id="1ae75bfc-1154-808c-a51b-e3889e0cf91f" class="" dir="auto">
+</p><p id="1ae75bfc-1154-8039-86d7-d01cb90209e3" class="" dir="auto">So what we need are not examples of different number systems, but basically two perfect squares - one, small, for normal numbers; another for complex numbers.</p><p id="1ae75bfc-1154-80f8-bf2c-d195a1b007af" class="" dir="auto">
+</p><p id="1ae75bfc-1154-8013-aa97-e62e47823eec" class="" dir="auto">We need to map our discrete space of numbers into actual geometries to understand them.</p><p id="1ae75bfc-1154-80be-9927-dc0916c5cd9f" class="" dir="auto">
+</p><p id="1ae75bfc-1154-80f4-a905-dce3e0185ac7" class="" dir="auto">For geometric representation of real numbers and their symmetries:</p><p id="1ae75bfc-1154-80ae-b332-c8eff3719358" class="" dir="auto">
+</p><ul id="1ae75bfc-1154-80e7-bee9-d72dbc837774" class="bulleted-list" dir="auto"><li style="list-style-type:disc">Have a square formed from four equilateral triangles.</li></ul><ul id="1ae75bfc-1154-8071-8165-cfa75f1e3577" class="bulleted-list" dir="auto"><li style="list-style-type:disc">You can map the square to the ball by considering it within framework of 8 projected triangles, which form the triangle divided into 8 parts of equal form and size, with three surrounding lines having 90 degree angles each with each other.</li></ul><ul id="1ae75bfc-1154-80cf-bca6-d2062d73af74" class="bulleted-list" dir="auto"><li style="list-style-type:disc">For first digit, you position the real number table to this square, and you get either the directed points at corners, where the points are as in number system - point value of e, for example, being the end point of it’s direction at topright corner of the main square made of four triangles. For each lower digit, you have a position or fractally repeating it inside, but to grow outwards, you add digits before ˙ such as creating aa˙ae to have bigger picture of ae; I don’t fall into nuances of positioning these, because it’s meant to be a complete and readable introduction, leaving some free space.</li></ul><p id="1ae75bfc-1154-8084-8d82-cdb7c5172ce9" class="" dir="auto">
+</p><aside class="block-color-gray_background callout" data-notion-callout="" data-notion-callout-icon="💡" data-notion-callout-background="gray_background" style="white-space:pre-wrap;display:flex" id="1ae75bfc-1154-80e7-9acd-e7f3ae49fee0" dir="ltr"><div style="font-size:1.5em"><span class="icon" data-emoji="💡"></span></div><div style="width:100%"><p id="1ae75bfc-1154-80c0-9876-d1b6af23ceca" class="" dir="auto"><strong>Creating an Unit Ball</strong>: while two triangles form a romb, each side is of digit-length, but for it’s non-symmetric components I call the lengths U and UU for example, and solve the logical paradox of unknown with those, as they appear from unknown dimension not contained in target space.</p><p id="1ae75bfc-1154-801c-812c-faf53fcf6f31" class="" dir="auto">Unit Ball has r value, where you reach a transformation on Laegna coordinate systems (once you pass <em>madness</em>, <em>depression</em> and <em>Dark Night of the Soul</em> appearing from paradoxes; illuminated into the number squares); in this system, projected to higher dimension, the discrete value system is reflected in spatial coordinates, where diagonals of the square are equal in projected length with it’s sides, and the free variables are available in math systems of 4.</p><p id="1ae75bfc-1154-804e-ac30-c8db3d8c5200" class="" dir="auto">To prove that this exists: when you extend the square system of discrete values, measured in discrete space of unit-size pixel, into infinity fractal smaller and smaller, finally you pass the point value and at that point, you have a continuous space. You can do this upwards and you have it in infinity.</p></div></aside><p id="1ae75bfc-1154-8050-8af8-f7b64aec5768" class="" dir="auto">
+</p><aside class="block-color-gray_background callout" data-notion-callout="" data-notion-callout-icon="💡" data-notion-callout-background="gray_background" style="white-space:pre-wrap;display:flex" id="1ae75bfc-1154-8052-94d8-ec6a93f5e8b6" dir="ltr"><div style="font-size:1.5em"><span class="icon" data-emoji="💡"></span></div><div style="width:100%"><p id="1ae75bfc-1154-8087-a656-e2cce7554dba" class="" dir="auto"><strong>Symmetric Problems</strong>: you can get heavy problem from connecting the areas in higher space from the edges, but also from the corners, where four circles are connected with four corners. Despite this, notice that and the sphere itself you can continue your travel through those areas, with identical geometries but not losing the structure of space or getting anything illogical, even if, for example, you draw the squares on the ball. Thus, the symmetricity problem is an illusion.</p></div></aside><p id="1ae75bfc-1154-8073-9513-c99699fb2aea" class="" dir="auto">
+</p><aside class="block-color-gray_background callout" data-notion-callout="" data-notion-callout-icon="💡" data-notion-callout-background="gray_background" style="white-space:pre-wrap;display:flex" id="1ae75bfc-1154-8060-a579-c11ed9c7f7ab" dir="ltr"><div style="font-size:1.5em"><span class="icon" data-emoji="💡"></span></div><div style="width:100%"><p id="1ae75bfc-1154-800f-ab76-f88ba2137616" class="" dir="auto"><strong>Complex fractal</strong>: you project complex number squares, in similar fractal, to what you made.</p></div></aside><p id="1ae75bfc-1154-8096-b532-f5ad55f866a3" class="" dir="auto">
+</p><p id="1ae75bfc-1154-808e-b466-f37fdbde6ed2" class="" dir="auto"><strong>Number System Properties in higher-order projective space:</strong></p><p id="1ae75bfc-1154-8047-b817-fc03343e2bb8" class="" dir="auto">
+</p><aside class="block-color-gray_background callout" data-notion-callout="" data-notion-callout-icon="💡" data-notion-callout-background="gray_background" style="white-space:pre-wrap;display:flex" id="1ae75bfc-1154-8035-b22b-e9fb7f3b4059" dir="ltr"><div style="font-size:1.5em"><span class="icon" data-emoji="💡"></span></div><div style="width:100%"><p id="1ae75bfc-1154-80bf-a758-fbce46067fc6" class="" dir="auto"><strong>Exponentiality of Sphere Geometry</strong>: such geometry, when looking innocent, will get an exponent factor to your projective system where sphere has the surface, which would get extended width outside reflecting rather acceleration coordinates, especially when projected to abstract plane.</p></div></aside><p id="1ae75bfc-1154-8050-857a-f787846b67ca" class="" dir="auto">
+</p><aside class="block-color-gray_background callout" data-notion-callout="" data-notion-callout-icon="💡" data-notion-callout-background="gray_background" style="white-space:pre-wrap;display:flex" id="1ae75bfc-1154-80a0-beb2-c1ed708f796e" dir="ltr"><div style="font-size:1.5em"><span class="icon" data-emoji="💡"></span></div><div style="width:100%"><p id="1ae75bfc-1154-806c-874b-ce974cfd6e92" class="" dir="auto"><strong>Calculability of Free Variables</strong>: Variable data is not lost in calculations so easily, because the irrational numbers do not hide your data into hidden corners of infinite space, providing you mere glimpses of it’s progressive bias and actual values, unless you do symbolic math.</p></div></aside><p id="1ae75bfc-1154-8095-8435-f5aa613e62a4" class="" dir="auto">
+</p><aside class="block-color-gray_background callout" data-notion-callout="" data-notion-callout-icon="💡" data-notion-callout-background="gray_background" style="white-space:pre-wrap;display:flex" id="1ae75bfc-1154-800a-a460-ee861d018839" dir="ltr"><div style="font-size:1.5em"><span class="icon" data-emoji="💡"></span></div><div style="width:100%"><p id="1ae75bfc-1154-8098-ae92-ec45310b09ba" class="" dir="auto"><strong>Rational Relations of Geometric Functions</strong>: while it’s hard to conceive the space, where you do it, you can reach understandings, where things, which behave like sinus, cosinus, pi or tangens seem relatively straightforward, such as pi is rather 4 (and with pi being four you can account of some classic math as well).</p></div></aside><p id="1ae75bfc-1154-80d1-9eba-e4618480d74f" class="" dir="auto">
+</p><aside class="block-color-gray_background callout" data-notion-callout="" data-notion-callout-icon="💡" data-notion-callout-background="gray_background" style="white-space:pre-wrap;display:flex" id="1ae75bfc-1154-80f8-9958-d7066b5c7808" dir="ltr"><div style="font-size:1.5em"><span class="icon" data-emoji="💡"></span></div><div style="width:100%"><p id="1ae75bfc-1154-8055-8a8f-d1b9df939683" class="" dir="auto"><strong>Extensibility into octaves and higher frequencies</strong>: when you imagine that you are not on sphere, but in space where you don’t reach the same point repetitiously in the same direction, but each circle meets another point, you will have coordinate background for projecting octave data into. Numerically, you don’t need to change the coordinate system, but you add one infinity-reflecting component before the number as in: e a means a position of e’th circle or e’th repetition of the wheel; also you can use 2a to have second repetition of the circle at coordinate a, but trivially this coordinate system is not very good, being lossy - still you can make use of the concept in some important cases, where it’s more expressive.</p></div></aside><figure id="1af75bfc-1154-808b-8192-fdc3d082e2f0" class="link-to-page"><a href="https://app.notion.com/p/Bridging-Discrete-and-Continuous-Systems-Exploring-Numbers-Geometry-and-Infinity-1af75bfc1154808b8192fdc3d082e2f0?pvs=21" data-notion-page-id="1af75bfc-1154-808b-8192-fdc3d082e2f0" data-notion-space-id="42b45fdd-872b-47e8-b6db-955aa8257e32">Bridging Discrete and Continuous Systems: Exploring Numbers, Geometry, and Infinity</a></figure></div></article><span class="sans" style="font-size:14px;padding-top:2em"></span></body></html>
