@@ -55,6 +55,23 @@ SITEMAP_URL = f"{SITE_ROOT}/sitemap.xml"
 PAGE_SIZE = (7 * inch_unit, 10 * inch_unit)
 PREVIEW_HASH = None
 FONT_CMAPS: dict[str, set[int]] = {}
+MATH_ATOM = (
+    r"(?:[A-Za-zΑ-Ωα-ω∞#][A-Za-z0-9_´′’#]*|\d+(?:\.\d+)?)"
+)
+MATH_VALUE = (
+    rf"(?:{MATH_ATOM}|\(\s*{MATH_ATOM}(?:\s*[,;]\s*{MATH_ATOM})*\s*\))"
+)
+MATH_UNIT_EXPRESSION = (
+    r"\d+(?:\.\d+)?\s*cm\s*\*\s*\d+(?:\.\d+)?\s*cm\s*=\s*"
+    r"\(\s*\d+(?:\.\d+)?\s*\*\s*\d+(?:\.\d+)?\s*\)\s*cm\^2"
+)
+MATH_INLINE_PATTERN = re.compile(
+    rf"(?<![\w])(?:{MATH_UNIT_EXPRESSION}|\d+\s*/\s*\d+|"
+    rf"{MATH_ATOM}(?:\s*(?:=|→|↔|≠|≤|≥|≈|±|\+|−|×|÷|\*|\^)\s*"
+    rf"{MATH_VALUE})+)"
+    r"(?![\w])",
+    flags=re.IGNORECASE,
+)
 
 
 @dataclass
@@ -298,6 +315,16 @@ def proofread_text(value: str) -> str:
         "uttmost": "utmost",
         "unneccessary": "unnecessary",
         "altought": "although",
+        "corresponing": "corresponding",
+        "corresponsing": "corresponding",
+        "correspondinly": "correspondingly",
+        "varous": "various",
+        "imporant": "important",
+        "unkowns": "unknowns",
+        "eucleidean": "euclidean",
+        "tautologicall": "tautologically",
+        "temporarly": "temporarily",
+        "multiplicaiton": "multiplication",
         "my number are charged": "my numbers are charged",
     }
     for original, corrected in replacements.items():
@@ -312,6 +339,22 @@ def proofread_text(value: str) -> str:
             flags=re.IGNORECASE,
         )
     return value
+
+
+def math_markup(markup: str) -> str:
+    def emphasize(match: re.Match[str]) -> str:
+        return (
+            '<font name="StudySerif-Bold" color="#1F4E5F" '
+            f'backColor="#F3E9D2">{match.group(0)}</font>'
+        )
+
+    segments = re.split(r"((?:https?://|www\.)[^\s<>]+)", markup)
+    return "".join(
+        segment
+        if segment.startswith(("http://", "https://", "www."))
+        else MATH_INLINE_PATTERN.sub(emphasize, segment)
+        for segment in segments
+    )
 
 
 def safe_anchor(value: str) -> str:
@@ -831,6 +874,7 @@ class StudyDocTemplate(BaseDocTemplate):
             (PAGE_SIZE[0] - note_width) / 2,
             1.55 * inch - note_height / 2,
         )
+        canvas.setFillColor(colors.HexColor("#56261F"))
         canvas.setFont("StudySans", 8)
         canvas.drawCentredString(
             cx,
@@ -915,7 +959,8 @@ def make_styles(palette: BookSource | None, shared: dict[str, ParagraphStyle]):
 def inline_markup(node, styles: dict[str, ParagraphStyle]) -> str:
     if isinstance(node, NavigableString):
         text = str(node).replace("\u200b", "").replace("\ufeff", "")
-        return escaped_text(proofread_text(re.sub(r"\s+", " ", text)))
+        escaped = escaped_text(proofread_text(re.sub(r"\s+", " ", text)))
+        return escaped if node.find_parent("a") else math_markup(escaped)
     if not isinstance(node, Tag):
         return ""
     if node.name in ("script", "style", "svg", "button"):
@@ -1107,7 +1152,11 @@ def render_blocks(
             if normalized(str(child)):
                 story.append(
                     Paragraph(
-                        escaped_text(proofread_text(normalized(str(child)))),
+                        math_markup(
+                            escaped_text(
+                                proofread_text(normalized(str(child)))
+                            )
+                        ),
                         styles["body"],
                     )
                 )
@@ -1312,6 +1361,55 @@ def build_story(
         ),
     ]:
         story.append(Paragraph(note, shared["small"]))
+    story.append(
+        make_heading(
+            "Notation snapshots from Book I",
+            "notation-snapshots",
+            1,
+            default_styles["h2"],
+        )
+    )
+    story.append(
+        Paragraph(
+            "These source expressions are set apart for legibility, not "
+            "redefined; read them with the surrounding explanation in Book I.",
+            shared["small"],
+        )
+    )
+    formula_style = ParagraphStyle(
+        "StudyMathBox",
+        fontName="StudySerif-Bold",
+        fontSize=11,
+        leading=15,
+        alignment=TA_CENTER,
+        textColor=colors.HexColor("#1F4E5F"),
+    )
+    formula_box = Table(
+        [
+            [Paragraph(math_markup(escaped_text(expression)), formula_style)]
+            for expression in (
+                "N = (#N, #N’)",
+                "I = (A, O)",
+                "O = (O, O)",
+                "A = (A, A)",
+            )
+        ],
+        colWidths=[frame_width],
+        hAlign="LEFT",
+    )
+    formula_box.setStyle(
+        TableStyle(
+            [
+                ("BOX", (0, 0), (-1, -1), 0.7, colors.HexColor("#1F4E5F")),
+                ("BACKGROUND", (0, 0), (-1, -1), colors.HexColor("#F3E9D2")),
+                ("LEFTPADDING", (0, 0), (-1, -1), 8),
+                ("RIGHTPADDING", (0, 0), (-1, -1), 8),
+                ("TOPPADDING", (0, 0), (-1, -1), 3),
+                ("BOTTOMPADDING", (0, 0), (-1, -1), 3),
+            ]
+        )
+    )
+    story.append(formula_box)
     story.append(make_heading("Contents", "contents", 0, default_styles["h1"]))
     for book in BOOKS:
         story.append(
@@ -1536,7 +1634,7 @@ def build_story(
             leftIndent=min((depth - 1) * 10 + 5, 75),
             spaceAfter=3,
         )
-        story.append(Paragraph(escaped_text(node.summary), desc_style))
+        story.append(Paragraph(math_markup(escaped_text(node.summary)), desc_style))
 
     doc = StudyDocTemplate(OUTPUT_PDF, cover_data)
     return doc, story
