@@ -55,7 +55,7 @@ LOCALes = [
             "[HYPOTHESIS]": "[HÜPOTEES]",
             "[EVIDENCE]": "[TÕENDUSMATERJAL]",
             "[OPEN / METAPHYSICAL]": "[AVATUD / METAFÜÜSILINE]",
-            "[ENGINEERING — NOT VALIDATED]": "[INSENERTEHNILINE — VALIDEERIMATA]",
+            "[ENGINEERING — NOT VALIDATED]": "[INSENERTEHNILINE - VALIDEERIMATA]",
         },
         "book_label": "RAAMAT 3",
         "tag": "HERMETISM • LAEGNA",
@@ -94,7 +94,7 @@ LOCALes = [
             "[HYPOTHESIS]": "[ГИПОТЕЗА]",
             "[EVIDENCE]": "[СВИДЕТЕЛЬСТВА]",
             "[OPEN / METAPHYSICAL]": "[ОТКРЫТЫЙ / МЕТАФИЗИЧЕСКИЙ]",
-            "[ENGINEERING — NOT VALIDATED]": "[ИНЖЕНЕРНОЕ ПРЕДЛОЖЕНИЕ — НЕ ПРОВЕРЕНО]",
+            "[ENGINEERING — NOT VALIDATED]": "[ИНЖЕНЕРНОЕ ПРЕДЛОЖЕНИЕ - НЕ ПРОВЕРЕНО]",
         },
         "book_label": "КНИГА 3",
         "tag": "ГЕРМЕТИЗМ • LAEGNA",
@@ -133,7 +133,7 @@ LOCALes = [
             "[HYPOTHESIS]": "[HYPOTES]",
             "[EVIDENCE]": "[BELÄGG]",
             "[OPEN / METAPHYSICAL]": "[ÖPPEN / METAFYSISK]",
-            "[ENGINEERING — NOT VALIDATED]": "[TEKNISKT FÖRSLAG — EJ VALIDERAT]",
+            "[ENGINEERING — NOT VALIDATED]": "[TEKNISKT FÖRSLAG - EJ VALIDERAT]",
         },
         "book_label": "BOK 3",
         "tag": "HERMETISK TRADITION • LAEGNA",
@@ -158,7 +158,7 @@ PROTECTED = re.compile(
     r"(?P<marker>\*\*|__|~~|(?<!\\)\*|(?<!\\)_)"
 )
 PUNCTUATION_TRANSLATION = str.maketrans(
-    {"—": " - ", "–": " - ", "“": '"', "”": '"', "‘": "'", "’": "'", "…": "..."}
+    {"—": "-", "–": "-", "“": '"', "”": '"', "‘": "'", "’": "'", "…": "..."}
 )
 SENTENCE = re.compile(r"(?<=[.!?])\s+(?=[A-Z0-9“\"‘])")
 HEADING = re.compile(r"^(\s*#{1,6}\s+)(.*)$")
@@ -290,9 +290,7 @@ def translate_markdown(text: str, locale: dict) -> str:
             chunks = split_text(translated_content)
             start = len(translation_chunks)
             translation_chunks.extend(chunks)
-            parts.append(("translated", start, len(chunks)))
-            if suffix or trailing:
-                parts.append(("literal", suffix + trailing))
+            parts.append(("translated", start, len(chunks), suffix, trailing))
 
         for match in PROTECTED.finditer(value):
             append_text(value[cursor : match.start()])
@@ -416,8 +414,15 @@ def translate_markdown(text: str, locale: dict) -> str:
             if part[0] == "literal":
                 parts.append(part[1])
                 continue
-            _, start, count = part
+            _, start, count, suffix, trailing = part
             value = " ".join(translated[start : start + count]).strip()
+            punctuation = suffix.strip()
+            while punctuation and value.endswith(punctuation * 2):
+                value = value[: -len(punctuation)]
+            if punctuation and not value.endswith(punctuation):
+                value += suffix
+            else:
+                value += trailing
             parts.append(value)
         value = "".join(parts)
         if "\u2047" in value:
