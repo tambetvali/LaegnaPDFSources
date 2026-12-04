@@ -2,6 +2,15 @@ The following is ChatGPT edition of full-form Kybalion without commentaries, and
 
 ---
 
+## Integrated companion texts
+
+- [Consolidated.md](./Consolidated.md) — a source-conscious reading of the seven principles and “The All,” pairing the 1908 text with the author's material correspondences, Laegna interpretations, scoped mathematical models, and a complete Project Gutenberg source appendix.
+- [Considerations.md](./Considerations.md) — chapter-by-chapter arguments, editorial dispositions, repository research, and scientific/historical boundaries.
+
+These companion texts interpret and organize the source material below; they do not replace the historical source or claim that contemporary interpretations were part of the 1908 book.
+
+---
+
 We can date back, axiom by axiom, whether the axioms themselves are real, with the following by Google AI - I know "as above, so below", just so perfectly well:
 
 # Philosophical Validity of "Vibration" and the Alchemical Roots of "As Above, So Below"
