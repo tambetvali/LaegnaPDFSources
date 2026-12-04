@@ -5,6 +5,7 @@ The following is ChatGPT edition of full-form Kybalion without commentaries, and
 ## Integrated companion texts
 
 - [SpiReason-Kybalion-CoPilot.md](./SpiReason-Kybalion-CoPilot.md) — a stand-alone synthesis of the Kybalion, material counterparts, Laegna/SpiReason interpretations, mathematical models, historical context, chapter-by-chapter dispositions, and complete source text.
+- [SpiReason-Kybalion-CoPilot.pdf](./SpiReason-Kybalion-CoPilot.pdf) — the typeset edition, with the original source visually distinguished from its modern readings.
 - [Consolidated.md](./Consolidated.md) — a source-conscious reading of the seven principles and “The All,” pairing the 1908 text with the author's material correspondences, Laegna interpretations, scoped mathematical models, and a complete Project Gutenberg source appendix.
 - [Considerations.md](./Considerations.md) — chapter-by-chapter arguments, editorial dispositions, repository research, and scientific/historical boundaries.
 
