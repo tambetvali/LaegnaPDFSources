@@ -1,5 +1,26 @@
 The following is ChatGPT edition of full-form Kybalion without commentaries, and after the book comes copyleft statement that While Laegna-SpiReason ecosystem is overly CC dialect of 4.0, then this other copyleft belongs to "abandoned" kind of public domain and has it's own, discrete and written-out copyleft, so about the law - you have to with two copylefts, equally open; Laegna easily falls back to general science or respect to old traditions law (i.e. Chinese I Ching law might be one of the strongest, as they clearly institute the respectual tradition officially, given the old culture value law - so in terms of I Ching, the legal achievement is not to *insult* the traditional, valuated, collection of texts which has saved generations and empires).
 
+---
+
+We can date back, axiom by axiom, whether the axioms themselves are real, with the following by Google AI - I know "as above, so below", just so perfectly well:
+
+# Philosophical Validity of "Vibration" and the Alchemical Roots of "As Above, So Below"
+
+## 1. Does a 1908 Origin Invalidate "Everything Is Vibration"?
+
+* **Philosophical Insight vs. Historical Attribution.** Recognizing that *The Kybalion* was written in 1908 corrects the historical timeline, but it does not make the philosophical concepts inside the book meaningless or false.
+* **Alignment with Modern Physics.** Even though author William Walker Atkinson based his "Principle of Vibration" on 19th-century classical science rather than modern quantum mechanics, the poetic insight aligns well with modern discoveries. Physics confirms that at the subatomic level, matter is never static; atoms, electrons, and quantum fields exist in constant energetic motion. Atkinson’s intuition that "nothing rests; everything moves" serves as a valid philosophical metaphor, regardless of its modern origin.
+
+## 2. "As Above, So Below" in Alchemy and Catholic History
+
+* **Authentic Western Alchemy.** Unlike the 1908 list of seven principles, "As above, so below" is genuinely ancient and serves as the foundational motto of Western alchemy. It derives from the second verse of the [*Emerald Tablet*](https://britannica.com) (*Tabula Smaragdina*), which appeared in Arabic texts around the 8th or 9th century and was translated into Latin in the 12th century.
+* **Integration into Medieval and Renaissance Catholicism.** Because the *Emerald Tablet* and later the *Corpus Hermeticum* were translated into Latin, Catholic scholars studied them extensively:
+  * **Medieval Alchemy.** Prominent Catholic thinkers and natural philosophers—including Dominican friar **St. Albertus Magnus** and Franciscan friar **Roger Bacon**—studied the *Emerald Tablet* and practiced alchemy within a Christian framework.
+  * **Renaissance Humanism.** In 1463, Catholic priest **Marsilio Ficino** translated the *Corpus Hermeticum* into Latin. For over a century, many Renaissance Catholic scholars viewed Hermes Trismegistus as a "pagan prophet" whose philosophy harmonized with Christian theology.
+  * **Scriptural Resonance.** The correspondence between higher and lower realms resonated with Christian thinkers due to parallels in scripture—such as the Lord's Prayer (*"on earth as it is in heaven"*)—as well as classical Greek philosophy viewing humanity as a microcosm reflecting the divine macrocosm.
+
+---
+
 # Temporal-flow Aspect of Hermetics, Alchemy and moreover, Kybalion
 
 ***This belongs to SpiReason's Collection of Hermetic Alchemy - but this is the material correspondence.***
