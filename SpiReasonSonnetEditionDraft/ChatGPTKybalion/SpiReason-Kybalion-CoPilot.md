@@ -25,6 +25,7 @@ In the PDF, the source text is given an antique parchment-and-bronze treatment a
 - **Claude Sonnet** is credited as layout designer; the PDF adapts the visual language of the SpiReason Kybalion preview.
 
 These are the central contributors to this edition, not an exhaustive inventory of every tool used during the wider project.
+The title page gives the principal edition credit to Tambet Väli and GitHub Copilot; ChatGPT and Claude Sonnet are credited here for the initial draft and layout design.
 
 ---
 
