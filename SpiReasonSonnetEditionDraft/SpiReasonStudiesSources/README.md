@@ -1,0 +1,2 @@
+These are initial texts from laegna [notion.so](https://assorted-canopy-961.notion.site/Laegna-1a575bfc115480a38129e9a9787ab565?pvs=74) or [notaku.site](https://laegna.notaku.site/) - AI and human readable versions, or original and designed derivative. This book will be a second derivative of the form, from the root branch content and this is given in three versions here, as **Book I**, **Book II** and **Book III**, direct copies of the original notion => notaku toolchain.
+
