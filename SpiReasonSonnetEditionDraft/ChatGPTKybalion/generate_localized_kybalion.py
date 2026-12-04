@@ -1,0 +1,431 @@
+from __future__ import annotations
+
+import base64
+import gc
+import html
+import re
+import sys
+from pathlib import Path
+
+import ctranslate2
+import pymupdf
+import sentencepiece as spm
+import mistune
+from bs4 import BeautifulSoup
+from weasyprint import HTML
+
+
+ROOT = Path(__file__).resolve().parent
+SOURCE = ROOT / "SpiReason-Kybalion-CoPilot.md"
+SOURCE_PDF = ROOT / "SpiReason-Kybalion-CoPilot.pdf"
+SOURCE_MD = SOURCE.read_text(encoding="utf-8")
+APPENDIX_START = SOURCE_MD.index("# XII. The original")
+FENCE_START = SOURCE_MD.index("```text", APPENDIX_START)
+APPENDIX = SOURCE_MD[FENCE_START:]
+EDITORIAL = SOURCE_MD[:FENCE_START]
+EDITORIAL_LINES = EDITORIAL.splitlines()
+if EDITORIAL_LINES and EDITORIAL_LINES[0].startswith("# The Kybalion:"):
+    EDITORIAL_LINES = EDITORIAL_LINES[1:]
+EDITORIAL = "\n".join(EDITORIAL_LINES).strip() + "\n"
+
+LOCALes = [
+    {
+        "code": "EST",
+        "html_lang": "et",
+        "model": "/tmp/laegna-nllb",
+        "source_lang": "eng_Latn",
+        "target_lang": "est_Latn",
+        "term_source": "Kybalion — 1908",
+        "term_material": "Materiaalne vaste",
+        "term_laegna": "Laegna tõlgendus",
+        "term_modern": "Nüüdisaja selgitus",
+        "term_modern_reading": "Nüüdisaja käsitlus ja matemaatika",
+        "term_example": "Nüüdisaja näide ja matemaatika",
+        "term_posetion": "Posetsioon",
+        "book_label": "RAAMAT 3",
+        "tag": "HERMETISM • LAEGNA",
+        "display_title": "Kybalion",
+        "edition": "SpiReasoni väljaanne",
+        "subtitle": "Laegna tõlgenduste ja algtekstiga",
+        "title_source": "1908. aasta väljaande algtekstiga",
+        "author_role": "autor ja Laegna / SpiReasoni algataja",
+        "editor_role": "väljaande koostamine",
+        "source_credit": "Algteos omistatud kolmele initsiaadile • 1908",
+        "toc": "Sisukord",
+        "running": "SPIREASONI VÄLJAANNE",
+        "note": "**Keelemärkus.** Järgnev Kybalioni täielik lähtetekst ja Project Gutenbergi levitamis- ning litsentsiteave on säilitatud inglise keeles, et algallikas oleks kontrollitav.",
+        "title": "Kybalion — SpiReasoni väljaanne Laegna tõlgendustega",
+    },
+    {
+        "code": "RUS",
+        "html_lang": "ru",
+        "model": "/tmp/laegna-nllb",
+        "source_lang": "eng_Latn",
+        "target_lang": "rus_Cyrl",
+        "term_source": "Кибалион — 1908",
+        "term_material": "Материальное соответствие",
+        "term_laegna": "Интерпретация Laegna",
+        "term_modern": "Современное пояснение",
+        "term_modern_reading": "Современное прочтение и математика",
+        "term_example": "Современный пример и математика",
+        "term_posetion": "Позитивность",
+        "book_label": "КНИГА 3",
+        "tag": "ГЕРМЕТИЗМ • LAEGNA",
+        "display_title": "Кибалион",
+        "edition": "Издание SpiReason",
+        "subtitle": "с интерпретациями Laegna и исходным текстом",
+        "title_source": "с оригинальным текстом издания 1908 года",
+        "author_role": "автор и создатель Laegna / SpiReason",
+        "editor_role": "интеграция издания",
+        "source_credit": "Оригинальное произведение приписывается Трём Посвящённым • 1908",
+        "toc": "Содержание",
+        "running": "ИЗДАНИЕ SPIREASON",
+        "note": "**Примечание о языке.** Полный исходный текст «Кибалиона», а также сведения Project Gutenberg о распространении и лицензии сохранены на английском языке для сверки с источником.",
+        "title": "Кибалион — издание SpiReason с интерпретациями Laegna",
+    },
+    {
+        "code": "SWE",
+        "html_lang": "sv",
+        "model": "/tmp/laegna-nllb",
+        "source_lang": "eng_Latn",
+        "target_lang": "swe_Latn",
+        "term_source": "Kybalion — 1908",
+        "term_material": "Materiell motsvarighet",
+        "term_laegna": "Laegna-tolkning",
+        "term_modern": "Modern förklaring",
+        "term_modern_reading": "Modern läsning och matematik",
+        "term_example": "Modernt exempel och matematik",
+        "term_posetion": "Posetion",
+        "book_label": "BOK 3",
+        "tag": "HERMETISK TRADITION • LAEGNA",
+        "display_title": "Kybalion",
+        "edition": "SpiReason-utgåva",
+        "subtitle": "med Laegna-tolkningar och originaltexten",
+        "title_source": "med originaltexten i 1908 års utgåva",
+        "author_role": "författare och upphovsperson till Laegna / SpiReason",
+        "editor_role": "redaktionell integration",
+        "source_credit": "Originalverket tillskrivs Tre Invigda • 1908",
+        "toc": "Innehåll",
+        "running": "SPIREASON-UTGÅVA",
+        "note": "**Språkanmärkning.** Den fullständiga engelska källtexten till Kybalion och Project Gutenbergs information om spridning och licens har behållits på engelska så att originalet kan kontrolleras.",
+        "title": "Kybalion — SpiReason-utgåva med Laegna-tolkningar",
+    },
+]
+
+INLINE = re.compile(
+    r"`[^`\n]*`|\$[^$\n]+\$|https?://[^\s<>\])]+|<https?://[^>]+>"
+)
+SENTENCE = re.compile(r"(?<=[.!?])\s+(?=[A-Z0-9“\"‘])")
+HEADING = re.compile(r"^(\s*#{1,6}\s+)(.*)$")
+QUOTE = re.compile(r"^(\s*>\s*)(.*)$")
+LIST = re.compile(r"^(\s*(?:[-*+]\s+|\d+[.)]\s+))(.*)$")
+
+
+def split_text(text: str, limit: int = 550) -> list[str]:
+    chunks: list[str] = []
+    for sentence in SENTENCE.split(text):
+        sentence = sentence.strip()
+        while len(sentence) > limit:
+            cut = sentence.rfind(" ", 0, limit)
+            if cut < limit // 2:
+                cut = limit
+            chunks.append(sentence[:cut].strip())
+            sentence = sentence[cut:].strip()
+        if sentence:
+            chunks.append(sentence)
+    packed: list[str] = []
+    current = ""
+    for chunk in chunks:
+        if current and len(current) + len(chunk) + 1 > limit:
+            packed.append(current)
+            current = chunk
+        else:
+            current = f"{current} {chunk}".strip()
+    if current:
+        packed.append(current)
+    return packed
+
+
+def translate_markdown(text: str, locale: dict) -> str:
+    model_root = Path(locale["model"])
+    tokenizer = spm.SentencePieceProcessor(
+        model_file=str(model_root / "sentencepiece.bpe.model")
+    )
+    translator = ctranslate2.Translator(
+        str(model_root), device="cpu", compute_type="int8"
+    )
+    tasks: list[dict] = []
+    operations: list[tuple] = []
+
+    def add_text(value: str) -> int:
+        task_id = len(tasks)
+        protected: dict[str, str] = {}
+        terms = {
+            "Kybalion — 1908": locale["term_source"],
+            "Material correspondence": locale["term_material"],
+            "Laegna reading": locale["term_laegna"],
+            "Modern explanation and math": locale["term_modern_reading"],
+            "Modern reading and mathematics": locale["term_modern_reading"],
+            "Modern example and math": locale["term_example"],
+            "Modern explanation": locale["term_modern"],
+            "Posetion": locale["term_posetion"],
+        }
+        for source_term, target_term in terms.items():
+            value = value.replace(source_term, target_term)
+
+        def mask(match: re.Match) -> str:
+            token = f"ZXQMASK{task_id:04d}{len(protected):03d}ZXQ"
+            protected[token] = match.group(0)
+            return token
+
+        chunks = split_text(INLINE.sub(mask, value))
+        start = sum(len(task["chunks"]) for task in tasks)
+        tasks.append({"chunks": chunks, "start": start, "protected": protected})
+        return task_id
+
+    def structural(line: str) -> bool:
+        return bool(
+            HEADING.match(line)
+            or QUOTE.match(line)
+            or LIST.match(line)
+            or "|" in line
+            or line.strip() in {"---", "***", "___"}
+            or line.lstrip().startswith(("```", "$$", "<!--"))
+        )
+
+    i = 0
+    while i < len(EDITORIAL_LINES):
+        line = EDITORIAL_LINES[i]
+        if not line.strip():
+            operations.append(("literal", line))
+            i += 1
+            continue
+        if line.lstrip().startswith(("```", "$$")):
+            delimiter = "```" if line.lstrip().startswith("```") else "$$"
+            block = [line]
+            i += 1
+            while i < len(EDITORIAL_LINES):
+                block.append(EDITORIAL_LINES[i])
+                end = EDITORIAL_LINES[i].lstrip().startswith(delimiter)
+                i += 1
+                if end:
+                    break
+            operations.append(("literal", "\n".join(block)))
+            continue
+        if "|" in line and not line.lstrip().startswith("<!--"):
+            cells = line.strip().strip("|").split("|")
+            if all(re.fullmatch(r"\s*:?-{2,}:?\s*", cell) for cell in cells):
+                operations.append(("literal", line))
+            else:
+                parts = []
+                for cell in cells:
+                    value = cell.strip()
+                    parts.append(("task", add_text(value)) if value else ("literal", ""))
+                operations.append(("table", parts))
+            i += 1
+            continue
+        match = HEADING.match(line)
+        if match:
+            operations.append(("text", match.group(1), add_text(match.group(2))))
+            i += 1
+            continue
+        match = QUOTE.match(line)
+        if match:
+            if match.group(2):
+                operations.append(("text", match.group(1), add_text(match.group(2))))
+            else:
+                operations.append(("literal", line))
+            i += 1
+            continue
+        match = LIST.match(line)
+        if match:
+            parts = [match.group(2).strip()]
+            i += 1
+            while (
+                i < len(EDITORIAL_LINES)
+                and EDITORIAL_LINES[i].strip()
+                and not structural(EDITORIAL_LINES[i])
+            ):
+                parts.append(EDITORIAL_LINES[i].strip())
+                i += 1
+            operations.append(("text", match.group(1), add_text(" ".join(parts))))
+            continue
+        if line.strip() in {"---", "***", "___"} or line.lstrip().startswith("<!--"):
+            operations.append(("literal", line))
+            i += 1
+            continue
+        parts = [line.strip()]
+        i += 1
+        while (
+            i < len(EDITORIAL_LINES)
+            and EDITORIAL_LINES[i].strip()
+            and not structural(EDITORIAL_LINES[i])
+        ):
+            parts.append(EDITORIAL_LINES[i].strip())
+            i += 1
+        operations.append(("text", "", add_text(" ".join(parts))))
+
+    flat = [chunk for task in tasks for chunk in task["chunks"]]
+    translated: list[str] = []
+    for start in range(0, len(flat), 24):
+        examples = flat[start : start + 24]
+        batch = translator.translate_batch(
+            [
+                [locale["source_lang"]]
+                + tokenizer.encode(text, out_type=str)
+                + ["</s>"]
+                for text in examples
+            ],
+            target_prefix=[[locale["target_lang"]]] * len(examples),
+            beam_size=4,
+        )
+        for result in batch:
+            tokens = result.hypotheses[0]
+            if tokens and tokens[0] == locale["target_lang"]:
+                tokens = tokens[1:]
+            translated.append(
+                tokenizer.decode_pieces(
+                    [token for token in tokens if token != "</s>"]
+                )
+            )
+
+    results = []
+    for task in tasks:
+        value = " ".join(
+            translated[task["start"] : task["start"] + len(task["chunks"])]
+        )
+        for token, original in task["protected"].items():
+            value = value.replace(token, original)
+        value = re.sub(r"\]\s+\(", "](", value)
+        results.append(value)
+
+    output = []
+    for operation in operations:
+        if operation[0] == "literal":
+            output.append(operation[1])
+        elif operation[0] == "text":
+            output.append(operation[1] + results[operation[2]])
+        else:
+            cells = [
+                results[piece[1]] if piece[0] == "task" else piece[1]
+                for piece in operation[1]
+            ]
+            output.append("| " + " | ".join(cells) + " |")
+    del translator, tokenizer
+    gc.collect()
+    return "\n".join(output)
+
+
+def render_pdf(markdown_text: str, locale: dict, output: Path) -> tuple[int, str]:
+    html_body = mistune.create_markdown(plugins=["table", "math"])(markdown_text)
+    soup = BeautifulSoup(html_body, "html.parser")
+    toc = []
+    for heading in soup.find_all("h1"):
+        anchor = f"section-{len(toc) + 1}"
+        heading["id"] = anchor
+        toc.append((anchor, heading.get_text(" ", strip=True)))
+    toc_items = "".join(
+        f'<li><a href="#{html.escape(anchor)}">{html.escape(label)}</a></li>'
+        for anchor, label in toc
+    )
+    source_pdf = pymupdf.open(SOURCE_PDF)
+    image = base64.b64encode(
+        source_pdf.extract_image(source_pdf[0].get_images(full=True)[0][0])["image"]
+    ).decode("ascii")
+    running = html.escape(locale["running"])
+    title = html.escape(locale["title"])
+    display_title = html.escape(locale["display_title"])
+    book_label = html.escape(locale["book_label"])
+    title_source = html.escape(locale["title_source"])
+    tag = html.escape(locale["tag"])
+    edition = html.escape(locale["edition"])
+    subtitle = html.escape(locale["subtitle"])
+    author_role = html.escape(locale["author_role"])
+    editor_role = html.escape(locale["editor_role"])
+    source_credit = html.escape(locale["source_credit"])
+    toc_title = html.escape(locale["toc"])
+    document = f"""<!doctype html><html lang="{locale['html_lang']}">
+<head><meta charset="utf-8"><title>{title}</title><style>
+@page {{ size:7in 10in; margin:.82in .72in .62in;
+ @top-left {{content:"Tambet Väli";color:#1f4e5f;font:7pt sans-serif}}
+ @top-center {{content:"";border-bottom:.6pt solid #d5c8a9}}
+ @top-right {{content:"{running}";color:#1f4e5f;font:7pt sans-serif}}
+ @bottom-center {{content:counter(page);color:#777;font:8pt sans-serif}}
+}}
+@page cover {{margin:0;@top-left{{content:none}}@top-center{{content:none}}@top-right{{content:none}}@bottom-center{{content:none}}}}
+@page blank {{margin:0;@top-left{{content:none}}@top-center{{content:none}}@top-right{{content:none}}@bottom-center{{content:none}}}}
+@page titlepage {{margin:0;@top-left{{content:none}}@top-center{{content:none}}@top-right{{content:none}}@bottom-center{{content:none}}}}
+*{{box-sizing:border-box}}html,body{{margin:0;padding:0}}
+body{{color:#282520;font:9.5pt/1.48 "DejaVu Serif",serif;text-align:justify;hyphens:auto}}
+a{{color:#245c72;text-decoration:none}}
+.cover{{page:cover;height:10in;width:7in;position:relative;page-break-after:always;background:url(data:image/jpeg;base64,{image}) center/100% 100% no-repeat;text-align:center;color:#1f4e5f;font-family:"DejaVu Sans",sans-serif}}
+.cover-inner{{position:absolute;top:.36in;left:.55in;right:.55in;padding:.08in .1in .2in;background:rgba(250,248,239,.76)}}
+.cover-kicker{{font-size:8pt;font-weight:bold;letter-spacing:2px;margin:.06in 0 .11in}}
+.cover h1{{font-size:30pt;line-height:1.08;margin:0;color:#1f4e5f}}
+.cover-rule{{height:1.5pt;width:76%;margin:.1in auto .16in;background:#ad7b28}}
+.cover-edition{{font-size:12pt;margin:0}}.cover-subtitle{{font:10pt/1.35 "DejaVu Serif",serif;margin:.03in 0 .15in}}
+.cover-byline{{font-size:8pt;font-weight:bold;margin:.08in 0 .02in}}.cover-role{{font-size:7pt;color:#666;margin:0}}
+.blank{{page:blank;height:10in;page-break-after:always}}
+.titlepage{{page:titlepage;height:10in;display:flex;flex-direction:column;align-items:center;text-align:center;padding-top:1.28in;page-break-after:always;color:#1f4e5f}}
+.titlepage .kicker{{color:#ad7b28;font:8pt "DejaVu Sans",sans-serif;letter-spacing:2px;margin:0 0 .22in}}
+.titlepage h1{{font:700 27pt/1.12 "DejaVu Sans",sans-serif;margin:0;color:#1f4e5f}}
+.title-rule{{width:3.5in;border-top:1.2pt solid #ad7b28;margin:.08in 0 .11in}}
+.titlepage .edition{{font:13pt "DejaVu Sans",sans-serif;margin:0}}
+.titlepage .subtitle{{color:#282520;font-size:10pt;line-height:1.35;margin:.06in 0 .48in}}
+.credit{{margin:.06in 0 .15in;font:bold 10pt "DejaVu Sans",sans-serif;color:#333}}
+.credit small{{display:block;font:8pt "DejaVu Sans",sans-serif;color:#777;margin-top:.03in}}
+.titlepage .source-credit{{font:7.5pt "DejaVu Sans",sans-serif;margin-top:.24in}}
+.toc{{page-break-after:always}}.toc h1{{color:#1f4e5f;font:700 20pt "DejaVu Sans",sans-serif;border-top:.6pt solid #d5c8a9;border-bottom:1pt solid #ad7b28;padding:.08in 0 .07in;margin:0 0 .3in}}
+.toc ol{{list-style:none;padding:0;margin:0}}.toc li{{margin:0;padding:.055in 0;border-bottom:.4pt solid #e8e3d6}}
+.toc a{{display:block;color:#302d28;font-size:9pt}}.toc a::after{{content:leader(".") target-counter(attr(href),page);color:#777}}
+.content h1{{break-before:page;page-break-before:always;color:#1f4e5f;font:700 19pt/1.2 "DejaVu Sans",sans-serif;margin:0 0 .2in;border-bottom:1pt solid #ad7b28;padding-bottom:.06in;break-after:avoid}}
+.content h2{{color:#1f4e5f;font:700 13pt/1.25 "DejaVu Sans",sans-serif;margin:.24in 0 .1in;break-after:avoid}}
+.content h3{{color:#1f4e5f;font:700 10.5pt/1.25 "DejaVu Sans",sans-serif;margin:.18in 0 .07in;break-after:avoid}}
+.content p{{margin:0 0 .11in;orphans:3;widows:3}}.content ul,.content ol{{padding-left:.24in;margin:.06in 0 .13in}}
+.content li{{margin:0 0 .035in}}.content blockquote{{margin:.11in 0 .16in;padding:.1in .14in;border-left:2.2pt solid #ad7b28;background:#f7f3e8;break-inside:auto}}
+.content blockquote p:last-child{{margin-bottom:0}}.content strong{{color:#1f4e5f}}
+.content table{{border-collapse:collapse;width:100%;margin:.12in 0 .18in;font-size:8.3pt}}
+.content th,.content td{{border-bottom:.5pt solid #d5c8a9;padding:.045in .06in;vertical-align:top}}
+.content th{{color:#1f4e5f;font-family:"DejaVu Sans",sans-serif;text-align:left}}
+.content pre{{white-space:pre-wrap;overflow-wrap:anywhere;font:9pt/1.35 "DejaVu Serif",serif;margin:.1in 0}}
+.content code{{font:8.3pt "DejaVu Sans Mono",monospace}}
+.content .math,.content .math-display{{text-align:center;margin:.12in 0;font:9.5pt "DejaVu Serif",serif;white-space:pre-wrap}}
+.content hr{{border:0;border-top:.6pt solid #d5c8a9;margin:.22in 0}}
+</style></head><body>
+<div class="cover"><div class="cover-inner"><p class="cover-kicker">{book_label} &nbsp; • &nbsp; {tag}</p><h1>{display_title}</h1><div class="cover-rule"></div><p class="cover-edition">{edition}</p><p class="cover-subtitle">{subtitle}</p><p class="cover-byline">Tambet Väli &nbsp;•&nbsp; GitHub Copilot</p><p class="cover-role">{author_role} &nbsp; • &nbsp; {editor_role}</p></div></div>
+<div class="blank"></div>
+<div class="titlepage"><p class="kicker">{tag}</p><h1>{display_title}</h1><div class="title-rule"></div><p class="edition">{edition}</p><p class="subtitle">{subtitle}<br>{title_source}</p><div class="credit">Tambet Väli<small>{author_role}</small></div><div class="credit">GitHub Copilot<small>{editor_role}</small></div><p class="source-credit">{source_credit}</p></div>
+<div class="toc"><h1>{toc_title}</h1><ol>{toc_items}</ol></div><main class="content">{soup}</main>
+</body></html>"""
+    HTML(string=document, base_url=str(ROOT)).write_pdf(
+        str(output), presentational_hints=True
+    )
+    pdf = pymupdf.open(output)
+    return len(pdf), "\n".join(page.get_text() for page in pdf)
+
+
+requested = set(sys.argv[1:])
+for locale in LOCALes:
+    if requested and locale["code"] not in requested:
+        continue
+    print(f"Translating {locale['code']} editorial text", flush=True)
+    translated = translate_markdown(EDITORIAL, locale)
+    translated += "\n\n> " + locale["note"] + "\n\n" + APPENDIX
+    if not translated.endswith(APPENDIX):
+        raise RuntimeError("English source appendix changed during translation")
+    stem = ROOT / f"SpiReason-Kybalion-CoPilot-{locale['code']}"
+    stem.with_suffix(".md").write_text(translated, encoding="utf-8")
+    pages, extracted = render_pdf(translated, locale, stem.with_suffix(".pdf"))
+    if pages < 50 or len(extracted) < 100_000:
+        raise RuntimeError(
+            f"{locale['code']} PDF appears incomplete: {pages} pages, "
+            f"{len(extracted)} extracted characters"
+        )
+    if "THE KYBALION" not in extracted and "Kybalion" not in extracted:
+        raise RuntimeError(f"{locale['code']} PDF is missing the source title")
+    if "*** START OF THE PROJECT GUTENBERG EBOOK THE KYBALION ***" not in extracted:
+        raise RuntimeError(f"{locale['code']} PDF is missing its English appendix")
+    print(
+        f"{stem.name}.pdf: {pages} pages, {stem.with_suffix('.pdf').stat().st_size:,} bytes",
+        flush=True,
+    )
