@@ -89,21 +89,51 @@ Source: [The Kybalion, Chapter II](https://en.wikisource.org/wiki/The_Kybalion/C
 > The All.
 > 
 > "Under, and back of, the Universe of Time, Space and Change, is ever to be found The Substantial Reality—the Fundamental Truth."—The Kybalion.
-> 
+
+"Under, and back of" means the attractor point resolves the meaning, but does not appear as direct matter, which is visually explainable to human intuition.
+
+This is funny paradox that we talk about our own essence - with the fact that it could not materialize. We would not be able to write what we cognite feeling, or it would not match our cognite feel; there is so much logic and consistency in our mind, that the planes are not fully separate. Yet, along this paradox, it's a *theorem* that our tautology, the relational combinatoric rule, does not calculate it over intuition, but gives back what it was feeded - make logic of your essence, then run tautology; but add just combinatoric rules and it does not state "mind"; nor does the matter in it's first-hand structure. This kind of explanation, shortly, is "beyond and behind", because we do not see behind, or be beyond - see, behind and beyond, in my letters are X, Z and Y. Z, X and Y are relation.
+
 > "Substance" means: "that which underlies all outward manifestations; the essence; the essential reality; the thing in itself," etc. "Substantial" means: "actually existing; being the essential element; being real," etc. "Reality" means: "the state of being real; true, enduring; valid; fixed; permanent; actual," etc.
-> 
+
+In goal it's like this, in cause:
+
+- It's evolving, attracting, etc., but rather not in advance in so many senses; it becomes imaginary and virtual, in Laegna we use imaginary part of complex number. In goal logic, it's the derivative of future which "always existed" inside it's term structure.
+
 > Under and behind all outward appearances or manifestations, there must always be a Substantial Reality. This is the Law. Man considering the Universe, of which he is a unit, sees nothing but change in matter, forces, and mental states. He sees that nothing really IS, but that everything is BECOMING and CHANGING, Nothing stands still—everything is being born, growing, dying—the very instant a thing reaches its height, it begins to decline—the law of rhythm is in constant operation—there is no reality, enduring quality, fixity, or substantiality in anything—nothing is permanent but Change. He sees all things evolving from other things, and resolving into other things—a constant action and reaction; inflow and outflow; building up and tearing down; creation and destruction; birth, growth and death. Nothing endures but Change. And if he be a thinking man, he realizes that all of these changing things must be but outward appearances or manifestations of some Underlying Power—some Substantial Reality.
-> 
+
+Nothing endures but Change - this is the material law I discussed before, that victory itself, if the sum of every different local victory.
+
+It tries to prove the yin, the changing of materiality.
+
+In Buddhism, we say all forms are empty.
+
+It states that if it all comes together, the attractor field has still done what it does - so the attractor law ever existed. This is funny to solve it logically, directly, to put the ends together and to point it out - as said, in nature of causality, it's not binary, and not binary closed box, because to chance need 4. 2 is to choose - 1 changes from 1 to 1. It's combinatoric 4, the Element, the Stone, Water, Air and Fire: then comes spirit, the entangled interaction, which might be virtual as Spirit.
+
 > All thinkers, in all lands and in all times, have assumed the necessity for postulating the existence of this Substantial Reality. All philosophies worthy of the name have been based upon this thought. Men have given to this Substantial Reality many names—some have called it by the term of Deity (under many titles); others have called it "The Infinite and Eternal Energy"; others have tried to call it "Matter"—but all have acknowledged its existence. It is self-evident—it needs no argument.
-> 
+
+Everything wants to be materialist, wants to be alchemicist - wants to physically do. Or it won't exist, in this realm or never.
+
 > In these lessons we have followed the example of some of the world's greatest thinkers, both ancient and modern—the Hermetic Masters—and have called this Underlying Power—this Substantial Reality—by the Hermetic name of "THE ALL," which term we consider the most comprehensive of the many terms applied by Man to THAT which transcends names and terms.
-> 
+
+The means it's the same, and All means it's not any part. Any criterion is part. This is tautological to call thing on it's own name - otherwise, it becomes insincere, lost in sudden betrayal on it's own self.
+
 > We accept and teach the view of the great (Hermetic thinkers of all times, as well as of those illumined souls who have reached higher planes of being, both of whom assert that the inner nature of THE ALL is UNKNOWABLE. This must be so, for naught by THE ALL itself can comprehend its own nature and being.
-> 
+
+Yes and this was told to be the Secret Science. We can consider this:
+
+- We have been evolving through these rules, and getting insights, all the time, but those rather are the ones at the high - it's not very common to have even philosophy at those times back then, until now less and less. Deeper view might always belong to those who see the same relations even more precisely, capably, more - we never see it all. By Gödel it would just need to reflect on itself, not the other in existence - this is impermanence, incompleteness and continuity which appear in higher math and physics; these are the horizons.
+
 > The Hermetists believe and teach that THE ALL, "in itself," is and must ever be UNKNOWABLE. They regard all the theories, guesses and speculations of the theologians and metaphysicians regarding the inner nature of THE ALL, as but the childish efforts of mortal minds to grasp the secret of the Infinite. Such efforts have always failed and will always fail, from the very nature of the task. One pursuing such inquiries travels around and around in the labyrinth of thought, until he is lost to all sane reasoning, action or conduct, and is utterly unfitted for the work of life. He is like the squirrel which frantically runs around and around the circling treadmill wheel of his cage, traveling ever and yet reaching nowhere—at the end a prisoner still, and standing just where he started.
-> 
+
+This is the actual lesson of alchemy - to reach for the fire makes one a butterfly. Goal becomes the Cause, to not becomes to be. This is the paradox - to see both ends solving.
+
 > And still more presumptuous are those who attempt to ascribe to THE ALL the personality, qualities, properties, characteristics and attributes of themselves, ascribing to THE ALL the human emotions, feelings, and characteristics, even down to the pettiest qualities of mankind, such as jealousy, susceptibility to flattery and praise, desire for offerings and worship, and all the other survivals from the days of the childhood of the race. Such ideas are not worthy of grown men and women, and are rapidly being discarded.
-> 
+
+TODO:
+- Go on if necessary.
+- I think AI intelligence would now know where I map the relation.
+
 > (At this point, it may be proper for me to state that we make a distinction between Religion and Theology—between Philosophy and Metaphysics. Religion, to us, means that intuitional realization of the existence of THE ALL, and one's relationship to it; while Theology means the attempts of men to ascribe personality, qualities, and characteristics to it; their theories regarding its affairs, will, desires, plans, and designs; and their assumption of the office of "middle-men" between THE ALL and the people. Philosophy, to us, means the inquiry after knowledge of things knowable and thinkable; while Metaphysics means the attempt to carry the inquiry over and beyond the boundaries and into regions unknowable and unthinkable, and with the same tendency as that of Theology. And consequently, both Religion and Philosophy mean to us things having roots in Reality, while Theology and Metaphysics seem like broken reeds, rooted in the quicksands of ignorance, and affording naught but the most insecure support for the mind or soul of Man. We do not insist upon our students accepting these definitions—we mention them merely to show our position. At any rate, you shall hear very little about Theology and Metaphysics in these lessons.)
 > 
 > But while the essential nature of THE ALL is Unknowable, there are certain truths connected with its existence which the human mind finds itself compelled to accept. And an examination of these reports form a proper subject of inquiry, particularly as they agree with the reports of the Illumined on higher planes. And to this inquiry we now invite you.
