@@ -15,6 +15,17 @@ The source quotations, material counterparts, Laegna readings, and modern explan
 
 The word **theorem** is used in the author's broad project vocabulary. In mathematics, a theorem follows from specified definitions and premises. The Kybalion's principles are historical philosophical propositions; the material counterparts are interpretive proposals; neither becomes a mathematical theorem merely by being written beside an equation.
 
+In the PDF, the source text is given an antique parchment-and-bronze treatment and primary visual weight. Material counterparts, Laegna/SpiReason readings, and modern formulations each have a separate, quieter style. These visual distinctions identify the voice; they do not certify a claim as historically authentic or scientifically established.
+
+### People and roles
+
+- **Tambet Väli** is the author of the Laegna/SpiReason interpretations and material counterparts. Born in Tallinn on 4 April 1983, he is writing this edition in Barcelona. He has worked on Laegna and SpiReason for about thirteen years and has presented them publicly on the web for roughly three years.
+- **ChatGPT** prepared the initial draft for this edition.
+- **GitHub Copilot** developed and integrated the source-conscious manuscript and its final editorial structure.
+- **Claude Sonnet** is credited as layout designer; the PDF adapts the visual language of the SpiReason Kybalion preview.
+
+These are the central contributors to this edition, not an exhaustive inventory of every tool used during the wider project.
+
 ---
 
 # I. The seven principles, read in four voices
