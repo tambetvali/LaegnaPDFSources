@@ -765,7 +765,7 @@ class StudyDocTemplate(BaseDocTemplate):
             topMargin=0.82 * inch,
             bottomMargin=0.72 * inch,
             title="SpiReason Studies — three-book prototype beta",
-            author="Tambet Väli; compiled by GitHub Copilot",
+            author="Tambet Väli; GitHub Copilot; Claude Sonnet",
             subject="Laegna source studies, original lamps, and a public-site topic tree",
         )
         cover_frame = Frame(
@@ -835,6 +835,10 @@ class StudyDocTemplate(BaseDocTemplate):
         canvas.drawCentredString(cx, PAGE_SIZE[1] - 4.18 * inch, "GitHub Copilot")
         canvas.setFont("StudySans", 8.2)
         canvas.drawCentredString(cx, PAGE_SIZE[1] - 4.37 * inch, "Editorial compilation prototype")
+        canvas.setFont("StudySans-Bold", 10)
+        canvas.drawCentredString(cx, PAGE_SIZE[1] - 4.66 * inch, "Claude Sonnet")
+        canvas.setFont("StudySans", 8.2)
+        canvas.drawCentredString(cx, PAGE_SIZE[1] - 4.85 * inch, "Preview Layout Editor")
         note = (
             "This edition is not identical to book, and is separate project - "
             "prototype beta of GitHub CoPilot."
@@ -1315,6 +1319,51 @@ def build_story(
             shared["body"],
         )
     )
+    story.append(
+        make_heading(
+            "Project contributors and source history",
+            "project-contributors",
+            1,
+            default_styles["h2"],
+        )
+    )
+    story.append(
+        Paragraph(
+            "<b>Tambet Väli — source author.</b> Born 4 April 1983 in Tartu, "
+            "Estonia. The Laegna work represented here reflects approximately "
+            "13 years of independent research. At the time this prototype was "
+            "prepared, Tambet was in Barcelona, where he had spent the "
+            "preceding three years. These details are included only as context "
+            "for this project.",
+            shared["body"],
+        )
+    )
+    story.append(
+        Paragraph(
+            "<b>GitHub Copilot — editorial compiler.</b> For this prototype, "
+            "Copilot assembled the three source books, preserved the in-text "
+            "lamps and counts, prepared the repeated register and site tree, "
+            "and applied conservative copyedits and layout. "
+            "<b>Claude Sonnet — Preview Layout Editor.</b> This credit refers "
+            "to the study preview’s visual-layout role. The three cover credits "
+            "distinguish the source author, editorial compilation, and "
+            "preview-layout roles; they do not imply shared authorship of the "
+            "original Laegna texts.",
+            shared["body"],
+        )
+    )
+    story.append(
+        Paragraph(
+            "Some contextual mini-articles and generated explanations in the "
+            "source material were developed with AI assistance, including "
+            "ChatGPT and Copilot, in response to Tambet’s questions, chosen "
+            "aspects, and insights during collaborative inquiry into specialist "
+            "topics. The source exports do not consistently identify every "
+            "such contribution, so exact passage-by-passage attribution cannot "
+            "always be established here.",
+            shared["small"],
+        )
+    )
     story.append(make_heading("A suggested study method", "study-method", 1, default_styles["h2"]))
     for item in [
         "Read each lamp in place, including the paragraph or section immediately before and after it.",
@@ -1666,6 +1715,11 @@ def main() -> None:
         "Original Lamp Register",
         "Big Topics of Laegna.Notaku.Site",
         "prototype beta of GitHub CoPilot",
+        "Claude Sonnet",
+        "Preview Layout Editor",
+        "4 April 1983",
+        "13 years of independent research",
+        "ChatGPT and Copilot",
     ):
         if required.casefold() not in text.casefold():
             raise RuntimeError(f"Generated PDF is missing required text: {required}")
