@@ -1,135 +1,137 @@
-*Asja, mõistus, tervik ja nende vahelised maailmad*
+*Aine, mõistus, tervik ja nendevahelised maailmad*
 
 ## Redaktorlik märkus
 
-See raamat ühendab neli erinevat häält.:
+See raamat toob kokku neli selgelt eristatavat vaatenurka.
 
-1. **Kybalion - 1908:** märkused, mis on toodud *Kybalion*, See märgistus identifitseerib raamatu teksti; see ei kinnita, et sõnastus või seitsme põhimõttest koosnev nimekiri on iidsed.
-2. **Materiaalne vaste - autor:** autorit käsitlevate materjalide vastavosaid, mida säilitatakse tsitaatide vormis.
-3. **Laegna tõlgendus - autorinformatsiooniga parafraasi:** kaasaegne mudeli ehitamise tõlgendus, mitte tsitaat 1908. aasta autorite ja mitte väide nende varjatud kavatsusest.
-4. **Nüüd on tegemist matemaatika käsitlustega:** Eksemplid, määratlused ja võrrandid, mis muudavad kavandatud tõlgenduse selgeks..
+1. **Kybalion — 1908:** tsitaadid teosest *Kybalion*, mis ilmus kolme initsiaadi nime all. Märgistus osutab raamatu tekstile, kuid ei tõenda, et selle sõnastus või seitsme põhimõtte loend pärineks antiikajast.
+2. **Materiaalne vaste — autor:** autori pakutud materiaalsed vasted, mis on esitatud tsitaatidena.
+3. **Laegna tõlgendus — autoripõhine parafraas:** tänapäevane mudeli koostamise tõlgendus, mitte 1908. aasta autorite tsitaat ega väide nende varjatud kavatsuste kohta.
+4. **Tänapäevane käsitlus ja matemaatika:** näited, määratlused ja võrrandid, mis muudavad kavandatud tõlgenduse täpsemaks. Võrrand võib mudelit selgitada, kuid ei tõesta, et mudel kirjeldab kogu loodust.
 
-Allikasviisid, materjalid, Laegna tõlgenduss ja kaasaegsed selgitused jäetakse tahtlikult eraldi..
+Allikatsitaadid, autori materiaalsed vasted, Laegna tõlgendused ja tänapäevased selgitused on teadlikult lahus hoitud. Raamatu lõpus on esitatud Project Gutenbergi täielik tekst. See transkriptsioon põhineb 1912. aasta trükil; seda ei esitata 1908. aasta esmatrüki diplomaatilise võrdlustekstina.
 
-Sõna **Teorem** Matemaatikas tuleneb teoreem konkreetsetest määratlustest ja eeldustest. Kybalioni põhimõtted on ajaloolised filosoofilised ettepanekud; materiaalsed vastaspooled on tõlgenduslikud ettepanekud; ükski neist ei muutu matemaatiliseks teoreemiks üksnes võrdluse kõrval kirjutades.
+Sõna **teoreem** kuulub autori projekti laiemasse sõnavarasse. Matemaatikas järeldub teoreem kindlaksmääratud definitsioonidest ja eeldustest. Kybalioni põhimõtted on ajaloolised filosoofilised väited ning materiaalsed vasted tõlgenduslikud ettepanekud; võrrandi kõrvale kirjutamine ei muuda kumbagi matemaatiliseks teoreemiks.
 
-PDF-s on allikateekstil antiik pergamend- ja bronsi töötlemine ja esmane visuaalne kaal. Materjalid, Laegna/SpiReason lugemised ja kaasaegsed koostised on igaüks eraldi, vaiksem stiil. Need visuaalsed erinevused tunnistavad häält; nad ei kinnita väidet ajalooliselt autentseks või teaduslikult kinnitatud.
+PDF-is on algtekst kujundatud antiikse pärgamendi ja pronksi toonides ning sellele on antud visuaalne esiplaan. Materiaalsetel vastetel, Laegna/SpiReasoni tõlgendustel ja tänapäevastel käsitlustel on igaühel tagasihoidlikum eristuv kujundus. Need kujundusvõtted näitavad, kelle vaatepunktist tekst kõneleb; need ei tõenda väite ajaloolist autentsust ega teaduslikku paikapidavust.
 
 ### Inimesed ja rollid
 
-- **Tambet Väli** on Laegna/SpiReason tõlgenduste ja materjalide autor..
-- **ChatGPT** Valmistasid selle väljaande esialgse eelnõu..
-- **GitHub Kopiloot** töötas välja ja integreeris allikalt teadliku käsikirja ja selle lõppredaktorisüsteemi.
-- **Claude Sonnet** on loetelu kujundja; PDF kohandab SpiReason Kybalioni eelnõu visuaalset keelt.
+- **Tambet Väli** on Laegna/SpiReasoni tõlgenduste ja materiaalsete vastete autor. Ta sündis 4. aprillil 1983 Tallinnas ning kirjutab seda väljaannet Barcelonas. Ta on tegelenud Laegna ja SpiReasoniga umbes kolmteist aastat ning tutvustanud neid veebis ligikaudu kolm aastat.
+- **ChatGPT** koostas selle väljaande esmase käsikirja.
+- **GitHub Copilot** arendas välja ja koondas allikateadliku käsikirja ning selle lõpliku toimetusliku ülesehituse.
+- **Claude Sonnet** vastutas küljenduse eest; PDF kohandab SpiReasoni Kybalioni eelvaate visuaalset keelt.
 
-Need on selle väljaande keskkontributorid, mitte iga laiema projekti käigus kasutatud tööriista täielik inventar..
+Need on väljaande peamised kaastöölised, mitte ammendav loetelu kõigist laiema projekti käigus kasutatud tööriistadest.
+
+Tiitellehel on väljaande peamiste autoritena märgitud Tambet Väli ja GitHub Copilot; ChatGPT ja Claude Sonnet on siin ära nimetatud vastavalt esmase käsikirja ja kujunduse eest.
 
 ---
 
-# I. Seitse põhimõtet, lugenud neljas hääl
+# I. Seitse põhimõtet nelja vaatenurga kaudu
 
-Autori materjalid on integreeritud nende vastavate põhimõtete sisendisse.Neid ei kordata eraldi paralleelsena: iga allika aforismile järgneb autori materjalik vastus, Laegna tõlgendus ja kaasaegne seletus või mudel.
+Autori materiaalsed vasted on paigutatud vastava põhimõtte juurde, mitte esitatud eraldi paralleelloendina. Igale allika aforismile järgnevad autori vastus, Laegna tõlgendus ning tänapäevane selgitus või mudel.
 
-## 1. Mentaalism - mis on reaalne ja kuidas seda esitatakse?
+## 1. Mentalism — mis on tegelik ja kuidas seda kujutatakse?
 
 > **Kybalion - 1908**
 >
-> "Kõik on MIND; Universum on Mental."
+> „Kõik on Mõistus; Universum on mõistuslik.“
 
 > **Materiaalne vaste - autor**
 >
-> "See, mis on olemas, on füüsiline informatsioon.."
+> „Olemasolev on füüsiline teave.“
 
-> **Laegna tõlgendus - autorinformatsiooniga parafraasi**
+> **Laegna tõlgendus — autoripõhine parafraas**
 >
-> Iga asja kirjeldus sõltub suhtest kohaliku riigi ja laiema konteksti vahel. Küsi, mis on füüsiliselt olemas, millist teavet saab sellest saada ja millised kirjelduse osad jäävad mudeli sõltuvaks.."
+> Iga asja kirjeldus sõltub kohaliku seisundi ja laiema konteksti suhetest. Küsi, mis on füüsiliselt olemas, millist teavet selle kohta saab ning millised kirjeldusosad sõltuvad kasutatavast mudelist. Autori väljend „intersum materiaalne aspekt“ pakub viisi, kuidas käsitleda lokaalsust ja terviklikkust koos; see ei ole katseliselt kinnitatud „teaduse algseadus“.
 
-**Nüüdisaja selgitus.** 1908. aasta väide on metafüüsiline: see võtab Mind'i peamisteks. Materiaalne vastane muudab küsimuse füüsilise koodi ja teabe kättesaadavuseks. Need ei ole samaväärsed väited. Füüsikas ja infoteorias täpsustatakse teavet seoses seisunditega, eristatavusega, mõõtmise või koodierimise skeemiga ning sageli süsteemi piiri. "Füüsiline teave" ei tähenda iseenesest, et universum on teadlik, ega et kogu teave on mõõdetud.
+**Tänapäevane käsitlus.** 1908. aasta väide on metafüüsiline: selle järgi on Mõistus kõige aluseks. Materiaalne vaste nihutab küsimuse teabe füüsilisele kodeerimisele ja kättesaadavusele. Need väited ei ole samaväärsed. Füüsikas ja infoteoorias määratletakse teave seoses olekute, eristatavuse, mõõtmis- või kodeerimisskeemi ning sageli ka süsteemi piiridega. „Füüsiline teave“ ei tähenda iseenesest, et universum on teadvusel või et kogu teave on mõõdetud.
 
-Lõplik mudeliks, millel on riigid $x$, kodendamine $E$, ja vaatlusmenetlus $M$, Üks võimalik formulatsioon on:
+Lõpliku olekuruumiga mudeli korral, kus olekuid tähistab $x$, kodeeringut $E$ ja vaatlusprotseduuri $M$, võib ühe võimaliku suuruse määratleda nii:
 
 $$
 I_{\mathrm{obs}}(x;M,E)
-= \text{E tingimustes M-i kaudu taastatav teave }x\text{-i kohta}.
+= \text{teave }x\text{ kohta, mis on E korral M-i kaudu taastatav}.
 $$
 
-Süsteemi piirid on olulised. $S=(V,R)$, kohalike komponentidega $v_i\in V$ ja suhted $R$. See annab organiseeritud osade materiaalse mudeli; see ei määra mõistuse metafüüsilist seisundit.
+Oluline on ka süsteemi piir. Tervikut võib kujutada võrguna $S=(V,R)$, mille lokaalsed komponendid on $v_i\in V$ ja mille seosed moodustavad $R$. Nii saadakse organiseeritud osade materiaalne mudel, kuid see ei lahenda Mõistuse metafüüsilise staatuse küsimust.
 
-## 2. Korrespondentsus - võrdlus erinevate märkide ja skaalade vahel
+## 2. Vastavus — võrdlus märkide ja skaalade vahel
 
-> **Kybalion - 1908**
+> **Kybalion — 1908**
 >
-> "Nagu eespool, nii all; nagu all, nii üleval.."
+> „Nagu ülal, nõnda ka all; nagu all, nõnda ka ülal.“
 
-> **Materiaalne vaste - autor**
+> **Materiaalne vaste — autor**
 >
-> "Märgi muutmine ei muuda suunda."
+> „Märgi muutmine ei muuda suunda.“
 
-> **Laegna tõlgendus - autorinformatsiooniga parafraasi**
+> **Laegna tõlgendus — autoripõhine parafraas**
 >
-> Laegna allkirjastatud sektorid on korraldatud struktuur, mitte lihtsalt binärne valik pluss ja miinus vahel. Näitaja muutmine võib muuta väärtuse sektorit, samas kui eraldi määratletud progressiooni või eesmärgi suunas jääb muutumatuks..
+> Laegna märgiga sektorid moodustavad järjestatud struktuuri, mitte pelga binaarse valiku plussi ja miinuse vahel. Märgi muutmine võib viia väärtuse teise sektorisse, jättes eraldi määratletud arengusuuna või eesmärgi suuna samaks. See on märgi ja suuna eristamiseks pakutud mudel, mitte kõigi järjestatud süsteemide üldine omadus.
 
-Allikas annab Laegna sekvensid $-i,-o,-a,-e$ mis vastab $-4,-3,-2,-1$, ja $i,o,a,e$ mis vastab $1,2,3,4$. Selles kirjeldatakse ka järjekordseid märke, neutraalset nullit ja sektoritevahelisi üleminekuid..
+Allikas esitab Laegna jadad $-i,-o,-a,-e$, mis vastavad arvudele $-4,-3,-2,-1$, ning $i,o,a,e$, mis vastavad arvudele $1,2,3,4$. Samuti kirjeldatakse järjestatud märke, neutraalset nulli ja üleminekuid sektorite vahel. Need kokkulepped kuuluvad autori süsteemi.
 
-Lihtsaks mudeliks, las riigil on sektor $s$ ja progressiooni koordinaat $u$. Määrake märgioperatsioon $J$ Teiseks:
+Lihtsas mudelis on olekul sektor $s$ ja arengukoordinaat $u$. Määratleme märgiteisenduse $J$ järgmiselt:
 
 $$
 J(s,u)=(-s,u).
 $$
 
-Siis... $J$ muudetakse sektorit, kuid säilitatakse eraldi määratletud koordinaat $u$. See on üks koherentne formaalne lugemine "märgi muutmine ei muuda suunda"; see on selle mudeli määratlus, mitte teoreem märgi muutuste kohta üldiselt.
+Teisendus $J$ muudab sektorit, kuid jätab eraldi määratletud koordinaadi $u$ samaks. Nii saab lauset „märgi muutmine ei muuda suunda“ selles mudelis formaalselt tõlgendada. See on mudeli definitsioon, mitte üldine teoreem märgimuutuste kohta.
 
-Skalade võrdlemiseks laseme $T_k$ kaardida skaala kirjeldus $k$ muul skaalal. $F$ vastavad nimetatud skaaladel ainult siis, kui:
+Skaalade võrdlemiseks olgu $T_k$ teisendus, mis viib kirjelduse skaalalt $k$ teisele skaalale. Omadus $F$ säilib skaalade vahel vaid siis, kui:
 
 $$
 F(T_k(x))\approx F(x),
 \qquad x\in D,\quad \lvert F(T_k(x))-F(x)\rvert\leq\varepsilon.
 $$
 
-Domain $D$, muudatus $T_k$, kinnisvara $F$, ja sallivus $\varepsilon$ See muudab "nagu eespool, nii allpool" kasulikuks küsimuseks struktuurilise sarnasuse kohta, mitte väideks, et iga tunnus kordub igal pool..
+Määratleda tuleb piirkond $D$, teisendus $T_k$, omadus $F$ ja lubatud hälve $\varepsilon$. Nii muutub „nagu ülal, nõnda ka all“ küsimuseks struktuurse sarnasuse kohta, mitte väiteks, et iga tunnus kordub kõikjal.
 
-## 3. Vibratsioon - muutus, ossilatsioon ja füüsilised lainepinnad
+## 3. Vibratsioon — muutus, võnkumine ja füüsikalised lained
 
-> **Kybalion - 1908**
+> **Kybalion — 1908**
 >
-> "Miski ei puhka; kõik liigub; kõik vibreerib."
+> „Miski ei püsi paigal; kõik liigub; kõik võngub.“
 
-> **Materiaalne vaste - autor**
+> **Materiaalne vaste — autor**
 >
-> "Laine dualisus osakestega."
+> „Laine ja osakese duaalsus.“
 
-> **Laegna tõlgendus - autorinformatsiooniga parafraasi**
+> **Laegna tõlgendus — autoripõhine parafraas**
 >
-> Laegna numbrit või valdkonda võib uurida selle esindamiseks kasutatavate operatsioonide, sünkroniseerimise või kordamise mudelite kaudu. Nelja põhinev oktaavsimetria ja punkti/välja erinevus on ettepanekud mudeli notatsiooni ja geomeetria kohta. Nad ei tähenda, et abstraktne number sõna otseses mõttes vibreerib.
+> Laegna arvu või välja võib uurida seda kujutavate operatsioonide, sünkroniseerimise või korduste kaudu. Neljal põhinev oktaavisümmeetria ning punkti ja välja eristus on ettepanekud mudeli kirjaviisi ja geomeetria kohta. Need ei tähenda, et abstraktne arv sõna otseses mõttes võnguks.
 
-**Nüüdisaja selgitus.** Füüsikas on täpsed aruanded lainepikkuse, perioodilise liikumise, kvantriikide ja osakeste mõõtmise kohta. "Lainepikkuse-osakeste düaalsus" ei ole sinonüüm iga objekti jaoks, mis on klassikaline lainepikkus ja klassikaline osakesed korraga..
+**Tänapäevane käsitlus.** Füüsikas kirjeldatakse täpselt laineid, perioodilist liikumist, kvantolekuid ja osakeste mõõtmist. „Laine-osakese dualism“ ei tähenda, et iga objekt oleks korraga klassikaline laine ja klassikaline osake. Mudelis tuleb nimetada mõõdetav suurus ja füüsikaline süsteem.
 
-Perioodilise koguse kohta:
+Perioodilist suurust võib kirjeldada nii:
 
 $$
 x(t)=A\cos(\omega t+\phi),
 \qquad f=\frac{\omega}{2\pi}.
 $$
 
-Siin. $A$ on amplituud, $\omega$ nurgaline sagedus, $\phi$ etapp ja $f$ Need määratlused on mõistlikud, kui $x(t)$ Kuantide osakeste puhul on de Broglie'i suhe $\lambda=h/p$; see ühendab lainepikkuse ja momentumi kindlaksmääratud füüsikalise teooria, mitte iga numbri sagedusega.
+Siin on $A$ amplituud, $\omega$ nurksagedus, $\phi$ faas ja $f$ sagedus. Need määratlused on sisukad siis, kui $x(t)$ tähistab mõõdetud perioodilist protsessi. Kvantosakese korral seob de Broglie' seos $\lambda=h/p$ lainepikkuse impulsiga kindla füüsikalise teooria raamistikus; see ei seo iga arvu sagedusega.
 
-## 4. Polariteet - paaritud kogused ja vastandused
+## 4. Polaarsus — seotud suurused ja vastandid
 
-> **Kybalion - 1908**
+> **Kybalion — 1908**
 >
-> "Kõik on Dual; kõik on polud; kõik on oma vastanduste paar; sarnased ja erinevad on samad; vastandused on samasugused looduses, kuid erinevad astmes; äärmuslikud kohtuvad; kõik tõed on vaid pool tõed; kõik paradoksid võivad olla lepitud."
+> „Kõik on kaksik; kõigel on poolused ja vastandpaarid; sarnane ja erinev on üks ja sama; vastandid on loomult samased, kuid erinevad astmelt; äärmused kohtuvad; kõik tõed on poolikud tõed; kõik paradoksid on lepitatavad.“
 
-> **Materiaalne vaste - autor**
+> **Materiaalne vaste — autor**
 >
-> "Energia ja masa, aeg ja ruumi."
+> „Energia ja mass, aeg ja ruum.“
 
-> **Laegna tõlgendus - autorinformatsiooniga parafraasi**
+> **Laegna tõlgendus — autoripõhine parafraas**
 >
-> Vaadake kindlaksmääratud seos paaritud kirjelduste vahel, küsige siis, mida transformatsioon säilitab ja mida muutub. Laegna polarsus ja vastus peavad hoidma oma määratlusi; sarnasus Kybalioni keelega on võrdlus, mitte seaduste identiteet.
+> Otsige paariskirjelduste vahel selgelt määratletud seost ja küsige seejärel, mis teisenduse käigus säilib ning mis muutub. Laegna polaarsust ja vastandust tuleb käsitleda nende endi määratluste järgi. Sarnasus Kybalioni sõnastusega on võrdlus, mitte väide, et tegu on samade seadustega.
 
-**Nüüdisaja selgitus.** Massi ja energia on seotud, kuid need ei ole tavalises mõttes vastupidised poolud., $E_0=mc^2$. Ruum ja aeg on ruum-ajas ühendatud, kuid nende rollid ja üksused ei ole vahetatavad.: $c=\Delta x/\Delta t$ on kiiruse üksused, samas kui selle vastastikune $\Delta t/\Delta x$ ei ole sama kiirusega pöörlemiskiirusega üksused.
+**Tänapäevane käsitlus.** Mass ja energia on seotud, kuid tavapärases tähenduses ei ole nad vastandpoolused. Paigalseisva keha korral kehtib $E_0=mc^2$. Ruum ja aeg moodustavad aegruumi, kuid nende rollid ja ühikud ei ole omavahel asendatavad. Autori väljend pikkuse ja aja ning aja ja pikkuse suhtest vajab mõõtmete täpsustamist: $c=\Delta x/\Delta t$ ühik on kiirus, pöördväärtuse $\Delta t/\Delta x$ ühik aga pöördkiirus, mitte sama kiirus.
 
-Võimalikku vastandust saab näidata ilma füüsiliseks polariteetiks nimetamata:
+Vastandust saab modelleerida, nimetamata seda füüsikaliseks polaarsuseks:
 
 $$
 \Delta q=q_+-q_-,
@@ -137,144 +139,144 @@ $$
 \bar q=\frac{q_++q_-}{2}.
 $$
 
-Erinevus $\Delta q$ ja keskmine $\bar q$ Mõistlikud on ainult siis, kui määrad, üksused ja paarimisreegel on määratletud..
+Vahe $\Delta q$ ja keskmine $\bar q$ on sisukad üksnes siis, kui suurused, ühikud ja paaritamise reegel on määratletud. See mudel võimaldab suurusi võrrelda, kuid ei kehtesta vastandite universaalset seadust.
 
-## 5. Rütm - tsüklid ja tulemused
+## 5. Rütm — tsüklid ja korduvus
 
-> **Kybalion - 1908**
+> **Kybalion — 1908**
 >
-> "Kõik voolab välja ja sisse; kõigel on oma laevad; kõik asjad tõusevad ja langesid; pendel-swing ilmneb kõigis; mõõdupunkt paremale, on mõõdupunkt vasakule; ritm kompenseerib."
+> „Kõik voolab välja ja sisse; kõigel on oma tõusud ja mõõnad; kõik tõuseb ja langeb; pendli võnkumine avaldub kõiges; paremale suunduva võnke ulatus võrdub vasakule suunduva omaga; rütm tasakaalustab.“
 
-> **Materiaalne vaste - autor**
+> **Materiaalne vaste — autor**
 >
-> "Iga lineaarne arv peab pöörlema ümber lahenduse liikuva märgiakse ja see on erinevus lineaarsusest."
+> „Pidev pöörlemine imaginaarse ja reaalse vahel; iga lineaarne arv peab pöörlema ümber lahendi liikuva märgitelje ning selle erinevuse lineaarsusest.“
 
-> **Laegna tõlgendus - autorinformatsiooniga parafraasi**
+> **Laegna tõlgendus — autoripõhine parafraas**
 >
-> Eeskirjatud mudel käsitleb tsüklit kui liikumist faaside või esinduste vahel võrdluslahuse ümber..
+> Kavandatav mudel käsitleb tsüklit liikumisena faaside või esituste vahel ümber võrdluslahendi. Seos Laegna imaginaarse ja reaalse eristusega on määratlemist ja katsetamist vajav konstruktsioon, mitte kõigi arvude omadus.
 
-**Nüüdisaja selgitus.** Perioodilisi süsteeme saab modelleerida faasis.:
+**Tänapäevane käsitlus.** Perioodilisi süsteeme saab modelleerida faasi abil. Kompleksitasandi pöörlemist kirjeldab:
 
 $$
 z(t)=z_0e^{i\omega t},
 \qquad
-z(t+T)=z(t)\ \text{when}\ T=\frac{2\pi}{\omega}.
+z(t+T)=z(t)\ \text{kui}\ T=\frac{2\pi}{\omega}.
 $$
 
-Tõelised ja kujutluslikud komponendid on $\Re z(t)$ ja $\Im z(t)$. See on täpne viis perioodilise rotatsiooni kujutamiseks. See ei näita, et kõik numbrid pöörlevad või et iga füüsilisel protsessil on üks kompenseeriv tagasimakse. Tõeline rütmi väide vajab täheldatud kogust, perioodi ja tõendeid kavandatud simetria jaoks.
+Reaal- ja imaginaarosa on vastavalt $\Re z(t)$ ja $\Im z(t)$. See on täpne viis perioodilise pöörlemise kujutamiseks. Sellest ei järeldu, et kõik arvud pöörlevad või et igal füüsikalisel protsessil on samaväärne vastassuunaline võnge. Väide tegeliku rütmi kohta vajab mõõdetavat suurust, perioodi ja tõendeid kavandatud sümmeetria kohta.
 
-## 6. Põhjus ja mõju - seadus, põhjuslikud mudelid ja eesmärgid
+## 6. Põhjus ja tagajärg — seadused, põhjusmudelid ja eesmärgid
 
-> **Kybalion - 1908**
+> **Kybalion — 1908**
 >
-> "Igal põhjusel on oma tagajärg; igal tagajärjel on oma põhjus; kõik toimub seaduse järgi; juhus on vaid seaduse nimi, mida ei tunneta; on palju põhjuse tasemeid, kuid miski ei põgene seadusest."
+> „Igal põhjusel on tagajärg ja igal tagajärjel põhjus; kõik toimub seaduspäraselt; juhus on vaid nimi seadusele, mida pole ära tuntud; põhjuslikkusel on palju tasandeid, kuid miski ei pääse seaduse alt.“
 
-> **Materiaalne vaste - autor**
+> **Materiaalne vaste — autor**
 >
-> "Igal põhjusel on oma tagajärg; igal tagajärjel on oma põhjus; kõik toimub seaduse järgi; juhus on vaid seaduse nimi, mida ei tunneta; on palju põhjuse tasemeid, kuid miski ei põgene seadusest."
+> „Igal põhjusel on tagajärg ja igal tagajärjel põhjus; kõik toimub seaduspäraselt; juhus on vaid nimi seadusele, mida pole ära tuntud; põhjuslikkusel on palju tasandeid, kuid miski ei pääse seaduse alt.“
 >
-> Autor lisab: "See on tegelik füüsilisest teadusest ja teistest teadustest, nagu me seda tänapäeval teame."
+> Autor lisab: „See on loodus- ja teiste teaduste tegelik aksioom, nii nagu me neid tänapäeval tunneme.“
 
-> **Laegna tõlgendus - autorinformatsiooniga parafraasi**
+> **Laegna tõlgendus — autoripõhine parafraas**
 >
-> Põhiline analüüs küsib, millised tingimused ja sündmused toodavad tulemust; eesmärgi analüüs küsib, millist eesmärki, kavatsust või tuleviku seisundit korraldab tegevus. Autori ühendus karma eesmärgi loogiga ja põhjus/efekt põhjusliku loogiga on konkreetne tõlgendus ettepanek, mitte karma üldine määratlus.
+> Erista põhjuslikku arutlust eesmärgipärasest arutlusest. Põhjuslik analüüs küsib, millised tingimused ja sündmused tulemuse esile kutsuvad; eesmärgipärane analüüs küsib, milline siht, kavatsus või tulevane seisund tegevust suunab. Autori seos karma ja eesmärgiloogika ning põhjuse-tagajärje ja põhjusloogika vahel on konkreetne tõlgendusettepanek, mitte karma üldkehtiv määratlus.
 
-**Nüüdisaja selgitus.** Teaduslikud mudelid ei pea ette, et iga sündmuse põhjus on juba teada, ega nad identifitseerivad juhtumit avastamata seadusega. Tõenäolisus võib olla mudeliga põhieesmärk või kujutada endast piiratud teadmisi, sõltuvalt teooriast..
+**Tänapäevane käsitlus.** Teaduslikud mudelid ei eelda, et iga sündmuse põhjus on juba teada, ega samasta juhust avastamata seadusega. Sõltuvalt teooriast võib tõenäosus olla mudeli põhiosa või väljendada piiratud teadmisi. Põhjuslik väide vajab muutujaid, ajalist järjestust, eeldusi ning viisi, kuidas eristada põhjuslikkust korrelatsioonist.
 
-Võimalik kirjutada struktuurilise põhjusliku mudeli:
+Struktuurse põhjusmudeli võib kirjutada kujul:
 
 $$
 X_{t+1}=f(X_t,U_t),
 $$
 
-kus $X_t$ on riik ja $U_t$ Eesmärgist suunatud eraldi mudel võib valida meetme $a$ kindlaksmääratud kulu vähendamiseks:
+kus $X_t$ on süsteemi olek ja $U_t$ tähistab määratletud sisendeid või häiringuid. Eraldi eesmärgipärane mudel võib valida tegevuse $a$, mis minimeerib kindlaksmääratud kulu:
 
 $$
 a^\star=\arg\min_{a\in A} C\bigl(T(x,a),g\bigr),
 $$
 
-kus $T$ on üleminekumudel, $g$ eesmärk ja $C$ Karma on erinev religiooniline ja filosoofiline ajalugu ja seda ei tohiks alandada mehaanilisele põhjuslikkusele ega kasutada selleks, et tähendada, et inimesed väärivad oma olukorda.
+kus $T$ on üleminekumudel, $g$ eesmärk ning $C$ kulu või kaugus. Need mudelid vastavad eri küsimustele; üks ei tõesta teist. Karmal on eri usundites ja filosoofilistes traditsioonides oma ajalugu ning seda ei tohiks taandada mehaaniliseks põhjuslikkuseks ega kasutada väitmiseks, et inimesed väärivad oma olukorda.
 
-## 7. Sood - säilitada ajalooline kategooria, vältida kategooria vigu
+## 7. Sugu — säilitada ajalooline kategooria, vältida kategooriavigu
 
-> **Kybalion - 1908**
+> **Kybalion — 1908**
 >
-> "Soost on kõiges; kõik on oma mehe- ja naisepõhimõtted; soost ilmneb kõigis tasandites."
+> „Sugu on kõiges; kõigel on mehelik ja naiselik alge; sugu avaldub kõigil tasanditel.“
 
-> **Materiaalne vaste - autor**
+> **Materiaalne vaste — autor**
 >
-> "Mass ja energia, pikkus ja aeg seonduvad nagu vastased lõpmatus ja toodavad energiaefekti, mis näeb välja nagu mees ja naine; mõlemad on täielikud jõud, mitte negatiivsed, kuid kaugemale negatiivsed ja positiivsed, midagi muud annab polariteedi - me kutsume sellist efekti soost."
+> „Mass ja energia, pikkus ja aeg suhestuvad nagu vastastikku seotud lõpmatused ning tekitavad energeetilise toime, mis meenutab meest ja naist. Mõlemad on terviklikud jõud, mitte negatiivsed; polaarsuse loob midagi enamat kui negatiivne ja positiivne. Sellist toimet nimetame sooks.“
 
-> **Laegna tõlgendus - autorinformatsiooniga parafraasi**
+> **Laegna tõlgendus — autoripõhine parafraas**
 >
-> Autori võrdlus käsitleb paaritud või täiendavaid rolli kui genereerivaid suhteid. Matemaatilises versioonis täpsustage kaks rolli, nende vastastikust suhtlemist ja tulemust; ärge järeldage füüsilisest kogusest sõna-sõnalt soost, soost, tegevusest või soost.
+> Autori võrdluses loovad paaris või teineteist täiendavad rollid suhte, millest midagi tekib. Matemaatilises mudelis tuleb määratleda mõlemad rollid, nende vastastikmõju ja tulemus. Füüsikalisest suurusest ei tohi järeldada sõnasõnalist sugu, soolist identiteeti, agentsust ega soovi.
 
-**Nüüdisaja selgitus.** 1908. aasta raamatus kasutatakse "soost" kui laiat metafüüsilist põhimõtet. See ajalooline kasutamine on erinev bioloogilisest soost ja sotsiaalsest soost. Mass, energia, pikkus ja aeg on füüsilised määratlused ja üksused; ükski ei ole sõna otseses mõttes massikaline või naistlik identiteet. Allikas analoogia võib uurida sümbolizmina, mitte tõendina aatomi struktuuri või inimeste kohta.
+**Tänapäevane käsitlus.** 1908. aasta raamatus kasutatakse „sugu“ laia metafüüsilise printsiibina. See ajalooline kasutus erineb bioloogilisest soost ja sotsiaalsest soost. Massil, energial, pikkusel ja ajal on füüsikalised määratlused ning ühikud; ükski neist ei ole sõna otseses mõttes mehelik või naiselik. Allika analoogiat võib uurida sümbolina, mitte tõendina aatomite ehituse või inimeste kohta.
 
-Üks neutraalne suhtlemismudeel on:
+Neutraalse vastastikmõju mudeli võib kirjutada nii:
 
 $$
 y=G(a,b),
 $$
 
-kus $a$ ja $b$ on kaks selgelt määratletud sisendit ja $G$ Kui nende vahetamine on oluline, võib seda öelda: $G(a,b)\ne G(b,a)$; kui see ei ole, $G(a,b)=G(b,a)$. Mõlemad juhtumid ei hõlma soole..
+kus $a$ ja $b$ on kaks selgelt määratletud sisendit ning $G$ nende vastastikmõju reegel. Kui sisendite järjekord on oluline, siis $G(a,b)\ne G(b,a)$; kui see pole oluline, siis $G(a,b)=G(b,a)$. Kumbki võimalus ei tähenda midagi soo kohta. Võrrand üksnes muudab pakutud seose kontrollitavaks.
 
 ---
 
-# II. "Kõik" - IV peatükk
+# II. „Kõik“ — IV peatükk
 
-IV peatükis küsitakse, mis, kui midagi, on muutuva maailma aluseks..
+IV peatükis küsitakse, kas muutuva maailma taga on midagi püsivat ja aluseks olevat. Järgnevad tsitaadid pärinevad lähtetekstist; nende järel esitatud käsitlused on tänapäevased ega ole omistatud Hermesele või kolmele initsiaadile.
 
-## 1. Muutus ja kavandatav aluspõhine reaalsus
+## 1. Muutus ja oletatav aluseks olev reaalsus
 
-> **Kybalion - 1908**
+> **Kybalion — 1908**
 >
-> "Aja, ruumi ja muutuste universumi all ja tagant on alati võimalik leida sisuliset reaalsust - põhi tõde.."
+> „Aja, ruumi ja muutuste universumi all ja taga leidub alati sisuline reaalsus — fundamentaalne tõde.“
 >
-> "Midagi ei püsi, vaid muutused."
+> „Miski ei kesta peale muutuse.“
 
-> **Materiaalne vaste - autor**
+> **Materiaalne vaste — autor**
 >
-> "Kõigi väliste ilmingute või ilmingute all ja taga peab alati olema sisulik reaalsus.."
+> „Kõigi väliste ilmingute all ja taga peab alati olema sisuline reaalsus.“
 >
-> "Miski ei püsi peale muutust - see on materiaalne seadus, mida ma varem arutlesin, see võit ise, kui iga erineva kohaliku võidu summa."
+> „Miski ei kesta peale muutuse. See on materiaalne seadus, millest varem rääkisin: võit ise on kõigi üksikute kohalike võitude summa.“ [Autori algne lause on katkendlik; siin on selle mõtet tõlgendatud.]
 
-> **Laegna tõlgendus - autorinformatsiooniga parafraasi**
+> **Laegna tõlgendus — autoripõhine parafraas**
 >
-> Mõelge "põhimõtteliselt" kui küsimusele, millised suhted või piirangud püsivad, kui paiklikud riigid muutuvad. Korduv muster või stabiilne tulemus võib olla mudeli kasulik invariant, ilma et see oleks reaalsuse lõpp olemus.
+> Käsitle küsimust „mis on aluseks?“ küsimusena selle kohta, millised suhted või piirangud püsivad kohalike olekute muutudes. Korduv muster või stabiilne tulemus võib olla mudelis kasulik invariant, olemata seejuures reaalsuse ülim olemus.
 
-**Modernne näide ja sõnastus.** Las ta läheb. $x_t$ olla muutuv riik ja $F(x_t)$ kandidaatne invariantne või kogune vara:
+**Tänapäevane näide ja sõnastus.** Olgu $x_t$ muutuv olek ja $F(x_t)$ võimalik invariant või koondomadus:
 
 $$
 x_{t+1}=T(x_t),
 \qquad
 F(x_{t+1})=F(x_t)
-\quad\text{(if the model preserves }F\text{)}.
+\quad\text{(kui mudel säilitab }F\text{-i)}.
 $$
 
-Mõõtetes süsteemides on invarians alati suhteline mudeli, domeni ja mõõtmise resolutsiooni suhtes. Konservatsiooni seadused on spetsiifilised matemaatilised ja empiirilised väited; nad ei tõesta metafüüsilist "substentsiaalset reaalsust".."
+Mõõdetud süsteemides sõltub invariantsus alati mudelist, vaadeldavast piirkonnast ja mõõtmise lahutusvõimest. Jäävusseadused on konkreetsed matemaatilised ja empiirilised väited; need ei tõesta metafüüsilise „sisulise reaalsuse“ olemasolu.
 
-## 2. Mudeli tundmatus ja piirid
+## 2. Tunnetamatu ja mudeli piirid
 
-> **Kybalion - 1908**
+> **Kybalion — 1908**
 >
-> "Me aktsepteerime ja õpetame arvamust ... et kogu sisemine olemus on tundmatu .."
+> „Me usume ja õpetame, et Kõiksuse sisemine olemus on tunnetamatu.“
 >
-> "Põhimõtteliselt on kõik tundmatu.."
+> „Oma olemuselt on Kõiksus tunnetamatu.“
 >
-> "Kuid põhjenduse aruannet tuleb külalislahkusega vastu võtta ja kohtlema austusega.."
+> „Kuid mõistuse esitatud arutluskäiku tuleb vastu võtta heatahtlikult ja käsitleda lugupidamisega.“
 
-> **Materiaalne vaste - autor**
+> **Materiaalne vaste — autor**
 >
-> "Teadust ei mõõta olemus, vaid asi."
+> „Teadus ei mõõda olemust, vaid ainet.“
 
-> **Laegna tõlgendus - autorinformatsiooniga parafraasi**
+> **Laegna tõlgendus — autoripõhine parafraas**
 >
-> Mudeel võib kirjeldada suhteid ja mõõdetavaid tagajärgi, jättes oma lõppreferent lahti..
+> Mudel võib kirjeldada seoseid ja mõõdetavaid tagajärgi, jättes samal ajal avatuks küsimuse, millele see lõppkokkuvõttes osutab. Atraktor või piirväärtus võib kirjeldada jada käitumist, väitmata, et piirväärtus on saavutatud või et selle olemus on teada.
 
-**Nüüdisaja selgitus.** Matemaatikas ei ole tundmatu parameetrit automaatselt teadmata; seda võib hinnata või piirata. Empiirilises uuringus on väide proovitava, kui tähelepanekud suudavad seda alternatiividest eristada. Metafüüsiline väide, mis ei anna erinevat tähelepanekut, võib oma järgijatele olla tähendusrikas, kuid ei ole seega empiiriline tulemus.
+**Tänapäevane käsitlus.** Matemaatikas ei tähenda tundmatu parameeter automaatselt, et see on tunnetamatu; selle väärtust võib hinnata või piirata. Empiirilises uurimistöös on väide kontrollitav siis, kui vaatlused võimaldavad seda alternatiivsetest seletustest eristada. Metafüüsiline väide, millest ei tulene eristavaid vaatlusi, võib selle pooldajatele olla tähenduslik, kuid see ei muuda väidet empiiriliseks tulemuseks.
 
-Liimile läheneva järjekorra puhul:
+Piirväärtusele läheneva jada korral:
 
 $$
 \lim_{n\to\infty}x_n=L
@@ -283,29 +285,29 @@ $$
 \forall n\ge N:\ |x_n-L|<\varepsilon.
 $$
 
-See määratlus kirjeldab lähenemist. $L$ on füüsiliselt saavutatud, teadlik, jumalik või selgitus sekvenssiooni põhjuse kohta.
+See definitsioon kirjeldab koonduvust. Sellest ei järeldu, et $L$ on füüsiliselt saavutatav, teadvuslik, jumalik või jada põhjuse selgitus.
 
-## 3. Asi, energia, elu ja mõistus
+## 3. Aine, energia, elu ja mõistus
 
-> **Kybalion - 1908**
+> **Kybalion — 1908**
 >
-> "Kas kõik on vaid asi?!"
+> „Kas Kõiksus on pelgalt aine? Sugugi mitte!“
 >
-> "See tähendab, et kõik on lihtsalt energia või jõud?..."
+> „Kas Kõiksus on siis pelgalt energia või jõud? Mitte energia ega jõud selles tähenduses, nagu materialistid neid sõnu kasutavad ...“
 >
-> "Mis on siis kõrgem kui aine või energia, mida me teame universumis olemas olevat?!"
+> „Mis on siis ainest või energiast kõrgem, mille olemasolu universumis me teame? ELU JA MÕISTUS!“
 
-> **Materiaalne vaste - autor**
+> **Materiaalne vaste — autor**
 >
-> "Kõik tahab olla materialist, tahab olla alkeemiline, tahab olla füüsiliselt.."
+> „Kõik püüab olla materiaalne ja alkeemiline — püüab füüsiliselt toimida. Muidu poleks seda selles maailmas ega üldse olemas.“
 >
-> "Kas atraktiivpunkt on energia või jõud, mitte midagi olulist?"
+> „Kas atraktoripunkt on pelgalt energia või jõud, ilma millegi sisulisemata?“
 
-> **Laegna tõlgendus - autorinformatsiooniga parafraasi**
+> **Laegna tõlgendus — autoripõhine parafraas**
 >
-> Moodel võib seostada füüsilisi seisundi, teavet, elukorraldust ja vaimse kirjeldust ilma, et need oleks kokku kukkunud ühes sõnas. Autoride idee kõrgemate operatorite või integreeritud "vaimu" kohta võib käsitleda kui tasandite vahelist kavandatud suhet, kuid iga tasand ja selle tõendid peavad olema eraldi määratletud..
+> Mudel võib siduda füüsikalisi olekuid, teavet, elusorganismide korraldust ja vaimseid kirjeldusi, taandamata neid ühele mõistele. Autori idee kõrgema järgu operaatorist või lõimitud „vaimust“ võib olla ettepanek tasanditevahelise seose kohta, kuid iga tasand ja selle tõendus tuleb eraldi määratleda.
 
-**Nüüdisaja selgitus.** Selle peatüki väited selle kohta, mida 19. sajandi "Moodern Science" oli tõestanud, on ajaloolised väited, mitte praegused teaduslikud kokkuvõtted. Asi, energia, elu ja meel on arenenud tehnilised tähendused; ükski ei ole vahetatav "The All"ga..
+**Tänapäevane käsitlus.** Peatüki väited selle kohta, mida 19. sajandi „tänapäevane teadus“ oli tõestanud, kuuluvad ajaloolisse konteksti ega ole tänapäeva teaduse kokkuvõte. Ainel, energial, elul ja mõistusel on välja kujunenud erialased tähendused; ükski neist ei ole „Kõiksuse“ sünonüüm. Küsimus, kas teadvus taandub füüsikalistele protsessidele, on endiselt filosoofiline ja teaduslik aruteluteema, mitte peatüki sõnavaraga lahendatud probleem.
 
 Üks süsteemide esindus on:
 
@@ -313,116 +315,116 @@ $$
 S=(M,I,O,R),
 $$
 
-kus $M$ on määratletud füüsiline seisund, $I$ selle kooditud või mõõdetud teave, $O$ täheldatud organisatsioon või käitumine ning $R$ See märkus kirjeldab uuritava kategooriaid; see ei väida, et need tühistavad reaalsust või tõendavad mõtte sarnast universumi..
+kus $M$ on määratletud füüsikaline olek, $I$ selle kodeeritud või mõõdetud teave, $O$ vaadeldav korraldus või käitumine ja $R$ nendevahelised seosed. Tähistus loetleb uuritavad kategooriad; see ei väida, et need ammendavad reaalsuse või tõendavad mõistusega sarnanevat universumit.
 
-## 4. Kõik tervikuna
+## 4. Kõiksus tervikuna
 
-> **Kybalion - 1908**
+> **Kybalion — 1908**
 >
-> "Kõik peab olema kõik, mis tõeliselt on. Mitte midagi ei saa eksisteerida väljaspool kõik, muidu kõik ei oleks kõik."
+> „Kõiksus peab hõlmama kõike, mis TEGELIKULT olemas on. Väljaspool Kõiksust ei saa miski eksisteerida, sest muidu poleks Kõiksus enam Kõiksus.“
 >
-> "Kõik peab olema lõputu...."
+> „Kõiksus peab olema LÕPUTU ...“
 >
-> "Kõik peab olema muutuv...."
+> „Kõiksus peab olema MUUTUMATU ...“
 
-> **Materiaalne vaste - autor**
+> **Materiaalne vaste — autor**
 >
-> "Kuna muidu ei ole see kõik. eesmärgi loogika identiteedi paradoks määratletud termin tegeliku ulatuse."
+> „Muidu poleks see Kõiksus. Määratletud mõiste tegeliku ulatuse identiteediparadoks eesmärgiloogikas.“
 
-> **Laegna tõlgendus - autorinformatsiooniga parafraasi**
+> **Laegna tõlgendus — autoripõhine parafraas**
 >
-> Kui "täielik" on määratletud kui kõik, mis on mudeli valdkonnas, siis kõik, mis sellest valdkonnast välja lükatakse, näitab, et mudeli tervik ei olnud ülemaailmne..
+> Kui „tervik“ on määratletud kõigena, mis kuulub mudeli valdkonda, näitab iga sellest valdkonnast välja jäetud asi, et mudeli tervik polnud universaalne. See puudutab definitsiooni ja selle ulatust; sellest ei tulene, et füüsiline universum oleks lõputu või muutumatu.
 
-**Nüüd on tegemist matemaatika käsitlustega.** Las ta läheb. $U$ tähistab piiratud modelleeritud universumi, $P_i$ selle osad ja $R$ nendevahelised suhted:
+**Tänapäevane käsitlus ja matemaatika.** Olgu $U$ piiratud mudeldatud universum, $P_i$ selle osad ja $R$ nendevahelised seosed:
 
 $$
 \mathcal{S}=(U,\{P_i\},R),
 \qquad P_i\subseteq U.
 $$
 
-""Kõik on kõiges" võib kujutada osadena, mis on hõlmatud valitud valdkonda. See ei ole seadmete teoreetiline tõend, et valdkond sisaldab sõna otseses mõttes kõike.:
+Väidet „Kõik on kõiges“ võib kujutada nii, et osad kuuluvad valitud valdkonda. See pole hulgateoreetiline tõestus, et valdkond sisaldab sõna otseses mõttes kõike. Väited lõpmatuse või muutumatuse kohta vajavad lisaoletusi:
 
 $$
 \forall x\ (x\in U)
-\qquad\text{and}\qquad
+\qquad\text{ning}\qquad
 T(U)=U.
 $$
 
-Esimene on ülemaailmne domeeni väide; teine ütleb, et kindlaksmääratud muutus säilitab tervik. $U$ "Kõik."
+Esimene on väide universaalse valdkonna kohta; teine ütleb, et kindlaksmääratud teisendus säilitab terviku. Kumbki ei järeldu pelgalt sellest, et $U$-d nimetatakse „Kõigeks“.
 
 ---
 
-# III. "Kõik" üldiselt - VII peatükk
+# III. „Kõiksus kõiges“ — VII peatükk
 
-VII peatükis on välja töötatud paaritud väited "Kõik on kõiges" ja "Kõik on kõiges", seejärel kasutatakse looja- ja iseloomu analoogiat..
+VII peatükis kõrvutatakse väiteid „Kõik on Kõiksuses“ ja „Kõiksus on kõiges“ ning seejärel kasutatakse looja ja tegelaskuju analoogiat. Selle väljaande autor seostab neid kohalikkuse, terviklikkuse, lõimituse ja atraktorilaadsete mudelitega.
 
 ## 1. Kogu ja osa
 
-> **Kybalion - 1908**
+> **Kybalion — 1908**
 >
-> "Kui kõik on kõiges, on sama tõsi, et kõik on kõiges.."
+> „Kuigi kõik on Kõiksuses, on sama tõsi ka see, et Kõiksus on kõiges.“
 >
-> "Kõik on maapead, aga maapead on kaugel kõigest.."
+> „Kõiksus on vihmaussis, kuid vihmauss on Kõiksusest kaugel.“
 
-> **Materiaalne vaste - autor**
+> **Materiaalne vaste — autor**
 >
-> "Kuid materiaalselt toodab paiknevus takistust, mida siin lahutatakse...."
+> „Materiaalses plaanis tekitab lokaalsus takistuse, mida siin püütakse lahendada. Igaviku materiaalne aspekt on lahendada iga kohalik olukord eraldi; ilmneb invariantne lahendus, kuid see sulandub igavikku ...“
 
-> **Laegna tõlgendus - autorinformatsiooniga parafraasi**
+> **Laegna tõlgendus — autoripõhine parafraas**
 >
-> Iga kohalik juhtum võib osaleda laiemas organisatsioonis, olles selle organisatsiooniga identne. Täielik võib piirata osasid, samas kui iga osa on oma kohalik riik..
+> Iga kohalik juhtum võib kuuluda laiemasse korraldusse, olemata selle korraldusega samane. Tervik võib seada osadele piiranguid, samal ajal kui igal osal on oma kohalik olek. „Intersum“ on pakutud seoseks nende kahe kirjelduse vahel.
 
-**Nüüd on tegemist matemaatika käsitlustega.** Kokkuvõttes kirjeldatakse sisaldust, mitte identiteeti. $\pi_i$ kogu struktuuri osaks $P_i$:
+**Tänapäevane käsitlus ja matemaatika.** Hulgateoorias väljendab hulka kuulumine kaasatust, mitte samasust. Selleks et kujutada teist suunda väitmata, nagu sisaldaks iga osa sõna otseses mõttes kõiki terviku omadusi, määratleme projektsiooni $\pi_i$ terviku struktuurilt osale $P_i$:
 
 $$
 P_i\subseteq U,
 \qquad
-\pi_i(U)\longrightarrow \text{the context available at }P_i.
+\pi_i(U)\longrightarrow \text{osa }P_i\text{ jaoks kättesaadav kontekst}.
 $$
 
-Võrgustiku jaoks, $\pi_i(U)$ võib hõlmata ka naabreid $P_i$, See, kas osa kodifitseerib globaalset teavet, on empiiriline või mudeli-spetsiaalne küsimus..
+Võrgustikus võib $\pi_i(U)$ hõlmata osa $P_i$ naabreid, sellele mõjuvaid piiranguid või sellele edastatavat teavet. See, kas osa kannab endas globaalset teavet, on empiiriline või konkreetsest mudelist sõltuv küsimus.
 
-## 2. Looja, loomine ja kirjelduse tasemed
+## 2. Looja, loodu ja kirjeldustasandid
 
-> **Kybalion - 1908**
+> **Kybalion — 1908**
 >
-> "Micawber on nii Micawber kui ka Dickens. Ja jälle, kuigi Micawber võib öelda, et Dickens, Dickens ei ole identne Micawber."
+> „Micawber on ühtaegu Micawber ja Dickens. Kuigi võib öelda, et Micawber on Dickens, ei ole Dickens siiski Micawberiga identne.“
 >
-> "Erinevus on ainult kraadi - sama põhimõte töötab - korrespondentsuse põhimõte ilmneb igas."
+> „Erinevus seisneb üksnes astmes: toimib sama põhimõte — vastavuse põhimõte avaldub kummaski.“
 
-> **Materiaalne vaste - autor**
+> **Materiaalne vaste — autor**
 >
-> "See ütleb, et kolmas rang on üle paari mõlemad esimesed rangid, ja see on matriisi arvutus kolmandate rangite operaatorid, mis on selgelt võimsamad..."
+> „See ütleb, et kolmas järk ületab kahe esimese järgu paari ning et tegu on maatriksarvutuse kolmanda järgu operaatoritega, mis on selgelt võimekamad ...“
 
-> **Laegna tõlgendus - autorinformatsiooniga parafraasi**
+> **Laegna tõlgendus — autoripõhine parafraas**
 >
-> Kõrgema järjekorda kirjeldus võib hõlmata suhted madalama järjekorda objektide vahel ja siiski ei ole üheski neist identne. Autorite rang/operator analoogia on kasulik, et määratleda, kuidas üks tasand on ehitatud teiselt; suurem võimekuse väide vajab konkreetset operaatori, ülesannet ja võrdlust.
+> Kõrgema järgu kirjeldus võib hõlmata madalama järgu objektide vahelisi seoseid, olemata samane ühegi objektiga. Autori järgu ja operaatori analoogia aitab küsida, kuidas üks tasand teisest konstrueeritakse. Väide suurema võimekuse kohta vajab aga konkreetset operaatorit, ülesannet ja võrdlusalust.
 
-Lihtsate hierarhia jaoks laseme $x$ olla objekt ja $C(x)$ selle konteksti või tekitavat kirjeldust. $g$ võib selle kontekstist esineda näite:
+Lihtsa hierarhia korral olgu $x$ objekt ja $C(x)$ selle kontekst või genereeriv kirjeldus. Esitusfunktsioon $g$ võib selle konteksti põhjal luua konkreetse eksemplari:
 
 $$
 x=g(C,\theta),
 $$
 
-kus $\theta$ See ei kinnita, et universum on sõna otseses mõttes loodud mõtte poolt ega et looja on kohal igas füüsilises objektis..
+kus $\theta$ sisaldab eksemplarile eriomaseid üksikasju. See mudeldab kujutamist või genereerimist; see ei tõesta, et mõistus loob universumi sõna otseses mõttes või et looja on igas füüsikalises objektis kohal.
 
-## 3. Evolutsioon, tsüklid ja kavandatav atraktör
+## 3. Evolutsioon, tsüklid ja oletatav atraktor
 
-> **Kybalion - 1908**
+> **Kybalion — 1908**
 >
-> "Kõik edusammud on tagasitulek. Kõik on üles ja edasi, hoolimata kõigist näiliselt vastuolulisest nähtustest.."
+> „Igasugune edenemine on kojupöördumine. Kõik liigub üles- ja edasisuunas, hoolimata näiliselt vastupidistest nähtustest.“
 >
-> "Aajate lugematu tsükli lõpus võtab kõik oma tähelepanu tagasi...."
+> „Ajastute loendamatute tsüklite lõpus tõmbab Kõiksus oma tähelepanu tagasi ...“
 
-> **Materiaalne vaste - autor**
+> **Materiaalne vaste — autor**
 >
-> "Evolutsioon konvergeerib seda, eriti "lõplikku eesmärgi" atraktiivsuspunkti, sest kaugemale tulevikku - tavaliselt lähemale epsilonist."
+> „Evolutsioon koondub selle poole, eriti „lõppeesmärgi“ atraktoripunkti poole: mida kaugemale tulevikku, seda lähemal ollakse tavaliselt epsiloni piirile.“
 
-> **Laegna tõlgendus - autorinformatsiooniga parafraasi**
+> **Laegna tõlgendus — autoripõhine parafraas**
 >
-> Autori mudel pakub pikaajalist suunda kohalike kõikumustega: trajektor võib liikuda eesmärgi või stabiilse piirkonna poole, isegi kui individuaalsed sammud erinevad..
+> Autori mudel pakub kohalikest kõikumistest hoolimata välja pikaajalise suuna: trajektoor võib liikuda eesmärgi või stabiilse piirkonna poole, kuigi üksikud sammud varieeruvad. Eesmärgi ja põhjuse seos ning väide kogu tsivilisatsiooni suunast vajavad eraldi määratlusi ja tõendeid.
 
-**Nüüd ei ole vaja matemaatikat.** Dinamikaalses süsteemis võib olla atraktor $A$ kui trajektorid lähenevad sellele kindlaksmääratud evolutsioonireegli alusel $T$:
+**Tänapäevane näide ja matemaatika.** Dünaamilisel süsteemil võib olla atraktor $A$, kui trajektoorid lähenevad sellele kindlaksmääratud arengureegli $T$ korral:
 
 $$
 x_{n+1}=T(x_n),
@@ -430,79 +432,79 @@ x_{n+1}=T(x_n),
 \operatorname{dist}(x_n,A)\to0.
 $$
 
-See on matemaatiline kirjeldus. $T$, See ei kehtesta kosmilist ega moraalset sihtkohta. Tsivilisatsiooni-eelseisvuse hüpoteesi testimiseks vali trendi uurimiseks enne näitajaid, elanikkonna, kuupäevad ja vastumõistmeid; ära järeldada universaalset seadust metafoorist.
+Kui $T$, olekuruum ja kaugus on määratletud, on see matemaatiline kirjeldus. See ei tõesta kosmilise või moraalse sihtkoha olemasolu. Tsivilisatsiooni edenemise hüpoteesi kontrollimiseks tuleb enne trendi uurimist määrata näitajad, populatsioon, ajavahemik ja võimalikud vastunäited; metafoorist ei tohi järeldada universaalset seadust.
 
-## 4. Küsimus, mida allikas jätkab lahti
+## 4. Küsimus, mille lähtetekst jätab avatuks
 
-> **Kybalion - 1908**
+> **Kybalion — 1908**
 >
-> "Miks kõik universume loovad??"
+> „Miks Kõiksus universumeid loob?“
 >
-> "Kõik tegud sellepärast, et nad tegusid."
+> „Kõiksus toimib, sest ta toimib.“
 >
-> "Tarkuse huuled on suletud, välja arvatud arusaamise kõrvad.."
+> „Tarkuse huuled on suletud, välja arvatud mõistmise kõrvadele.“
 
-> **Materiaalne vaste - autor**
+> **Materiaalne vaste — autor**
 >
-> "Eesmärgi atraktoripunktis on seadused lähemale lähenemise kohta, kuid mitte seadused teadaolevuse kohta; see toimib nagu ülekandmine - see lahendab, jättes lahti, mitte sulgema, mitte binäärise laua abil."
+> „Sihtatraktoripunktil on lähenemise seadused, kuid mitte teadmise seadused. See toimib nagu superpositsioon: lahendus jääb avatuks, seda ei suleta ega taandata binaarsele tabelile.“
 
-> **Laegna tõlgendus - autorinformatsiooniga parafraasi**
+> **Laegna tõlgendus — autoripõhine parafraas**
 >
-> Mudeel võib määratleda, kuidas riik läheneb sihtmärgile, ilma et väita, miks sihtmärk või süsteem eksisteerib..
+> Mudel võib määratleda, kuidas olek sihile läheneb, väitmata, miks siht või süsteem üldse olemas on. Nii jääb lähteteksti küsimus avatuks, selle asemel et esitada pakutud vastust avastusena.
 
-**Nüüdisaja selgitus.** Düünaamiline reegel võib kirjeldada, mis tuleneb seisundist, selgitamata, miks see reegel, riiklik ruum või universum eksisteerib. Piirang, ülesehitus ja tundmatu on erinevad matemaatilised mõisted. Kui autor "eesmärk" peab olema formaalne objekt, täpsustage selle riiklik ruum ja lähenemisreegel; vältige neid mõisteid käsitlemist sinonüümidena.
+**Tänapäevane käsitlus.** Dünaamiline reegel võib kirjeldada, mis mingist olekust järgneb, selgitamata, miks see reegel, olekuruum või universum olemas on. Piirväärtus, superpositsioon ja teadmatus on eri matemaatilised mõisted. Kui autori „siht“ on mõeldud formaalse objektina, tuleb määratleda selle olekuruum ja lähenemisreegel; neid mõisteid ei tohiks käsitleda sünonüümidena.
 
 ---
 
-# IV. XV peatükis tsiteeritud Hermeetilised aksiomid
+# IV. XV peatükis tsiteeritud hermeetilised aksioomid
 
-1908. aasta raamatu XV peatükis "Hermetic Axioms" segatakse oma selgitused sõnadega, mis kuuluvad *Kybalion*. Seejärel on selles peatükis esitatud kaheksa aforismi..
+1908. aasta raamatu XV peatükk „Hermeetilised aksioomid“ ühendab autorite selgitused *Kybalionile* omistatud ütlustega. Järgnevad aforismid on esitatud selles peatükis; nende omistamine ajaloolisele Hermesele väljendab raamatu enda käsitlust ega ole sõltumatu ajalooline tõend.
 
-> **Kybalion - 1908**
+> **Kybalion — 1908**
 >
-> "Teadmise omamine, kui see ei kaasne nähtust ja väljendust tegevuses, on nagu kallismetalli kogumine - tühi ja rumal asi. Teadmine, nagu rikkus, on mõeldud kasutamiseks. Kasutamise seadus on ülemaailmne ja kes seda rikub, kannatab selle tõttu, et ta on vastuolus loodusjõududega."
+> „Teadmiste omamine, kui sellega ei kaasne avaldumine ja väljendumine tegevuses, on nagu väärismetallide kogumine — tühine ja rumal tegu. Teadmised, nagu rikkuski, on mõeldud kasutamiseks. Kasutamise seadus on universaalne ning kes seda rikub, kannatab vastuollu sattumise tõttu loodusjõududega.“
 
-> "Et muuta oma meeleolu või vaimse seisundi - muuta oma vibratsiooni."
+> „Meeleolu või vaimse seisundi muutmiseks muuda oma vibratsiooni.“
 
-> "Selleks, et hävitada soovimatu vaimse vibratsiooni kiirus, rakendage Polariteedi põhimõte ja keskenduge sellele, mis on vastupidine sellele, mida soovite surustada.."
+> „Soovimatu vaimse võnkesageduse kõrvaldamiseks rakenda polaarsuse printsiipi ja keskendu sellele vastaspoolusele, mida tahad tugevdada. Kõrvalda soovimatu, muutes selle polaarsust.“
 
-> "Mõistus (nagu ka metallid ja elemendid) võib muutuda riigist riigile; astmest astmele; seisundist seisundisse; pööndist pööndisse; vibratsioonist vibratsioonile."
+> „Mõistust (nagu metalle ja elementegi) saab muundada olekust olekusse, astmelt astmele, tingimusest tingimusse, pooluselt poolusele ja võnkesageduselt võnkesagedusele.“
 
-> "Rütmi võib neutraliseerida polariseerimise kunstise rakendamisega."
+> „Rütmi saab neutraliseerida polaarsuse muutmise kunsti rakendades.“
 
-> "Midagi ei pääse põhjus- ja mõjupõhimõttest eemale, kuid põhjuse planeedid on palju ja võib kasutada kõrgemate seadusi, et ületada madalamate seadusi.."
+> „Miski ei pääse põhjuse ja tagajärje printsiibist, kuid põhjuslikkusel on palju tasandeid ning kõrgemate tasandite seadusi võib kasutada madalamate tasandite seaduste ületamiseks.“
 
-> "Tarkad teenistavad kõrgemal, kuid valitsed madalamal. Nad järgivad seadusi, mis tulevad nende kõrgest, kuid oma tasemel, ja need, kes on nende all, valitsed ja annavad käske. Ja siiski moodustavad nad sellega osa põhimõttest, mitte selle vastu. Nii nagu oskuslik ujuja pöördub siia ja sinna, läheb ja tuleb, kuidas ta tahab, mitte olla nagu log, mis kannab siia ja sinna - nii on tark mees võrreldes tavalise inimesega - ja siiski on nii ujuja kui ka log; tark mees kui ka rumal, allkirjastatud seadusele.."
+> „Targad teenivad kõrgemal, kuid valitsevad madalamal. Nad kuuletuvad neile ülalt tulevatele seadustele, ent valitsevad oma tasandil ja neist allpool olijaid ning annavad neile korraldusi. Nii toimides on nad siiski osa printsiibist, mitte sellele vastanduvad. Tark inimene järgib seadust ja mõistab selle liikumist, nii et ta rakendab seadust, selle asemel et olla selle pime ori. Nii nagu osav ujuja pöörab end siia ja sinna ning liigub tahtmist mööda edasi ja tagasi, selle asemel et triivida nagu palk, mida vesi siia-sinna kannab, nii erineb tark tavalisest inimesest. Ometi alluvad seadusele nii ujuja kui ka palk, tark kui ka rumal. Kes seda mõistab, on teel meisterlikkuse poole.“
 
-> "Tõeline hermeetiline muutus on vaimne kunst."
+> „Tõeline hermeetiline muundamine on vaimne kunst.“
 
-> "Kõik on MIND; Universum on Mental."
+> „Kõik on Mõistus; Universum on mõistuslik.“
 
-Need sõnad annavad silda tähelepanu, tegevuse ja enese reguleerimise põhimõtetest. Materiaalses või psühholoogilises mudeelis vajab väide seisundi muutmise kohta jälgitavaid muutujaid ja meetodit. Näiteks "muuda oma vibratsiooni" võib tõlgendada "muuda mõõdetavat või aruandetavat seisundit", kuid viimane ei kinnita esimest sõna otseses füüsilises mehhanismina..
+Need ütlused seovad põhimõtted tähelepanu, tegevuse ja eneseregulatsiooni praktikaga. Materiaalses või psühholoogilises mudelis vajab seisundi muutmist käsitlev väide vaadeldavaid muutujaid ja meetodit. Näiteks võib „muuda oma vibratsiooni“ tõlgendada nii: „muuda mõõdetavat või inimese enda kirjeldatud seisundit“. Selline ümbersõnastus ei tõesta, et algne väljend kirjeldab sõnasõnalist füüsikalist mehhanismi.
 
 ---
 
 # V. Praktiline süntees: üks näide, kolm mudelit
 
-Mõelge inimesele, kes õpib raske oskust.
+Vaatleme inimest, kes õpib keerukat oskust.
 
-> **Materiaal Kybalion - illustreeriv parafraseerimine**
+> **Materiaalne Kybalion — näitlik parafraas**
 >
-> "See, mis on olemas, on füüsiline informatsioon.."
+> „Olemasolev on füüsiline teave.“
 
-Isikul on keha, õppimiskeskkonda, tegevusi, tagasisidet ja mõõdetavaid muutusi tulemuslikkuses..
+Inimesel on keha, õpikeskkond, tegevused ja tagasiside ning tema soorituses saab mõõta muutusi. Materialistlik mudel võib jälgida harjutamisele kulunud aega, vigu, und ja sooritust, väitmata, et mõõdab reaalsuse ülimat olemust.
 
-> **Laegna Kybalion - illustreeriv parafrase**
+> **Laegna Kybalion — näitlik parafraas**
 >
-> Kohalik viga ei ole lihtsalt eesmärgi vastupidine; see annab teavet edasise korrigeerimise jaoks. Korduvad korrigeerimised võivad muuta suurem mudelit stabiilsemaks.
+> Kohalik viga ei ole lihtsalt eesmärgi vastand; see annab teavet järgmise paranduse tegemiseks. Korduvad parandused võivad muuta laiema mustri stabiilsemaks.
 
-See kasutab autori huvi negatiivsuse, positsiooni, kohalike ja globaalsete suhete ja eesmärgi loogika vastu. See on tõlgendus, mitte standardte teaduslike seaduste järgi..
+See tõlgendus lähtub autori huvist eituse, Posetsiooni, kohalike ja globaalsete seoste ning eesmärgiloogika vastu. Tegemist on tõlgendusega, mitte üldtunnustatud teadusseadusega. Eriti oluline on säilitada „eituse“ ja „Posetsiooni“ Laegna-põhised määratlused, mitte asendada neid selgituseta tavapärase loogilise eitusega.
 
-> **Modern Kybalion - mudelitõendus**
+> **Tänapäevane Kybalion — mudeli väide**
 >
-> "Mõõdetud praktikaprotsess muudab tulemuslikkust tagasiside kaudu kindlaksmääratud tingimustel."
+> „Mõõdetud harjutamisprotsess muudab sooritust tagasiside kaudu kindlaksmääratud tingimustel.“
 
-Las ta läheb. $e_t$ eksimine praktikas $t$, ja las $\eta>0$ Mõistavalt lihtne illustreeriv värskendamine on:
+Olgu $e_t$ viga harjutuskorral $t$ ja $\eta>0$ õpisamm. Tahtlikult lihtsustatud näitlik uuendusreegel on:
 
 $$
 \theta_{t+1}=\theta_t-\eta\nabla_\theta L(\theta_t),
@@ -510,440 +512,440 @@ $$
 e_t=L(\theta_t).
 $$
 
-See on tavaline optimeerimise vorm, mitte täielik teooria inimese õppimisest. Tegelikult võib süsteem olla mitte-linearne, sotsiaalne, kehtivat ja mõjutatud piirangud ei esindatud siin..
+See on optimeerimises levinud kuju, mitte inimese õppimise täielik teooria. Tegelik õppimine võib olla mittelineaarne ja sotsiaalne ning sõltuda piirangutest, mida siin ei ole kujutatud. Näide näitab, kuidas kolm käsitlust võivad küsida, kuidas muutus kasvatab võimekust, säilitades samas eri eeldused.
 
 ---
 
-# VI. Laegna/SpiReason süntees
+# VI. Laegna/SpiReasoni süntees
 
-Eelmised lugemised võrdlevad iga hermeetilist põhimõtet materiaalse vastaspoolse ja kaasaegse mudeliga. See osa kogub laiemaid Laegna/SpiReason motiivid, mis ühendavad neid võrdlemisi: ulatused, sfäärid, tervik ja osa, mõõdetavad omadused, muutused, põhjuslikkus, sümboolised kategooriad ja mudelite ehitamise distsipliin. Need on tõlgendusühendused, mitte väited, et 1908. aasta autorid kasutasid Laegna või eeldatud kaasaegse teaduse.
+Eelmistes käsitlustes võrreldakse iga hermeetilist põhimõtet autori materiaalse vaste ja tänapäevase mudeliga. Selles osas vaadeldakse Laegna/SpiReasoni laiemaid motiive, mis neid võrdlusi seovad: käsitluse ulatust, sfääre, terviku ja osa suhet, mõõdetavaid omadusi, muutumist, põhjuslikkust, sümboolseid kategooriaid ning mudelite koostamise korda. Need on tõlgenduslikud seosed, mitte väited, et 1908. aasta autorid tundsid Laegnat või ennetasid tänapäeva teadust.
 
 ## 1. Kolm tasandit, mitte suletud maailmad
 
-VIII peatükis klassifitseeritakse kogemus kui füüsiline, vaimne ja vaimne. Ühes Laegna/SpiReason tõlgenduses on need kategooriad seotud sümbolitega Z, X ja Y:
+VIII peatükis liigitatakse kogemus füüsiliseks, mentaalseks ja vaimseks. Ühes Laegna/SpiReasoni tõlgenduses seostatakse need kategooriad sümbolitega Z, X ja Y:
 
-| Kybalioni kategooria | Laegna sümbool selles domenipõhises lugemises |
+| Kybalioni kategooria | Laegna sümbol selles valdkonnapõhises tõlgenduses |
 |---|---|
-| Materiaal / füüsiline | **Z** |
-| Mentalne | **X** |
+| Materiaalne / füüsiline | **Z** |
+| Mentaalne | **X** |
 | Vaimne | **Y** |
 
-See tabel on autorite esitatud korrespondents, mitte füüsika või 1908. aasta tekstiga kehtestatud koordinaatide konventsioon..
+See vastavus on autori pakutud, mitte füüsika ega 1908. aasta tekstiga kehtestatud koordinaadistik.
 
-Laegna materjalis on teine etappal põhinev konventsioon: Z võib tähendada potentsiaalset või eemateriaalset protsessi, X nähtava või realiseeritud seisundit ja Y tulevikule orienteeritud või prospektiivset seisundit. See konventsioon ei ole samaväärne eespool esitatud domeenial põhineva tabeliga. Nende vaikselt ühendamine tekiks, et sümbolil tundub olevat üks fikseeritud tähendus, kui ta teeb kahte erinevat tööd.
+Laegna materjalis kasutatakse ka teist, etappidel põhinevat kokkulepet: Z võib tähistada potentsiaalset või ainest eelnevat protsessi, X nähtavat või teostunud olekut ning Y tulevikku suunatud ehk võimalikku olekut. See kokkulepe ei ole sama mis eespool esitatud valdkonnapõhine tabel. Kui need kaks kaarti vaikimisi ühendada, jääb ekslik mulje, nagu oleks igal sümbolil üks kindel tähendus, kuigi neile on antud kaks eri ülesannet.
 
-Kybalion ise kirjeldab oma planeed, et nad on ühekordsed ja kasulikud mõtlemiseks, mitte teravalt piiratud piirkondade jaoks. Seetõttu käsitleb hoolik lugemine neid kolme kategooriat uurimise ulatusena, mitte kolme eksperimentaalselt loetud kohta. "Mental" võib hõlmata teadmist, suhtlemist, mälu või teatatud kogemust, kui seda määratletakse operatiivselt. "Vaimse" võib jääda filosoofiliseks, kogemuslikuks või metafüüsiliseks, kui vaatleja sõltumatu testi ei ole täpsustatud..
+Kybalion kirjeldab tasandeid kattuvate ja mõtlemist hõlbustavate kategooriatena, mitte teravalt piiritletud piirkondadena. Seetõttu on mõistlik käsitleda neid uurimisvaldkondadena, mitte kolme katseliselt loendatud kohana. „Mentaalne“ võib hõlmata tunnetust, suhtlust, mälu või inimese kirjeldatud kogemust, kui need on operatsionaalselt määratletud. „Vaimne“ võib jääda filosoofiliseks, kogemuslikuks või metafüüsiliseks, kui pole määratletud vaatlejast sõltumatut kontrolli.
 
-## 2. Sfäärid, kaalud ja oktaavid
+## 2. Sfäärid, skaalad ja oktaavid
 
-Sfäär võib tähendada kirjelduse ulatust või taset ilma, et ta oleks sõna otseses ulatuses kosmoses. Üks süsteemi saab kirjeldada ümbritsetud tasandite kaudu: isik, kogukond, ökosüsteem, planeet või üksikasjalikum bioloogiline või füüsiline skaala..
+Sfäär võib tähistada käsitluse ulatust või kirjeldustasandit, olemata sõna otseses mõttes ruumis asuv kest. Üht süsteemi saab kirjeldada eri tasanditel: inimesena, kogukonnana, ökosüsteemina, planeedina või üksikasjalikumal bioloogilisel või füüsikalisel skaalal. Need kirjeldused võivad üksteist mõjutada, olemata üksteisele taandatavad.
 
-Las ta läheb. $s$ olla skaalaparameetr ja $X_s$ Sellise skaalaga süsteemi kirjeldus.:
+Olgu $s$ skaala parameeter ja $X_s$ süsteemi kirjeldus sellel skaalal. Mitmekordseid käsitlusulatuseid võib esitada nii:
 
 $$
 s_k=s_0b^k,\qquad k\in\mathbb{Z},\quad b>1
 $$
 
-Siin. $s_0$ on valitud viite ja $b$ Kui Laegna mudel täpsustab neli põhinevat oktaavi, siis:
+$s_0$ on valitud võrdlusmõõt ja $b$ mudelis määratletud suhe. Kui Laegna mudel seab aluseks neljaga korrutuvad oktaavid, siis:
 
 $$
 s_k=s_0\,4^k
 $$
 
-Sõna "oktaav" ise ei reguleeri suhteid. $2:1$; Laegna skaalal võib ette näha erineva koguse jaoks neli-põhise vahe, kuid peab nimetatud koguse nimetama ja põhjendama konventsiooni.
+Sõna „oktaav“ ei määra iseenesest suhet. Muusikas tähendab oktaav tavaliselt sageduste suhet $2:1$. Laegna mudel võib teise suuruse jaoks kehtestada neljapõhise intervalli, kuid peab nimetama selle suuruse ja põhjendama valitud kokkulepet.
 
-Kui $s/s_0$ on positiivne, normaalne logaritmiline koordinaat
+Kui $s/s_0$ on positiivne, muudab normaliseeritud logaritmiline koordinaat
 
 $$
 u=\log_4(s/s_0)
 $$
 
-Ta muudab neli korda suuremate muutuste võrdseteks protseduurideks. $s/s_0\mapsto s_0/s$ saadetakse $u$ Teiseks $-u$. See on valitud matemaatika täpne omadus..
+neljakordsed skaalamuutused võrdseteks sammudeks. Pöördteisendus $s/s_0\mapsto s_0/s$ teisendab $u$ väärtuseks $-u$. See on valitud matemaatilise mudeli täpne omadus. Mudelis võib see kujutada sisemise ja välimise ulatuse paari, kuid ei tõesta universumi neljakordset sümmeetriat.
 
-Autori neli sümbolit käsitlev süsteem soovitab ka I/O/A/E ja elementaarsete kujutiste nagu kivi, vee, õhu ja tulekahju vahelist seost. See võib olla isiklik sümboolne või mnemoniline struktuur. Seda ei tohiks esitada kui universaalset ajaloolist aru viikingi, norra või muude traditsioonide kohta: klassikal Kreeka elementaarsed skeemid ja Põhja-Euroopa kosmoloogiad on erinevad ajalood ja kultuuridevaheline kaardistamine vajab konkreetsed allikad.
+Autori nelja sümboli süsteem seostab ka I/O/A/E-d elementide kujunditega, näiteks kivi, vee, õhu ja tulega. See võib toimida isikliku sümboolse või mnemoonilise süsteemina. Seda ei tohiks esitada universaalse ajaloolise käsitlusena viikingite, norralaste või muude rahvaste kohta: Vana-Kreeka elementide skeemidel ja Põhja-Euroopa kosmoloogiatel on eri ajalugu ning nende kultuuridevaheline seostamine vajab konkreetseid allikaid.
 
-Liigumine $s\to0$ või $s\to\infty$ See ei näita, et loodus sisaldab vabatahtlikult väikest objektit, lõpmatult suurt objektit või vaimset riiki. Piirid on tähenduslikud ainult siis, kui funktsioon, järjekord, domine ja lähenemisreegel on määratletud. Itereeritavad piirid võivad sõltuda nende järjekorda; kordamine sõna "piir" ei defineeri operatsiooni.
+Liikumine suunas $s\to0$ või $s\to\infty$ võib kirjeldada matemaatilise parameetri piirile lähenemist. See ei näita, et looduses leidub suvaliselt väikseid või lõpmata suuri objekte või vaimne tasand. Piirväärtusel on mõte vaid siis, kui funktsioon, jada, määramispiirkond ja koonduvuse tingimus on määratletud. Korduvate piirväärtuste järjekord võib tulemust muuta; sõna „piir“ kordamine ei defineeri tehet.
 
-Võrreldamiseks skaalide vahel, las $T_k$ Map ühe kirjelduse teise ja las $I$ Vastavuse hüpotees võib olla::
+Skaalade võrdlemiseks olgu $T_k$ teisendus, mis viib ühe kirjelduse teiseks, ning $I$ määratletud omadus. Vastavuse hüpoteesi võib esitada nii:
 
 $$
 I(T_k(X_s))\approx I(X_s)
 $$
 
-Domine, sallivus, skaala ümberkujundamine ja lähenemisviisi tõendid peavad olema märgitud. Kaks skaala korduv muster ei ole iseenesest universaalne "nagu eespool, nii allpool" seadus.
+Määratleda tuleb määramispiirkond, lubatud hälve, skaalateisendus ja väidetavat lähendust toetavad tõendid. Muster, mis kordub kahel skaalal, ei ole iseenesest universaalne seadus „nagu ülal, nõnda ka all“.
 
-## 3. Hologrammi analoogia tervik, osa ja piirid
+## 3. Terviku ja osa suhe ning hologrammianaloogia piirid
 
-Kybalioni paaritud väide, et kõik on kõiges ja kõik on kõiges, võib lugeda suhteks kogu ja selle osade vahel. $P_i$ on osa modelleeritud tervikust $U$, siis $P_i\subseteq U$ Rohkem süsteemimudel nimetatakse ka organisatsiooni, piirid, suhted ja ilmnevad omadused..
+Kybalioni paarisväiteid „Kõik on Kõiksuses“ ja „Kõiksus on kõiges“ võib käsitleda terviku ja selle osade vahelise suhtena. Kui $P_i$ on mudeldatud terviku $U$ osa, siis lihtsas hulgamudelis kehtib $P_i\subseteq U$. Rikkalikum süsteemimudel kirjeldab lisaks korraldust, piire, vastastikmõjusid ja esilekerkivaid omadusi.
 
-See lugemine võimaldab mitmeid erinevaid võimalusi:
+Selline käsitlus lubab eristada mitut võimalust:
 
-- Terve sisaldab oma osasid..
-- Kokkuorganisatsioon piirab või võimaldab iga osa teatud käitumist.
-- Osa võib kanda kogu kohta teavet või osaleda globaalses musteris.
-- Seega ei ole osa tervele identne ning ei tohi see sisaldada kõik selle omadused..
+- Tervik sisaldab oma osi.
+- Terviku korraldus piirab või võimaldab osade käitumist.
+- Osa võib kanda teavet terviku kohta või osaleda üleilmses mustris.
+- Osa ei ole seetõttu tervikuga samane ega pea sisaldama kõiki terviku omadusi.
 
-Optiline holograafia pakub konkreetset analoogiat: segamise mudelid võivad koodida lainevoogu rekonstruktsiooni jaoks kasutatavat teavet. See ei näita, et iga süsteemi iga osa sisaldab täielikku koopiat tervikust. Laegna hologrammide ettepanek muutub uurimismudeliks ainult siis, kui see täpsustab, mis on kooditud, kuidas kohalikku osa kasutatakse rekonstruktsiooni jaoks, rekonstruktsiooniprotseduur, täpsus, müra, teabe kaotus ja võrdlus tavalise mitte-holograafilise mudeliga.
+Optiline holograafia annab konkreetse analoogia: interferentsimuster võib kodeerida teavet, mille abil lainefront taastatakse. See ei näita, et iga süsteemi iga osa sisaldaks terviku täielikku koopiat. Laegna hologrammiettepanekust saab uurimismudel alles siis, kui on määratletud, mis kodeeritakse, kuidas kasutatakse taastamisel kohalikku osa, milline on taastamisprotseduur ja selle täpsus, müra ning teabekadu, samuti võrdlus tavalise, mitteholograafilise mudeliga.
 
-Matemaatilise informatsiooni ja füüsikalise koodeerimise vaheline erinevus. Diagramm võib näidata terviklikku / osalikku suhet, sest selle autor on seda selleks projekteerinud. Diagramm ei näita sõltumatult, et looduses on see suhe. Sama kehtib ka koodi, simulatsiooni, topoloogia või visuaaliseeritud Laegna struktuuri kohta: igaüks saab selgitada eelduste tagajärgi; empiiriline toetus nõuab tähelepanekuid, mis diskrimineerivad neid eeldusi alternatiividest.
+Matemaatilist teavet tuleb eristada selle füüsilisest kodeerimisest. Diagramm võib näidata terviku ja osa suhet, sest autor kujundas selle seda tegema; diagramm ei tõesta iseseisvalt, et sama suhe esineb looduses. Sama kehtib koodi, simulatsiooni, topoloogia ja visualiseeritud Laegna struktuuri kohta: igaüks neist võib selgitada eelduste tagajärgi, kuid empiiriliseks toeks on vaja vaatlusi, mis eristavad neid eeldusi alternatiividest.
 
-## 4. Vaatatavad omadused, elu, teadmised ja varjatud
+## 4. Vaadeldavad tunnused, elu, tunnetus ja varjatu
 
-Teadusteadus teeb sageli edusamme, kirjeldades jälgitavat organisatsiooni ja protsesse, enne kui väidab, et teab lõpliku olemuse. Bioloogia uurib selliseid omadusi nagu organisatsioon, ainevahetus, reguleerimine, kasv, reageerimine keskkonnale, paljunemine ja evolutsioon. Loetelu varieerub valdkonna järgi ja ei lahenda kõiki piirejuhtumid.
+Teadus edeneb sageli nii, et kirjeldab vaadeldavat korraldust ja protsesse, enne kui väidab teadvat mingit ülimat olemust. Bioloogias uuritakse muu hulgas korraldust, ainevahetust, regulatsiooni, kasvu, keskkonnale reageerimist, paljunemist ja evolutsiooni. Tunnuste loendid erinevad valdkonniti ega lahenda kõiki piirjuhtumeid.
 
-Teadmised ei pea olema vajalik kriteerium iga elu määratluses. See ei tähenda, et elusolendid ei saa teadmist. Organismid võivad tunda, õppida, mäletada, kommunitseerida ja näidata teadmiste vorme; neid võimeid uuritakse operatiivsete määratluste ja tõendite kaudu. Samamoodi ei pea elu määratlus otsustama, kas kõik organismid on subjektiivsed kogemused ja bioloogiline klassifitseerimine ei tõesta ega eirata vaimse keha.
+Tunnetus ei pea olema iga elumääratluse vajalik kriteerium. See ei tähenda, et elusolendid ei tunneks ega tunnetaks. Organismid võivad tajuda, õppida, mäletada, suhelda ja ilmutada eri tunnetusvõimeid; neid uuritakse operatsionaalselt määratletud tunnuste ja tõendite põhjal. Samuti ei pea elumääratlus otsustama, kas kõigil organismidel on subjektiivne kogemus. Bioloogiline klassifikatsioon ei tõesta ega lükka ümber vaimkeha olemasolu.
 
-Metood, mis algab jälgitavate makromeetritest, on metoodiline valik, mitte deklaratsioon, et ei ole varjatud olemust ja mitte väide, et Jumal ei ole elus. Teadust saab uurida jälgitavate üksuste mõjusid, kui need mõjud on jälgitavad ja aitavad eristada konkureerivad selgitused. Kui võimalik tähelepanek ei diskrimineeri väidet tema alternatiividest, jääb väide kinnitatud empiiriliste teadmiste väljapoole.
+Vaadeldavatest üldtunnustest alustamine on metodoloogiline valik, mitte deklaratsioon, et varjatud olemust pole olemas, ega väide, et Jumal ei ole elus. Teadus saab uurida vahetult jälgimatute nähtuste mõju, kui mõju ise on vaadeldav ja aitab konkureerivaid seletusi eristada. Kui ükski võimalik vaatlus ei erista väidet alternatiividest, jääb see kinnitatud empiirilisest teadmisest väljapoole.
 
-Kaks loogilist hoiatust kohaldatakse varjatud oluliste asjade suhtes:
+Varjatud olemuse üle arutledes tuleb tähele panna kaht loogilist probleemi:
 
-1. **Keeldumisprobleem:** märkused ei pruugi õigustada ülemaailmset väidet, et midagi varjatut ei ole.
-2. **Määruse probleem:** määratluste ühendamise tulemusel saadud tunnus võib olla nende määratluste artefakt, mitte sõltumatult avastatud üksus.
+1. **Eitamise probleem:** vaatlused ei pruugi õigustada universaalset väidet, et midagi varjatut pole olemas.
+2. **Definitsiooni probleem:** definitsioonide kombineerimisel saadud tunnus võib olla nende definitsioonide tekitatud artefakt, mitte sõltumatult avastatud nähtus.
 
-Inimene võib mõnda sisemist kogemust väljendada kõne, käitumise, kirjutamise, kunsti või muude jälgitavate tulemuste kaudu. See teeb mõningaid aspekte tõlgendamiseks ja uurimiseks kättesaadavaks. See ei muuda subjektiivset kogemust täielikult läbipaistvaks ega vähenda seda automaatselt väliselt mõõdetud objektiks. Teadvuse ja hinge olemus jääb tõeliseks filosoofiliseks piiriks; tunnustades, et piir ei pea tegema teaduslikke meetodeid ise müstiliseks.
+Inimene võib väljendada sisemist kogemust kõne, käitumise, kirjutamise, kunsti või muu vaadeldava kaudu. Nii muutuvad mõned kogemuse tahud tõlgendatavaks ja uuritavaks. Ometi ei muutu subjektiivne kogemus täielikult läbipaistvaks ega taandu automaatselt väljast mõõdetavaks objektiks. Teadvuse ja hinge olemus jääb tõeliseks filosoofiliseks piiriks; selle tunnistamine ei muuda teaduslikke meetodeid müstiliseks.
 
-## 5. Poolaarsus, vastandamine ja eristuste tegemine
+## 5. Polaarsus, vastandamine ja eristuste tegemine
 
-Kybalioni poolsuspõhimõte käsitleb vastupidiseid kui pideva lõpppunkte. See võib olla kasulik muutujate puhul, millel on järjekindel vahemik, näiteks temperatuur või mõõdetud äratamise tase. Mitte kõik mõistepaarid on üks pidev: elus / surnud, tõsi / vale ja laine / osakesed võivad hõlmata erinevaid liiki klassifitseerimist, konteksti või mudelit.
+Kybalioni polaarsuse printsiip käsitleb vastandeid pideva vahemiku otspunktidena. See võib sobida järjestatud väärtustega muutujatele, näiteks temperatuurile või mõõdetud erutustasemele. Kõik mõistepaarid ei moodusta ühtainsat pidevat skaalat: elus/surnud, tõene/väär ja laine/osake võivad väljendada eri liiki klassifikatsioone ning sõltuda kontekstist või mudelist.
 
-Laegna mõisteid eitamise, positsiooni, vastuse ja sellega seotud suhete kohta on oma määratlused. Neid ei tohiks asendada tavalise Boole'i eitamise või Kybalioni polariteedi sõnavaraga ilma tõlkimisreegliga..
+Laegna mõistetel „eitus“, „Posetsioon“, „vastandus“ ja nendega seotud suhetel on oma määratlused. Neid ei tohiks ilma selgesõnalise tõlkereeglita asendada tavapärase Boole'i eituse ega Kybalioni polaarsussõnavaraga. Eelkõige ei ole kohalik viga automaatselt eesmärgi „vastand“; õppimismudelis võib see olla hoopis teave, mille põhjal valida parandus.
 
-Eristused võivad olla tootlikud, ilma et nad oleksid absoluutsed.:
+Eristused võivad olla kasulikud, olemata absoluutsed. Mudelis võib paar tähistada:
 
-- tõeline loogiline täiendus kindlaksmääratud eelduste alusel;
-- mõõdetud kogus, millel on väärtuste vahemik;
-- kaks vastastikust protsessi;
-- metaforiline vastandamine;
-- või kultuuriliselt päritud sümboolne paarimine.
+- kindlaksmääratud eelduste korral teineteist välistavaid loogilisi kategooriaid;
+- mõõdetud suurust, millel on väärtuste vahemik;
+- kaht vastastikmõjus protsessi;
+- metafoorset vastandust;
+- või kultuuripärandist pärinevat sümboolset paari.
 
-Nende juhtumite eraldamine takistab tavalist viga võtta võimas metafoor ja vaikselt muuta see füüsikaliseks seaduseks.
+Nende juhtude eristamine aitab vältida levinud viga: võimsa metafoori vaikimisi füüsikaseaduseks muutmist.
 
 ## 6. Rütm, muutus, kohalik variatsioon ja pikaajaline suund
 
-Looduslikud ja sotsiaalsed süsteemid võivad näidata tsükleid, ossilatsioone, suundumusi, pöördumisi või ebakorralisi muutusi. Tsüklite olemasolu mõnes süsteemis ei kehtesta ülemaailmset rütmi, mis reguleerib kõiki süsteeme. Tsükli väide vajab ajajoont, kavandatud perioodi ja amplituudi, alusjoone võrdlemist ja tsükli leiutamiseks kasutamata andmete testid..
+Looduslikes ja ühiskondlikes süsteemides võib esineda tsükleid, võnkumisi, suundumusi, pöördumisi ja korrapäratut muutumist. Tsüklite olemasolu mõnes süsteemis ei tõesta kõiki süsteeme juhtiva universaalse rütmi olemasolu. Tsükliväite kontrollimiseks on vaja aegrida, oletatavat perioodi ja amplituudi, võrdlust lähteväärtusega ning kontrolli andmetel, mida tsükli tuletamiseks ei kasutatud.
 
-Üks SpiReason'i ettepanek eristab pikaajalist arengut kohalikest kõikumustest: tsivilisatsioon või süsteem võib näidata üldist suunda, samal ajal kui individuaalsed elud, kogukonnad või lühemad perioodid erinevad. See on kasulik hüpoteesi vorm, mitte ajalooline tulemus. See vajab kindlaksmääratud näitajaid, ajakava, populatsiooni, konkureerivaid selgitusi ja vastupidavaid näiteid..
+Üks SpiReasoni ettepanek eristab pikaajalist arengut kohalikest kõikumistest: tsivilisatsioonil või süsteemil võib olla üldine suund, kuigi üksikisikute elu, kogukonnad ja lühemad ajavahemikud erinevad. See on hüpoteesina kasutatav idee, mitte ajalooline tulemus. See vajab määratletud näitajaid, ajavahemikku, populatsiooni, konkureerivaid seletusi ja vastunäiteid. Tagantjärele jutustatud arengulugu võib varjata kaotusi, taandarengut, ebavõrdseid tulemusi ning meelevaldselt valitud algus- ja lõppkuupäevi.
 
-"Kohaliku kõndimist globaalse trendi ümber" võib kujutada lihtsalt kui:
+„Kohalik kõikumine globaalse suundumuse ümber“ on lihtsasti esitatav nii:
 
 $$
 x(t)=g(t)+r(t)
 $$
 
-kus $g(t)$ on kindlaksmääratud pikaajaline komponent ja $r(t)$ See ei tõenda, et suundumus on moraalselt hea, vältimatu või ülemaailmne..
+kus $g(t)$ on määratletud pikaajaline komponent ja $r(t)$ jääk ehk kohalik kõikumine. See jaotus on mudeldamisvalik; see ei tõesta, et suundumus oleks moraalselt hea, vältimatu või universaalne. Samuti ei tähenda kasvav suundumus, et iga osa peab kasvama.
 
-## 7. Põhjus, tulemus, karma ja eesmärk
+## 7. Põhjus, tagajärg, karma ja eesmärk
 
-Põhjuspõhine analüüs küsib, millised tingimused ja sündmused põhjustasid tulemust. Eesmärgipõhine analüüs küsib, millist kavatsust või eesmärki korraldab tegevus või plaan. Mõlemad võivad olla täiendavad kirjeldused, kuid nad ei ole vahetatavad. Agendi eesmärk võib selgitada käitumist ühes tasemel, samal ajal kui füüsilised ja sotsiaalsed põhjused kirjutavad, kuidas see käitumine toimus..
+Põhjuslik analüüs küsib, millised tingimused ja sündmused tulemuse esile kutsusid. Eesmärgipärane analüüs küsib, milline kavatsus või siht tegevust või plaani suunab. Need võivad olla teineteist täiendavad kirjeldused, kuid pole omavahel asendatavad. Tegutseja eesmärk võib selgitada käitumist ühel tasandil, samal ajal kui füüsikalised ja ühiskondlikud põhjused kirjeldavad, kuidas käitumine aset leidis.
 
-Autori Laegna/SpiReason lugemine ühendab karmat eesmärgi loogiga ja põhjus/efekti põhjusliku loogiga. See on kavandatud tõlgendus, mitte karma ülemaailmne määratlus. Karmas on erinevad ajalood ja doktriinid India religioosses ja filosoofilises traditsioonis. Seda ei tohiks vähendada mehhaaniliseks reegliks, et iga tulemus on vääritud, ega käsitleda tõestuseks, et kannatused paljastavad inimese eelnevat moraalset ebaõnnestumist.
+Autori Laegna/SpiReasoni tõlgenduses seostatakse karma eesmärgiloogikaga ning põhjus ja tagajärg põhjusloogikaga. See on tõlgendusettepanek, mitte karma üldkehtiv määratlus. Karmal on India usundites ja filosoofilistes traditsioonides eri ajalugu ja õpetusi. Seda ei tohiks taandada mehaaniliseks reegliks, mille järgi on iga tulemus ära teenitud, ega pidada tõendiks, et kannatav inimene on varem moraalselt eksinud.
 
-Teaduslik põhjuslik väide vajab kindlaksmääratud muutujaid, ajajärgu, põhjuslikku struktuuri ning viisi, kuidas eristada põhjuslikkust korreldusest, valikuteefektidest ja juhtumist. eesmärgi kohta väide vajab asjakohase eesmärgi või kavatsuse tõendeid. Kui kavandatud põhjust või eesmärki ei saa operatiivselt eristada alternatiividest, peaks väide jääma kvalifitseeritud.
+Teaduslik põhjuslik väide vajab määratletud muutujaid, ajalist järjestust ja põhjusstruktuuri ning viisi, kuidas eristada põhjuslikkust korrelatsioonist, valikunihetest ja juhusest. Eesmärki käsitlev väide vajab tõendeid vastava eesmärgi või kavatsuse kohta. Kui pakutud põhjust või eesmärki ei saa operatsionaalselt alternatiividest eristada, tuleb väidet esitada ettevaatlikult.
 
-Kybalioni väide, et tõenäosus on vaid tunnustatud seaduse nimi, on tugevam, kui see, mida kaasaegne teaduslik praktika kinnitab. Probabilistlikud mudelid võivad teha edukad ennustused, ilma et annaks igale individuaalsele tulemusele teadaolev deterministlik põhjus. Kas tõenäosus on fundamentaalne või peegeldab ebatäiuslikku teadmisi, sõltub teooria ja tõendusmaterjalist; seda ei saa lahendada juhusliku nimetamise abil.
+Kybalioni väide, et juhus on vaid nimi tundmata seadusele, on tugevam kui see, mida tänapäevane teaduspraktika kinnitab. Tõenäosuslikud mudelid võivad teha edukaid ennustusi, määramata igale üksiktulemusele teadaolevat deterministlikku põhjust. Kas tõenäosus on fundamentaalne või väljendab puudulikku teadmist, sõltub teooriast ja tõendusmaterjalist; seda ei saa otsustada pelgalt juhuse ümbernimetamisega.
 
 ## 8. Vibratsioon, arv ja füüsiline mõõtmine
 
-"Vibratsioon" võib nimetada füüsilist ossilatsiooni, laine, perioodilist signaali, meeleolu metafoori või vaimset kujutist..
+„Vibratsioon“ võib tähistada füüsikalist võnkumist, lainet, perioodilist signaali, meeleolu metafoori või vaimset kujundit. Neid tähendusi ei tohiks segi ajada. Sagedus on määratletud perioodilise protsessi kordumiskiirus ja selle ühik on pöördaja. Objekt ega abstraktne arv ei ole seetõttu veel sagedus.
 
-Kiirusega laine jaoks $v$, sagedus $f$, ja lainepikkus $\lambda$:
+Laine kiiruse $v$, sageduse $f$ ja lainepikkuse $\lambda$ vahel kehtib seos:
 
 $$
 v=f\lambda
 $$
 
-Seega muutuvad fikseeritud kiirusel sagedus ja lainepikkus vastupidiselt. $f_k=f_H4^k$ on hüpotees ainult pärast $f_H$, süsteem, mõõtmine, üksused ja prognoositavad tähelepanekud on määratletud.
+Seega muutuvad sagedus ja lainepikkus püsiva kiiruse korral pöördvõrdeliselt. Seost $f_k=f_H4^k$ saab pidada hüpoteesiks alles pärast seda, kui on määratletud $f_H$, süsteem, mõõtmine, ühikud ja ennustatavad vaatlused.
 
-Kvantiteooria kasutab täpseid matemaatilisi suhteid. $\lambda=h/p$, Planck'i konstantaga $h$ ja impulsi $p$. See ei tähenda, et iga valitud Laegna number on ise osakes, laine või füüsikaline sagedus..
+Kvantteooria kasutab täpseid matemaatilisi seoseid. Näiteks on osakese de Broglie' lainepikkus $\lambda=h/p$, kus $h$ on Plancki konstant ja $p$ impulss. See ei tähenda, et suvaline Laegna arv oleks ise osake, laine või füüsikaline sagedus. Arvu ja füüsika sidumiseks tuleb esitada vastavus, mõõtmete või mõõtmeteta suuruse tõlgendus, mõõtmismeetod ning ennustused, mida saab olemasolevate mudelitega võrrelda.
 
-Samamoodi sünkroneerivad kellaarvutite abil toimingud kella signaalide abil, samal ajal kui eksisteerivad asynkronised disainid. Abstraktne matemaatika ei nõua tarkvara sünkroneerimist. Kui sünkroneerimine on kavandatud Laegna põhimõttena, peavad üksused, faasid, kellad ja ebaõnnestumise tingimused olema määratletud.
+Taktsignaalidega arvutid sünkroniseerivad operatsioone kellasignaalide abil, kuid olemas on ka asünkroonsed lahendused. Abstraktne matemaatika ei vaja riistvaralist sünkroniseerimist. Kui sünkroniseerimine on pakutud Laegna põhimõttena, tuleb määratleda süsteemi osad, faasid, kellad ja tingimused, mille korral põhimõte ei kehti.
 
-## 9. Soost kui sümbolit, mitte füüsilist tõendit
+## 9. Sugu sümbolina, mitte füüsilise tõendina
 
-XIII ja XIV peatükis kasutatakse "soost" kui laiat metafüüsilist ja generatiivset kategooriat ning eristatakse seda selgelt füüsilisest soost..
+XIII ja XIV peatükis kasutatakse „sugu“ laia metafüüsilise ja loova kategooriana ning eristatakse seda selgesõnaliselt füüsilisest soost. Seda ajaloolist tähendust saab uurida, käsitlemata selle binaarset sümboolikat inimeste teadusliku liigitusena.
 
-Autori võrdlused yin-yang, taoistliku ja i-ching'i motiividega on sümbooliste süsteemide vaheline võrdlus. Sarnasused võivad tekitada küsimusi täiendavuse, muutuse ja põlvkonna kohta, kuid ei suuda iseenesest luua ühist päritolu, võrdväärsust või mõju. Iga traditsiooni ajalugu ja konteksti tuleb uurida oma tingimustel.
+Autori võrdlused yin'i ja yangi, taoismi ning I Chingi motiividega kõrvutavad eri sümbolisüsteeme. Sarnasused võivad ajendada küsima vastastikuse täiendamise, muutumise ja tekke kohta, kuid ei tõesta iseenesest ühist päritolu, samasust ega mõju. Iga traditsiooni ajalugu ja konteksti tuleb uurida eraldi.
 
-Elektrilaadmisel on märk; märk ei tähenda sugu, soost, sootust ega agentuuri. Keemiline sidumine ei tähenda, et elektron valib partneri. Ka metafüüsilised soolise kategooriad ei anna tõendeid sotsiaalsete rollide või identiteetide kohta. Sümbooline keel võib olla lugejate jaoks tähendusrikas, kuid seda ei tohiks kasutada stereotüüpide naturaalseks kujundamiseks ega esitada neid füüsikaks.
+Elektrilaengul on märk, kuid see ei tähenda sugu, soolist identiteeti, soovi ega agentsust. Keemiline side ei tõenda, et elektron valib endale partneri. Metafüüsilised soolised kategooriad ei tõenda ka midagi ühiskondlike rollide või identiteetide kohta. Sümboolne keel võib lugejale tähenduslik olla, kuid seda ei tohiks kasutada stereotüüpide „loomulikuna“ esitamiseks ega füüsikaseaduseks kuulutamiseks.
 
 ## 10. Klassifikatsioonid tööriistena: miks 147 on taksonoomia, mitte avastus
 
-VIII peatükis on esitatud kolm peamist plaani, seitse väiksemat plaani igale ja seitse allplaani igale väiksematele.:
+VIII peatükis esitatakse kolm peamist tasandit, igaühel seitse alamtasandit ning igal alamtasandil seitse väiksemat jaotust:
 
 $$
 3\times7\times7=147
 $$
 
-See on tassonomias kõige madalama taseme märgiste arv, mitte eksperimentaalselt jälgitud 147 piirkonna, mõõtme või riigi arv..
+See korrutis annab taksonoomia kõige madalama taseme nimetuste arvu, mitte 147 katseliselt vaadeldud piirkonna, mõõtme ega oleku arvu. Tekst ise möönab, et jaotused on otstarbekad, mitte jäigad. Siin tähendab „meelevaldne“ eesmärgi järgi valitud, mitte tingimata kasutut.
 
-Laegna võimaldab ka modelleerimiseks valikuvõimalusi või tasemeid. arv on kaitsetav, kui see aitab leida, võrrelda, selgitada, ennustada või otsustada. See ei tähenda, et kõik süsteemid peavad olema jagatud samasse arvu tasemeid..
+Ka Laegna võimaldab valida mudeli jaoks ulatusi või tasandeid. Jaotus on põhjendatud siis, kui see aitab midagi leida, võrrelda, selgitada, ennustada või otsustada. See ei tähenda, et kõik süsteemid tuleks jagada sama arvu tasanditeks. Füüsikas ei ole üht kokkulepitud täisarvu, mis loendaks kõik looduse mõõtkavad: pideva keskkonna, molekulide, aatomite, tuumade, osakeste, astronoomia ja kosmoloogia kirjeldusi kasutatakse vastavalt uurimisküsimusele ning nende valdkonnad võivad kattuda.
 
-## 11. Praktiline mudeli ehitamise järjepidevus
+## 11. Praktiline mudeli koostamise tööjärjekord
 
-Kui tõlgetakse vaimset või sümboolset ettepanekut kaasaegse mudelile, kasutage seda järjekorda:
+Vaimse või sümboolse väite tänapäevaseks mudeliks sõnastamisel järgi järgmisi samme:
 
-1. Hoidke sõnastus ja identifitseerige, kes seda ütles.
-2. Märkida, kas väide on ajalooline, metafüüsiline, sümboolne, matemaatiline, empiiriline või inseneriteenindusega seotud.
-3. Määrake objekt, muutujad, üksused, ulatus ja oletused.
-4. Eristada analoogia mis tahes kavandatud identiteedist.
-5. Võtke välja vaid see, mis tuleneb definitsioonidest.
-6. Empiiriliste hüpoteeside puhul täheldatakse tähelepanekuid, mis toetaksid ja nõrgendaksid neid..
-7. Võrdle lihtsamate või väljakujunenud selgitustega.
-8. Ütle, mis on veel lahendamata.
+1. Säilita algne sõnastus ja märgi, kes selle esitas.
+2. Ütle, kas väide on ajalooline, metafüüsiline, sümboolne, matemaatiline, empiiriline või tehniline.
+3. Määra objekt, muutujad, ühikud, käsitluse ulatus ja eeldused.
+4. Erista analoogia väidetavast samasusest.
+5. Tuleta ainult see, mis definitsioonidest tegelikult järeldub.
+6. Empiirilise hüpoteesi puhul kirjelda vaatlusi, mis seda toetaksid või nõrgendaksid.
+7. Võrdle seda lihtsamate või juba kinnitust leidnud seletustega.
+8. Ütle, mis jääb lahendamata.
 
-See järjekordus võimaldab materialistliku lugemise, Laegna konstruktsiooni ja kaasaegse seletusmudeeli kooseksisteerida, ilma et nad teeskleksid, et nad on identsed..
-
----
-
-# VII. peatükijärgsed sätted
-
-Järgnev juhend käsitleb allikas peatükke seotud argumendina ning annab igale eraldi lugemist. "Lisendus" tähendab siin seda, kuidas see väljaanne soovitab kasutada peatükki: mida säilitada, mida küsida ja mida viia edasi töösse..
-
-## I peatükk - Hermeetiline filosoofia
-
-**Ehitus: lugege raamatut, mitte kui tõendeid selle edastamise kohta.** Ajakirja asendab Hermes Trismegistust legendaarseks autoriteediks ja esitab lugemist valvatud suulise õpetuse kohta..
-
-## II peatükk - Seitse hermeetilist põhimõtet
-
-**Positsioon: säilitada kompaktsed eksiaomid; eraldada need hilisemate selgitustest.** Loetelu annab meeldejääva raamistiku mõtte, vastavuse, vibratsiooni, polariteedi, rütmi, põhjuslikkuse ja põlvkonna kohta küsitlemiseks. Selle korraldust tuleks uurida, nagu kinnitab siin 1908. aasta formulatsioon. Komponendi ideed võivad olla vanemad analoogid, kuid sarnasus ei ole tõenduseks täieliku loetelu iidsest päritolust. Põhimõtted erinevad täpsuses: mõned võivad inspireerida operatiivmodelleid; teised jäävad metafüüsilised või sümboolised.
-
-## III peatükk - Vaimse ümberkujundamine
-
-**Positsioon: säilitada tähelepanu ja muutmise teooria ainult juhul, kui nõuded on nõuetekohaselt piiratud.** Selle peatüki "mentalne alkeemia" võib lugeda kutsuks uurida, kuidas tähelepanu, tõlgendamine, praktika ja tegevus muudavad kogemust..
-
-## IV peatükk - Kõik
-
-**Ehitus: hoidke metafüüsiline küsimus avatud ja autoride paradoks puhas.** Kapitel kirjeldatakse lõpmatut, tundmatut lõplikku reaalsust, nimetades universumi ka vaimseks. Lugeja võib seda tõlgendada kui idealismi, teoloogilist keelt, totalitsuse mudelit või kogemuste tingimuste metaforat. Ükski tekst ei ole automaatselt kaasa arvatud. Süsteemide mudelit võib kujutada kogu osa organisatsiooni, ilma et tõestaks kosmilist mõistust või mõõtaks kogu olemust..
-
-## V peatükk - Vaimse universum
-
-**Positsioon: eristada väide reaalsusest kogemusest.** Selle peatüki väide, et universum on vaimne, on metafüüsiline. Piisavam tõlgendus on see, et kogu inimlik universumi teadmine on vahendatud arusaamise, mõistete ja mudelite kaudu. Viimane ei tõenda, et reaalsus on meel, vaid et juurdepääs reaalsusele on kognitiivselt vahendatud..
-
-## VI peatükk - Jumala paradoks
-
-**Ehitus: käsitle paradoksit kui lihtsate keele piire, mitte nagu vastuolu luba.** Selles peatükis küsitakse, kuidas lõputu allik võib olla lõpliku universumis immanentne, jäädes sellest kaugemale. Selle vastus on teoloogiline ja analoogne. Autor / iseloomu võrdlemine illustreerib loomise ja piiramise taset, kuid ei otsusta, kas analoogia kirjeldab tegelikku looja..
-
-## VII peatükk - "Kõik" kõiges
-
-**Seadus: lugemine kui terviklik suhe ja taseme küsimus.** "Kõik on kõiges" ja "kõik on kõiges" ei ole lihtsad kogumusteoorsed identiteedid. Esimene võib tähendada kinnipidamist; teine võib tähendada osalemist, mõju või esindamist. Erinevus on oluline: osa võib osaleda tervise organisatsioonis, ilma et sisaldaks kõik selle omadused..
-
-## VIII peatükk - Kirjavahetuste planeed
-
-**Positsioon: kasutage taksonoomiat paindlikuks kaardiks, mitte looduse loovutuseks.** Kolm taset ja seitsmekordne jagamine korraldavad raamatu ekspositsiooni. Teekst ise kvalifitseerib piirid mugavaks ja ühekordiseks. Laegna Z/X/Y korrespondents on hiljem tõlgendatav ülekand, mitte allikate notatsioon. Kategoria süsteem teenib väärtust selle kaudu, mida ta aitab selgitada või ennustada, mitte selle arvu numbroloogilise atraktiivsuse kaudu.
-
-## IX peatükk - Vibratsioon
-
-**Positsioon: eristada metafoor määratletud perioodilisest liikumisest.** Pealkirja ulatuslik keel ulatub materia, energia, mõtte ja vaimu vahel. Moodne füüsika toetab ossilatsiooni, laineid ja kvantriikide spetsiifilisi teooriaid, kuid ei valideeri sellega eraldamatut universaalist "vibratsiooni" põhimõtet. Hoidke füüsiline sagedus seotud mõõdetava protsessi ja eksplisi ühikuga; märkige muud kasutusviisid kui metafoor või metafüüsiline ettepanek.
-
-## X peatükk - Poolaarsus
-
-**Positsioon: kohaldada kontinuumide ideed ainult sobivatele muutujatele.** Mõned vastused võib näidata lõpppunktidena ühes mõõtmes; teised ei ole selles mõttes vastused. peatükis väidetav väide, et erinevused on ühe asja kraadid, võib tekitada kasulikke küsimusi ümberkujundamise ja künnakute kohta. See ei kustuta tõelist kategooriaalist erinevust ega näita, et igal paaril on keskpunkt.
-
-## 11. peatükk - Rütm
-
-**Seadmine: uurida tsükleid juhtumit juhtumit.** Paljud looduslikud ja sotsiaalsed süsteemid muutuvad aja jooksul, kuid mõnede tsüklite olemasolu ei näita universaalset hüvitist ega võrdse tagasimaksmise seadust. Määrake perioodid, amplituudid, ajaajad ja baasliinid enne ritmi paigutamist. Tsivilisatsiooni kohta väidete puhul lisage kaotused ja vastumõistlused, mitte valida narratiiv, mis tagab edusamme.
-
-## XII peatükk - põhjused ja tagajärjed
-
-**Eesmärk: säilitada põhjusliku uurimise; küsida juhuslikkuse ja moraalse tagajärgi vähendamist.** Põhimõte julgustab tingimuste ja mehhanismide otsimist. Selle tugevam väide, et iga nähtatav juhus on ainult tundmatu põhjus, on filosoofiline, mitte kinnitatud teaduslik leidmine..
-
-## 13. peatükk - Sood
-
-**Eesmärk: säilitada ajalooline sümboolsus ning keelduda toetamata bioloogiliste või sotsiaalsete järeldustest.** Tekst annab "soost" selgelt metafüüsilise ulatuse, mis on laiem kui füüsiline sugu. Seda kasutamist saab analüüsida kui generatiivset sümbolit..
-
-## XIV peatükk - Vaimse soost
-
-**Positsioon: lugemine kui sümboolne kirjeldus mõtlemises tekkivatest protsessidest.** Selle peatüki aktiivseid ja vastuvõtlikke vaimseid funktsioone saab võrrelda teiste sümbooliste süsteemidega, kuid võrrelda ei ole mitte kliiniline teooria ega kognitsjoni ülemaailmne kirjeldus..
-
-## XV peatükk - Hermeetilised aksiomid
-
-**Positsioon: säilitada sõnad lõplikuks poeetiliseks katuks ja hoida atribuutsiooni kvalifitseeritud.** Aforismid on meeldejäävad ja neid saab kasutada mõtisklemiseks. Nende esitlemine kui iidsed sõnad on osa raamatu raamistikust; see väljaanne ei tõenda sõltumatult iga sõnade iidsust või allikaid..
+Selline tööjärjekord võimaldab materiaalset käsitlust, Laegna konstruktsiooni ja tänapäevast seletavat mudelit kõrvuti kasutada, teesklemata, et need on identsed.
 
 ---
 
-# VIII. Ajaloo ja kontekst
+# VII. Toimetuslikud seisukohad peatükkide kaupa
 
-## 1. Tekstid, atribuutsioonid ja ajaloolised kated
+Järgnev juhend käsitleb lähteteksti peatükke tervikliku arutluskäiguna, andes igaühele siiski eraldi käsitluse. Siinne „toimetuslik seisukoht“ tähendab seda, kuidas väljaanne soovitab peatükki kasutada: mida säilitada, mida küsitavaks pidada ja mida edasisse töösse kaasa võtta. See ei väida, et kõik Laegna ideed pärineksid sellest raamatust.
 
-Artikli pealkirja *Kybalion* "Tre Initiates" krediidid ja annab 1908. aasta autoriõiguse teatise. Töö on tavaliselt seotud William Walker Atkinsoniga, kuid pseudonüümne krediit iseenesest ei tõenda atribuutsiooni. Project Gutenberg eBook 14209 annab hiljem 1912. aasta trükist oma autoriõiguse ja levitamise teatistega; täielik transkriptsioon lõpus järgib seda tunnistajat, mitte esimese trükist tõestatud kogum..
+## I peatükk — Hermeetiline filosoofia
 
-Kirja iidne-hermeetiline raamistik tuleb eristada teksti ajaloost. Hermes Trismegistus on sünkreetiline näitaja, mis on seotud Hermes ja Thoth'iga ning kreeka-egipti maailmas toodetud kirjutiste kogusega. *Korpus Hermeticum* ei ole sama raamat kui *Kybalion*. Emerald Tablet on eraldi hermeetiline tekst, millel on keeruline edastamise ajalugu..
+**Toimetuslik seisukoht: loe seda raamatu raamistava jutustusena, mitte tõendina õpetuse edasiandmise kohta.** Avapeatükk esitab Hermes Trismegistose legendaarse autoriteedina ja jutustab suuliselt edasi antud, hoitud õpetusest. See on raamatu enesekäsituse mõistmiseks oluline, kuid ei dokumenteeri iseseisvalt katkematut pärimusliini. Erista antiiksete hermeetiliste tekstide olemasolu selle 20. sajandi raamatu päritoluloost.
 
-"Nii nagu eespool, nii allpool" on seotud Smeraldaabli tõlgendustega ja tõlgendustega. 1908. aasta raamat on tunnistaja oma sõnastuse kasutamisele, mitte sõnastuse esmakordsest ilmestumisest või iga hilisemast motiivi kasutava süsteemi otsest liinist..
+## II peatükk — Seitse hermeetilist põhimõtet
 
-Kõige turvalisemad ajaloolised avaldused on seega piiratud.:
+**Toimetuslik seisukoht: säilita lühikesed aksioomid, kuid erista need hilisematest selgitustest.** Loend pakub meeldejääva raamistiku mõistuse, vastavuse, vibratsiooni, polaarsuse, rütmi, põhjuslikkuse ja tekke üle mõtisklemiseks. Uuri selle ülesehitust siin esitatud 1908. aasta sõnastuse põhjal. Üksikutele ideedele võib leiduda vanemaid analooge, kuid sarnasus ei tõesta, et kogu loend pärineks antiikajast. Põhimõtete täpsus on erinev: mõned võivad innustada operatsionaalseid mudeleid, teised jäävad metafüüsiliseks või sümboolseks.
 
-- Siin toodud säilinud väljaanne esitab seitsmest põhimõttest koosnevat nimekirja, mis on õpetus, mis tuleneb hermeetilisest tarkusest.
-- Raamat on kaasaegne ja tavaliselt pärineb aastast 1908.
-- Vanemad hermeetilised kirjad ja motiivid on olemas, kuid see ei tee sellest konkreetsest raamatust iidset allikat.
-- Sarnasused Laegna, taoistide, i-ching'i, indialaste või teaduslike ideedega ei tõesta üksi laenuvõtmist, ühist päritolu või ennustamist.
+## III peatükk — Mõistuse muundamine
 
-Autori mälestus Augustinus või teise klassikalise kirjanikuga seotud suures vanemas töös, kus ta leidis lähedalt sarnast peatükki, on väärt uurimistöö, kuid ei ole piisav töö identifitseerimiseks ega sõnastuse kuupäevaks..
+**Toimetuslik seisukoht: käsitle tähelepanu ja enesemuutmist puudutavat õpetust vaid seal, kus väited on sobivalt piiritletud.** Peatüki „vaimset alkeemiat“ võib lugeda üleskutsena uurida, kuidas tähelepanu, tõlgendamine, harjutamine ja tegevus kogemust muudavad. Konkreetset psühholoogilist sekkumist saab katsetada. Tugevam väide, et mõte muudab vahetult kaugeid füüsikalisi sündmusi, vajab sõltumatuid tõendeid ja tavapäraste põhjuste kontrolli. Metafoori ei tohi käsitleda kinnitatud füüsikalise mehhanismina.
 
-AI-ga loodud ajaloolised kokkuvõtted võivad aidata tuvastada küsimusi, kuid võivad kompressioneerida eraldi ajalugu. Väiteid, et konkreetsed keskaegsed munkad uurisid täpse Smeraldpilleti, et fraas oli kogu Lääne alkeemia ainus alus või et hilisem religiooniline kogukond ametlikult tunnistas teatud juriidilist staatust, nõuavad konkreetsed ajaloolised või õiguslikud allikad. *Korpus Hermeticum*, Näiteks puudutab, et corpus, mitte automaatselt Emerald Tablet või 1908 *Kibalion*. See väljaanne käsitleb seega laiaulatuslikke väiteid keskaegse ja katoliku vastuvõtu kohta uurimisküsimustes, kui neid ei ole sõltumatult dokumenteeritud..
+## IV peatükk — Kõiksus
 
-## 2. teaduslike võrdlemiste kronoloogia
+**Toimetuslik seisukoht: jäta metafüüsiline küsimus avatuks ja säilita autori paradoks. Peatükk kirjeldab lõpmatut ja tunnetamatut ülimat reaalsust, nimetades samal ajal universumit mentaalseks. Lugeja võib seda tõlgendada idealismi, teoloogilise keele, tervikumudelina või kogemuse tingimuste metafoorina. Ükski tõlgendus ei järeldu tekstist automaatselt. Süsteemimudel võib kujutada terviku ja osade korraldust, tõestamata kosmilise mõistuse olemasolu või mõõtmata Kõiksuse olemust.
 
-Kybalioni teaduslikud selgitused kuuluvad oma perioodile.:
+## V peatükk — Mentaalne universum
+
+**Toimetuslik seisukoht: erista väide reaalsuse kohta väitest kogemuse kohta. Peatüki väide, et universum on mentaalne, on metafüüsiline. Tagasihoidlikum tõlgendus on, et kogu inimlik teadmine universumist vahendub taju, mõistete ja mudelite kaudu. See ei tõesta, et reaalsus on mõistus; see näitab üksnes, et meie juurdepääs reaalsusele on tunnetuse kaudu vahendatud. Füüsikalisi teooriaid ja vaimseid esitusi ei tohiks samastada.
+
+## VI peatükk — Jumalik paradoks
+
+**Toimetuslik seisukoht: käsitle paradoksi lihtsa keele piirina, mitte loana vastuoluks. Peatükis küsitakse, kuidas lõpmatu allikas saab olla lõplikus universumis immanentne, jäädes samal ajal sellest väljapoole. Vastus on teoloogiline ja analoogiline. Autori ja tegelaskuju võrdlus illustreerib loomise ning sisaldumise tasandeid, kuid ei otsusta, kas analoogia kirjeldab tegelikku loojat. Hoia paradoksi mõlemad pooled nähtaval, selle asemel et lahendada see pelga väitega.
+
+## VII peatükk — „Kõiksus“ kõiges
+
+**Toimetuslik seisukoht: loe seda terviku ja osa suhte ning kirjeldustasandite küsimusena.** Väited „Kõik on Kõiksuses“ ja „Kõiksus on kõiges“ ei väljenda lihtsaid hulgateoreetilisi samasusi. Esimene võib viidata sisaldumisele; teine osalusele, mõjule või esitusele. Eristus on oluline: osa võib osaleda terviku korralduses, sisaldamata kõiki selle omadusi. Peatükk on süsteemse mõtlemise jaoks viljakas, kui analoogiat ei peeta universaalse teadvuse tõendiks.
+
+## VIII peatükk — Vastavuse tasandid
+
+**Toimetuslik seisukoht: kasuta taksonoomiat paindliku kaardi, mitte looduse loendusena.** Kolm tasandit ja nende seitsmeosaline jaotus korraldavad raamatu käsitlust. Lähtetekst ütleb ise, et piirid on otstarbekad ja kattuvad. Laegna Z/X/Y vastavus on hilisem tõlgenduskiht, mitte algteksti tähistus. Kategooriasüsteemi väärtust näitab see, mida see aitab selgitada või ennustada, mitte selle arvu numeroloogiline külgetõmme.
+
+## IX peatükk — Vibratsioon
+
+**Toimetuslik seisukoht: erista metafoori määratletud perioodilisest liikumisest.** Peatüki avar sõnakasutus hõlmab ainet, energiat, mõistust ja vaimu. Tänapäeva füüsikas on konkreetsed võnkumiste, lainete ja kvantolekute teooriad, kuid need ei kinnita üldist, eristamata „vibratsiooni“ printsiipi. Seo füüsikaline sagedus mõõdetava protsessi ja selgesõnalise ühikuga; käsitle muid kasutusi metafoori või metafüüsilise ettepanekuna.
+
+## X peatükk — Polaarsus
+
+**Toimetuslik seisukoht: rakenda pidevuse ideed ainult sobivate muutujate puhul.** Mõnda vastandipaari saab kujutada ühe mõõtme otspunktidena, teisi mitte. Peatüki väide, et erinevused on ühe ja sama asja astmed, võib innustada uurima teisendusi ja lävendeid, kuid ei kaota tegelikke kategooriaerinevusi ega tõesta, et igal paaril oleks keskpunkt.
+
+## XI peatükk — Rütm
+
+**Toimetuslik seisukoht: uuri tsükleid juhtumhaaval.** Paljud looduslikud ja ühiskondlikud süsteemid muutuvad ajas, kuid mõne tsükli olemasolu ei tõesta universaalset tasakaalustumist ega võrdse tagasikäigu seadust. Enne rütmi sobitamist määra perioodid, amplituudid, ajavahemikud ja võrdlustase. Tsivilisatsiooni kohta käivate väidete puhul arvesta ka kaotuste ja vastunäidetega, mitte ära vali üksnes arengut tagavat jutustust.
+
+## XII peatükk — Põhjus ja tagajärg
+
+**Toimetuslik seisukoht: säilita põhjuslik uurimine, kuid kahtle juhuse ja moraalsete tagajärgede taandamises.** Printsiip innustab otsima tingimusi ja mehhanisme. Tugevam väide, et iga näiline juhus on üksnes tundmatu põhjus, on filosoofiline seisukoht, mitte kinnitatud teadustulemus. Põhjuslikkuse uurimiseks on vaja muutujaid ja katseid; karma eri traditsioone ei tohiks automaatselt samastada mehaanilise põhjuslikkuse või ärateenitud tagajärgedega.
+
+## XIII peatükk — Sugu
+
+**Toimetuslik seisukoht: säilita ajalooline sümboolika, kuid väldi põhjendamata bioloogilisi või ühiskondlikke järeldusi.** Tekst annab „soole“ selgesõnaliselt füüsilisest soost laiema metafüüsilise tähenduse. Seda kasutust võib analüüsida loova sümbolina, kuid see ei tõesta mees- ja naisjõudude olemasolu elektronides, ühiskondlikke rolle ega iga inimese identiteeti.
+
+## XIV peatükk — Mentaalne sugu
+
+**Toimetuslik seisukoht: loe seda mõtlemises toimuvate protsesside sümboolse kirjeldusena.** Peatüki aktiivseid ja vastuvõtlikke vaimseid funktsioone võib võrrelda teiste sümbolisüsteemidega, kuid võrdlus ei ole kliiniline teooria ega tunnetuse universaalne kirjeldus. Tänapäevane kognitiivteadus vajab operatsionaalseid mõisteid ja tõendeid; soolist metafoori ei tohi esitada neuroteadusliku faktina.
+
+## XV peatükk — Hermeetilised aksioomid
+
+**Toimetuslik seisukoht: säilita ütlused lõpetava poeetilise kihina, kuid esita omistused ettevaatlikult.** Aforismid on meeldejäävad ja sobivad mõtiskluse lähtekohaks. Nende esitamine muistsete ütlustena kuulub raamatu enda raamistusse; käesolev väljaanne ei kontrolli sõltumatult iga ütluse vanust ega allikat. Tõlgenduslik kasutegur ja ajalooline päritolu on eri küsimused.
+
+---
+
+# VIII. Ajalugu ja kontekst
+
+## 1. Tekst, omistamine ja ajaloolised kihistused
+
+Teose *The Kybalion* tiitellehel on autoritena märgitud „Three Initiates“ ning esitatud 1908. aasta autoriõiguse märge. Teost seostatakse sageli William Walker Atkinsoniga, kuid pseudonüümne autorimärge üksi ei tõesta seda omistust. Project Gutenbergi e-raamat 14209 põhineb hilisemal, 1912. aasta trükil ning sisaldab selle autoriõiguse ja levitamise teavet; raamatu lõpus olev täielik transkriptsioon järgib seda allikat, mitte kontrollitud võrdlust esmatrükiga.
+
+Raamatu muistset hermeetilist tausta tuleb eristada teksti enda ajaloost. Hermes Trismegistos on sünkreetiline kuju, mis seostub Hermese ja Thothiga ning kreeka-egiptuse maailmas loodud kirjutiste kogumiga. *Corpus Hermeticum* ei ole sama teos mis *The Kybalion*. Smaragdtahvel on eraldi hermeetiline tekst, millel on keerukas pärimuslugu. Seotud fraasid ja ideed võivad pärineda 1908. aastast varasemast ajast, tõestamata siiski, et Kybalioni täpne seitsme põhimõtte ülesehitus oleks antiikne.
+
+Fraasi „nagu ülal, nõnda ka all“ seostatakse Smaragdtahvli tõlgete ja tõlgendustega. 1908. aasta raamat tõendab selle fraasi kasutamist selles raamatus, mitte fraasi esmakasutust ega otsest pärimusliini kõigi hilisemate süsteemideni, kus sarnane motiiv esineb. Ajaloolise esmasuse hindamiseks on vaja dateeritud allikat, tähelepanu tõlkevalikutele ning vahet täpse sõnastuse ja üldise sarnasuse vahel.
+
+Seetõttu saab kindlalt väita vaid järgmist:
+
+- Siin esitatud tekst tunnistab seitsme põhimõtte loendi Kybalioni õpetuseks, mis omistatakse hermeetilisele tarkusele.
+- Raamat on tänapäevane teos, mille ilmumisaastaks peetakse tavaliselt 1908. aastat.
+- Vanemad hermeetilised kirjutised ja motiivid on olemas, kuid see ei tee konkreetsest Kybalioni raamatust antiikset allikat.
+- Sarnasus Laegna, taoismi, I Chingi, India traditsioonide või teaduslike ideedega ei tõesta iseenesest laenamist, ühist päritolu ega etteennustamist.
+
+Autori mälestus, et ta kohtas sarnast lõiku mõnes Augustinusega või mõne teise klassikalise autoriga seotud vanas mahukas teoses, on väärt uurimisvihje, kuid sellest ei piisa teose tuvastamiseks ega sõnastuse dateerimiseks. Omistamiseks on vaja pealkirja, väljaannet, täpset lõiku ja kontrollitavat allikat. Mälestust tasub uurida, kuid seda tuleb nimetada mälestuseks, mitte pärimuse tõendiks.
+
+Tehisintellekti loodud ajalookokkuvõtted võivad aidata uurimisküsimusi leida, kuid võivad eri ajaloosündmused kokku suruda. Väited, et kindlad keskaegsed mungad uurisid just Smaragdtahvlit, et üks fraas oli kogu lääne alkeemia ainus alus või et hilisem usukogukond tunnustas ametlikult kindlat õiguslikku staatust, vajavad konkreetseid ajaloo- või õigusallikaid. Näiteks Ficino renessansiaegne *Corpus Hermeticumi* tõlge puudutab seda tekstikogu, mitte automaatselt Smaragdtahvlit ega 1908. aasta *The Kybalioni*. Seetõttu käsitleb see väljaanne keskaja ja katoliikluse retseptsiooni puudutavaid üldväiteid uurimisküsimustena, kuni need on sõltumatult dokumenteeritud.
+
+## 2. Teaduslike võrdluste kronoloogia
+
+Kybalioni teaduslikud selgitused kuuluvad oma aega. Tänapäevastena kõlavatel mõistetel on oma ajalugu:
 
 | Teema | Ajalooline orientatsioon | Mida võrdlus ei näita |
 |---|---|---|
-| Eeter ja vibratsioonid | Raamat kasutab eterit ja laia vibratsiooni keelt, mis on tavaline tema intellektuaalses keskkonnas.. | See ei ole praegune raamistik elektromagnetilise laienemise või osakeste füüsika jaoks. |
-| Energiakvant | Plancki töö energiakvantite kohta pärineb aastast 1900.. | Sõna "vibratsioon" Kybalion ei tulene kvantteooria. |
-| Valguskvant | Einsteini 1905. aasta paberiga arendati valguse kvantargument. | Metafüüsiline analoogia ei ole paberi teooria ega tõendid. |
-| Materjali laine | de Broglie'i aine-laine ettepanek pärineb 1924. aastast, hiljem kui Kybalion. | Sarnaste laevade keelt ei näita, et raamat seda ennustas. |
-| Massi-energia suhe | Einsteini 1905. aasta kirjas kehasse inertsia ja energia kohta on mass-energeetika ekvivalentsuse väljatöötamine. | $E_0=mc^2$ ei kinnita, et mass ja energia on lihtne paar vastuseid või et järgib Laegna oktaavi seadus. |
-| Optiline holograafia | Gabor arendas holograafilist meetodit 20. sajandil ja sai 1971. aastal Nobeli füüsika auhinna. | Optiline holograafia ei tõenda, et iga osa süsteemist sisaldab kogu. |
+| Eeter ja võnkumine | Raamat kasutab eetri ja üldise võnkumise sõnavara, mis oli levinud selle aja mõttevooludes. | See ei ole tänapäevane elektromagnetismi ega osakestefüüsika käsitlus. |
+| Energiakvandid | Plancki töö energiakvantidega pärineb aastast 1900. | Kybalioni sõna „vibratsioon“ ei tähenda, et raamat tuletas kvantteooria. |
+| Valguskvandid | Einstein arendas valguskvandi käsitlust 1905. aasta artiklis. | Metafüüsiline analoogia ei ole selle artikli teooria ega tõendusmaterjal. |
+| Ainelained | de Broglie esitas ainelainete hüpoteesi 1924. aastal, pärast Kybalioni ilmumist. | Sarnane laineterminoloogia ei näita, et raamat seda ette ennustas. |
+| Massi ja energia seos | Einsteini 1905. aasta artikkel keha inertsi ja energiasisalduse kohta on oluline samm massi ja energia samaväärsuse kujunemisel. | Valem $E_0=mc^2$ ei tõesta, et mass ja energia oleksid lihtsad vastandid või et sellest järelduks Laegna oktaaviseadus. |
+| Optiline holograafia | Gábor töötas holograafilise meetodi välja 20. sajandil ning pälvis 1971. aastal Nobeli füüsikaauhinna. | Optiline holograafia ei tõesta, et iga süsteemi osa sisaldaks tervikut. |
 
-Massi ja energia vaheline suhe on suhteliselt täpne, kuid see ei ole lihtne vastandamine: puhkeaine energia on seotud puhkeaine mass, ja kogu energia sõltub süsteemist ja võrdlusraamistikust. Samamoodi ühinevad ruumi ja aeg ruumi-ajamudel, mitte toimima metafüüsiliste vastaste parina. Need on näited, kus kaasaegsed võrrandad parandavad, mitte lihtsalt kinnitavad vanat sõnavara.
+Relatiivsusteoorias on massi ja energia seos täpselt määratletud, kuid need ei ole lihtsad vastandid: puhkeenergia seostub puhkemassiga ning koguenergia sõltub süsteemist ja taustsüsteemist. Ka ruum ja aeg ühendatakse aegruumi mudelites, mitte ei käsitleta neid metafüüsiliste vastanditena. Need näited näitavad, kuidas tänapäevased võrrandid täpsustavad vana sõnavara, mitte ei kinnita seda lihtsalt.
 
-## 3. Milline ajalooline sarnasus võib ja ei saa teha
+## 3. Ajaloolise sarnasuse võimalused ja piirid
 
-Võrreldlik uuring on väärtuslik, kui ta küsib, kuidas erinevad traditsioonid korraldavad sarnased küsimused. Sarnasus võib soovitada uurimistöö teed: võrrelda tekste, kuupäevad, mõisteid, tõlkeid, tavasid ja konteksti..
+Võrdlev uurimine on väärtuslik, kui see küsib, kuidas eri traditsioonid sarnaseid küsimusi korraldavad. Sarnasus võib anda lähtekoha uurimiseks: võrrelda tekste, kuupäevi, mõisteid, tõlkeid, tavasid ja kontekste. Üksnes sarnasus ei tõesta samasust ega pärimuslikku ülekannet. Näiteks „mõlemad käsitlevad polaarsust“ on alles lähtekoht; edasi tuleb võrrelda termini tähendust ja ajaloolist kasutust.
 
-Sama distsipliin kehtib ka Laegna'le. Moodne kaardistamine võib olla loominguliselt viljakas, kuid jääb kaasaegseks kaardistamiseks. See võib säilitada autori kavandatud struktuuri, pakkuda uut mudelit ja kutsuda empiirilisi küsimusi, ilma et see oleks tagasiulatuvalt seotud Hermesiga või Kybalioni autoritega..
+Sama uurimisdistsipliin kehtib Laegna kohta. Tänapäevane seostus võib olla loominguliselt viljakas, jäädes siiski tänapäevaseks tõlgenduseks. See võib säilitada autori kavandatud struktuuri, pakkuda uut mudelit ja avada empiirilisi küsimusi, omistamata seda tagantjärele Hermesele või Kybalioni autoritele.
 
 ---
 
-# IX. Lugemisjuhid, sõnastik ja viited
+# IX. Lugemisjuhend, sõnastik ja viited
 
-## 1. soovitatud lugemisvõimalused
+## 1. Soovituslikud lugemisteed
 
-| Lugeja eesmärk | Eelnõu |
+| Lugeja eesmärk | Soovituslik lugemistee |
 |---|---|
-| Esimene lugemine | Seitse põhimõtet → "Kõik" → "Kõik" kõiges → praktiline süntees |
-| Laegna/SpiReason ühendused | Z/X/Y → sfäärid ja skaalid → tervik / osa → polarsus ja rütm → põhjuslikkus ja eesmärk |
-| Teaduse ja kriitika | I osa kaasaegsed mudelid → tähelepanelikud omadused → teaduslik kronoloogia → peatükki- peatükki sätted |
-| Ajaloolised uuringud | I peatükk ja allikate raamistik → ajalugu ja kontekst → seotud põhiallikad |
-| Mudelite ehitamine | Määrake ulatus → täpsustage muutujad ja üksused → kirjutage võrrandid → identifitseerige katsed ja vastanäited |
+| Esmakordne lugeja | Seitse põhimõtet → „Kõik“ → „Kõik kõiges“ → praktiline süntees |
+| Laegna ja SpiReasoni seosed | Z/X/Y → sfäärid ja skaalad → tervik ja osa → polaarsus ja rütm → põhjuslikkus ja eesmärk |
+| Teaduslik käsitlus ja kriitika | I osa tänapäevased mudelid → vaadeldavad tunnused → teaduse ajalooline ajajoon → peatükkide toimetuslikud seisukohad |
+| Ajaloo uurimine | I peatükk ja allikate käsitlus → ajalugu ja kontekst → seotud esmased allikad |
+| Mudelite loomine | Määra käsitlusala → täpsusta muutujad ja ühikud → kirjuta võrrandid → sõnasta katsed ja vastunäited |
 
-## 2. Kompaktne sõnastik
+## 2. Lühisõnastik
 
-- **Axiom:** Kui seda nimetatakse aksiomiks, ei muuda see eksperimentaalselt tõestatud seaduseks..
-- **Korrespondents:** Projekteeritud suhted tasandite, domeenide või struktuuride vahel..
-- **Tõendid:** Väite kohta tehtud tähelepanek või tulemus, mida tõlgendatakse selle meetodi, ebakindluse ja piirangutega.
-- **sagedus:** Määratud perioodilise protsessi kiirus, mõõdetud pöördväärtuses.
-- **Ermeetiline:** Seotud ajalooliste hermeetiliste traditsioonidega; terminit ei tohiks kasutada selleks, et tähendada, et iga kaasaegne töö, mis väidab, et hermeetiline autoriteet on iseenesest iidse.
-- **Hologramm:** Optikas on metoodika lainevoolse teabe salvestamiseks ja rekonstruerimiseks. Laiemad kasutusviisid on analoogiad, välja arvatud juhul, kui koodamine, rekonstruktsioon ja viga on määratletud.
-- **Laegna:** Autori arenev kontseptsiooniline ja matemaatiline raamistik, mida kasutatakse siin esitatud tõlgendustes..
-- **Plane / sfäär:** Mõiste Kybalioni metafüüsilisest sõnavarast või hilisemate mudelite kirjelduse tasemest..
-- **Skala / oktaav:** Taseme või suuruse muutus..
-- **Kõik:** Kybalioni termin lõpliku reaalsuse kohta..
-- **Teorem:** Matemaatikas tõestati definitsioonidest ja eeldustest tulemus..
-- **Topoloogia:** Toopoloogiline analoogia ei tõenda füüsilist kuju ega struktuuri.
+- **Aksioom:** Kindlas süsteemis lähte-eeldusena omaks võetud väide. Aksioomiks nimetamine ei muuda seda katseliselt kinnitatud loodusseaduseks.
+- **Vastavus:** Eeldatav seos tasandite, valdkondade või struktuuride vahel. Kontrollitav vastavus peab määratlema teisenduse ja omaduse, mis peaks selle käigus säilima.
+- **Tõendusmaterjal:** Väitega seotud vaatlus või tulemus, mida hinnatakse koos meetodi, mõõtemääramatuse ja piirangutega.
+- **Sagedus:** Määratletud perioodilise protsessi kordumiskiirus, mida mõõdetakse aja pöördväärtuses.
+- **Hermeetiline:** Ajalooliste hermeetiliste traditsioonidega seotud. Seda sõna ei tohiks kasutada vihjamaks, et iga tänapäevane hermeetilisele autoriteedile viitav teos on ise muistne.
+- **Hologramm:** Optikas meetod lainefrondi teabe salvestamiseks ja taastamiseks. Laiem kasutus on analoogiline, kui kodeerimine, taastamine ja viga pole määratletud.
+- **Laegna:** Autori arenev mõisteline ja matemaatiline raamistik, nagu seda siinsetes tõlgendustes kasutatakse. Selle tähised ja tehted vajavad eraldi määratlusi ega ole standardne füüsikateaduse tähistus.
+- **Tasand / sfäär:** Kybalioni metafüüsilise sõnavara või hilisema mudeli kirjeldustasandi mõiste. See ei tähista automaatselt sõna-sõnalt füüsilist piirkonda.
+- **Skaala / oktaav:** Taseme või suurusjärgu muutus. Määratleda tuleb suhe, alus ja suurus, mida võrreldakse.
+- **Kõik:** Kybalioni mõiste ülima reaalsuse kohta. Selles väljaandes pole selle metafüüsiline tähendus empiiriliselt mõõdetav muutuja.
+- **Teoreem:** Matemaatikas tulemus, mis on tõestatud määratluste ja eelduste põhjal. Sõna laiem kasutus Laegna tekstides ei muuda seda matemaatilist standardit.
+- **Topoloogia:** Matemaatika haru, mis uurib pideva teisenduse käigus säilivaid omadusi. Topoloogiline analoogia ei tõesta füüsilist kuju ega struktuuri.
 
-## 3. Nõude loetelu protokolli
+## 3. Väidete hindamise juhend
 
-Mis tahes avalduse kohta selles raamatus, küsi:
+Selle raamatu mis tahes väite puhul küsi:
 
-1. Kes seda ütleb: 1908. aasta tekst, materjalide autor, Laegna tõlkija või teaduslik allikas?
-2. Milline väide see on: ajalooline raport, metafüüsiline ettepanek, määratlus, matemaatiline identiteet, analoogia, hüpotees või empiiriline tulemus?
-3. Milline on selle ulatus: objekt, muutujad, skaalid, üksused, kuupäevad ja piirid?
-4. Millised tõendid võiksid muuta hindamist ja millised tähelepanekud arvestaksid selle vastu?
-5. Mida tulemused ei näita? Kas eelkõige on diagrammi, koodi simulatsiooni, matemaatilise mudeli või sõnalise sarnasuse mõistmine loodusest mõõdetud omaduseks??
+1. Kes seda väidab: 1908. aasta tekst, materiaalse vaste autor, Laegna tõlgendaja või teadusallikas?
+2. Mis liiki väide see on: ajalookirjeldus, metafüüsiline seisukoht, määratlus, matemaatiline samasus, analoogia, hüpotees või empiiriline tulemus?
+3. Mis on väite käsitlusala: objekt, muutujad, skaalad, ühikud, kuupäevad ja piirid?
+4. Milline tõendusmaterjal võiks hinnangut muuta ja milline vaatlus läheks väitega vastuollu?
+5. Mida tulemus ei näita? Kas diagrammi, koodi simulatsiooni, matemaatilist mudelit või sõnalist sarnasust peetakse ekslikult looduse mõõdetud omaduseks?
 
-Kui eristamine ei ole ilmne, kasutage järgmisi märgiseid:
+Kui väite liik pole ilmne, kasuta järgmisi märgiseid:
 
-- **[TEKST]** Allikas ütleb seda nimega peatükis.
-- **[AJALUGU]** Aegne tunnistaja toetab avaldamise, varasemate tekstide või teaduslike arengute väidet.
-- **[AUTORI TÕLGENDUS]** See on Laegna/SpiReason lugemine..
-- **[ANALOOGIA]** Võrreldatakse kahte ideed; identiteedi või tuletise ei kinnitata.
-- **[MATEMAATILINE SAMASUS]** Tulemus tuleneb esitatud määratlustest ja oletustest.
-- **[HÜPOTEES]** Väide on piisavalt konkreetne, et tekitada tähelepanekuid, mis võiksid seda toetada või nõrgendada..
-- **[TÕENDUSMATERJAL]** Hüpoteesi ja selle meetodi ja piirangute kohta on esitatud tähelepanek..
-- **[AVATUD / METAFÜÜSILINE]** Ükski diskrimineeriv empiiriline katse ei ole täpsustatud.
-- **[INSENERTEHNILINE  -  VALIDEERIMATA]** Ettepanek ei vasta sõltumatule kontrolli- ja ohutusnõuetele praktilise või ohutuskriitilise kasutamise jaoks.
+- **[TEKST]** Allikas ütleb seda nimetatud peatükis.
+- **[AJALUGU]** Dateeritud allikas toetab väidet ilmumise, varasemate tekstide või teaduse arengu kohta.
+- **[AUTORI TÕLGENDUS]** See on Laegna/SpiReasoni tõlgendus.
+- **[ANALOOGIA]** Kaht ideed võrreldakse, kuid neid ei samastata ega väideta, et üks tuleneb teisest.
+- **[MATEMAATILINE SAMASUS]** Tulemus järeldub esitatud määratlustest ja eeldustest.
+- **[HÜPOTEES]** Väide on piisavalt konkreetne, et sellest saaks tuletada seda toetavaid või nõrgendavaid vaatlusi.
+- **[TÕENDUSMATERJAL]** Esitatud on hüpoteesiga seotud vaatlus ning kirjeldatud meetodit ja piiranguid.
+- **[AVATUD / METAFÜÜSILINE]** Eristavat empiirilist katset pole määratletud.
+- **[INSENERTEHNILINE - VALIDEERIMATA]** Ettepanek pole läbinud praktiliseks või ohutuskriitiliseks kasutamiseks vajalikku sõltumatut kontrolli ega ohutushindamist.
 
-Ärge vaikselt edastage [ANALOOGIA] Teiseks [TÕENDUSMATERJAL]. Matemaatiline tõend kinnitab tulemuse oma eelduste alusel; see ei kinnita automaatselt, et eeldused kirjeldavad füüsilist universumi..
+Ära tõsta [ANALOOGIAT] vaikimisi [TÕENDUSMATERJALIKS]. Matemaatiline tõestus kinnitab tulemust eelduste piires; see ei tõesta automaatselt, et eeldused kirjeldavad füüsilist universumit. Simulatsioon näitab rakendatud reeglite ja sisendite tagajärgi, mitte sõltumatut tõendusmaterjali nende reeglite paikapidavuse kohta.
 
-## 4. Kompaktne katsematriis
+## 4. Lühike katsematriits
 
-| Eelnõu | Miinimumnõuded | Tõendid, mis seda toetavad. | Tulemus, mis nõrgendaks seda |
+| Ettepanek | Minimaalsed määratlused | Seda toetav tõendusmaterjal | Tulemus, mis ettepanekut nõrgendaks |
 |---|---|---|---|
-| Korrespondents erinevatel skaaladel | Nimetage kaal, muutus, invariant, domeen ja tolerans. | Sõltumatuid mõõtmisi säilitatakse kindlaksmääratud invariant eelnevalt deklareeritud sallivuses. | Mudeel kadub sõltumatu mõõtmise all või lihtsam mudel ennustab andmeid ka. |
-| Numbrimapid sageduse või lainepikkusega | Määrake kaardistamine, üksused, seadmed ja prognoositav väärtus. | Kalibreeritud mõõtmed vastavad sõltumatute uuringute uuele kvantitatiivsele ennustamisele. | Üksused ei ole koherentsed, stabiilne kaardistamine ei ilmne või mudel ei lisa ennustavat väärtust. |
-| Korduvad piirangud kirjeldavad materjali hierarhia | Määrake iga riiki matemaatilise objekti ja iga üleminek kaardi.. | Järjepidev mudel annab mõõdetavaid ennustusi, mis eristavad selle alternatiividest.. | Operatsioonid ei ole määratletud, kaardistused on üksteisele vastuolus või ükski tähelepanek ei saa diskrimineerida ettepanekut. |
-| Vaimse praktika muudab olukorda. | Märkida sekkumine, võrdleja, kinnitatud tulemus, ajaaeg ja segadused. | Enneaegselt registreeritud, koondatud tulemused näitavad olulise suuruse usaldusväärset mõju. | Efekt kadub pimedamise või replikatsiooni all või selgitatakse ootusega või eelarvamusega.. |
-| Rütm juhib individuaali või ühiskonda | Enne tulemuste uurimist identifitseerige ajajoon, tsükliperiood, amplituud, lähtelinn ja juhtumid.. | Peetud tähelepanekud näitavad stabiilset prognoositava paranemist mitte tsüklilisest lähtelinnast.. | Tsüklid sobivad tagasiulatuvalt, kuid nad ei ole valimis või ei lisa ennustavat väärtust. |
-| Karma on põhjuslik seadus. | Määratakse kindlaks mehhanism, muutujad, ajaaeg, tulemus ja vastumeelsus. | Reprodutseeritav põhjuslik ennustus ületab segamist ja valikut käsitlevate kontrollide. | Tulemused ei erine lähtelinnast või mehhanismi ei saa operatiivselt katsetada. |
-| Kosmiline mõistus või vaimne tasand on empiiriliselt reaalne | Ütle, millised erinevused on, kui väide on tõsi või vale. | Sõltumatuid vaatlejaid mõõdetakse korduvat ja diskrimineerivat tulemust. | Ükski tähelepanek ei erista väidet alternatiividest; see jääb pigem metafüüsiliseks kui väljakujunenud teaduslikuks.. |
-| Mudelit kohaldatakse kosmoselaevade või muude ohutuskriitiliste tööde suhtes | Esitatakse läbi vaadatud tuletisinstrumendid, kalibreeritud mõõtmised, ebakindluse eelarved, ebaõnnestumise analüüs ja sõltumatu insenerite valideerimine. | Tulemused esitatakse vastuvõetud lähtelinnadega ja vastavad kohaldatavatele ohutusnõuetele.. | Kõik lahendamata ebaõnnestumised, piiramatud ebakindlus või reproduktiivsuse puudumine. |
+| Vastavus eri skaalade vahel | Määra skaalad, teisendus, invariant, valdkond ja lubatud hälve. | Sõltumatud mõõtmised näitavad, et määratud invariant säilib eelnevalt kindlaks määratud hälbe piires. | Muster kaob sõltumatul mõõtmisel või ennustab andmeid sama hästi lihtsam mudel. |
+| Arvu seostamine sageduse või lainepikkusega | Määra seos, ühikud, mõõteriistad ja ennustatav väärtus. | Kalibreeritud mõõtmised kinnitavad sõltumatutes katsetes uut kvantitatiivset ennustust. | Ühikud ei sobitu, püsivat seost ei leita või mudel ei lisa ennustusvõimet. |
+| Korduvate piiride abil kirjeldatud aineline hierarhia | Määra iga tasand matemaatilise objektina ja iga üleminek teisendusena. | Kooskõlaline mudel annab mõõdetavaid ennustusi, mis eristavad seda alternatiividest. | Tehted on määratlemata, teisendused lähevad omavahel vastuollu või ükski vaatlus ei saa ettepanekuid eristada. |
+| Vaimne praktika muudab seisundit | Määra sekkumine, võrdlusrühm, valideeritud tulemusnäitaja, ajavahemik ja segavad tegurid. | Eelregistreeritud ja korratud katsed näitavad usaldusväärset, arvestatava suurusega mõju. | Mõju kaob pimendamisel või kordamisel või on seletatav ootuste või kallutatusega. |
+| Rütm juhib üksikisikut või ühiskonda | Määra enne tulemuste vaatamist aegrida, tsükli pikkus, amplituud, võrdlustase ja uuritavad juhtumid. | Väljaspool mudeli koostamiseks kasutatud andmeid näitavad vaatlused püsivat ennustuslikku paranemist võrreldes mittetsüklilise lähteprognoosiga. | Tsüklid sobituvad tagantjärele, kuid ei kehti uute andmete puhul ega paranda ennustusi. |
+| Karma toimib põhjusliku seadusena | Määra mehhanism, muutujad, ajaskaala, tulemus ja vastandolukord. | Korratav põhjuslik ennustus peab vastu segavate tegurite ja valikukallutatuse kontrollile. | Tulemus ei erine lähtetasemest või mehhanismi ei saa katseliselt määratleda. |
+| Kosmiline mõistus või vaimne tasand on empiiriliselt reaalne | Ütle, milline vaatlus oleks tõenäolisem, kui väide on tõene, ja milline siis, kui see on väär. | Sõltumatud vaatlejad mõõdavad korratavat ja eristavat tulemust. | Ükski vaatlus ei erista väidet alternatiividest; see jääb metafüüsiliseks, mitte teaduslikult kinnitatuks. |
+| Mudel sobib kosmoselendudeks või muuks ohutuskriitiliseks kasutuseks | Esita kontrollitud tuletused, kalibreeritud mõõtmised, mõõtemääramatuse eelarved, rikkestsenaariumide analüüs ja sõltumatu insenertehniline valideerimine. | Tulemused korduvad tunnustatud võrdlusmeetoditega ja vastavad kohaldatavatele ohutusnõuetele. | Lahendamata rikked, piiramata mõõtemääramatus või tulemuste korratavuse puudumine. |
 
-## 5. Edasine lugemine ja tsiteeritud allikad
+## 5. Lisalugemine ja viidatud allikad
 
-### Põhilised ja ajaloolised tekstid
+### Esmased ja ajaloolised tekstid
 
-- [The Kybalion  -  Project Gutenberg, eBook 14209](https://www.gutenberg.org/ebooks/14209), alla toodud täieliku teksti aluseks.
-- [The Kybalion  -  Wikisource](https://en.wikisource.org/wiki/The_Kybalion), peatükiühendusega, sealhulgas [Chapter II](https://en.wikisource.org/wiki/The_Kybalion/Chapter_2), [Chapter IV](https://en.wikisource.org/wiki/The_Kybalion/Chapter_4), [Chapter VII](https://en.wikisource.org/wiki/The_Kybalion/Chapter_7), [Chapter VIII](https://en.wikisource.org/wiki/The_Kybalion/Chapter_8), ja [Chapter XV](https://en.wikisource.org/wiki/The_Kybalion/Chapter_15).
-- [The Emerald Tablet](https://en.wikipedia.org/wiki/Emerald_Tablet)  -  sekundärne orientatsioon; konsulteerige filoloogiliste nõuete saamiseks teaduslike väljaannete ja tõlkehistoriatega.
-- [Encyclopaedia Britannica: Karma](https://www.britannica.com/topic/karma)  -  sissejuhatav ülevaade, mis ei asenda India traditsioonides esmane allikaid.
+- [The Kybalion — Project Gutenberg, e-raamat 14209](https://www.gutenberg.org/ebooks/14209), allikas, millel põhineb allpool esitatud täielik tekst.
+- [The Kybalion — Wikisource](https://en.wikisource.org/wiki/The_Kybalion), peatükkide kaupa, sealhulgas [Chapter II](https://en.wikisource.org/wiki/The_Kybalion/Chapter_2), [Chapter IV](https://en.wikisource.org/wiki/The_Kybalion/Chapter_4), [Chapter VII](https://en.wikisource.org/wiki/The_Kybalion/Chapter_7), [Chapter VIII](https://en.wikisource.org/wiki/The_Kybalion/Chapter_8) ja [Chapter XV](https://en.wikisource.org/wiki/The_Kybalion/Chapter_15).
+- [The Emerald Tablet](https://en.wikipedia.org/wiki/Emerald_Tablet) — sissejuhatav teisene allikas; filoloogiliste väidete kontrollimiseks tutvu teaduslike väljaannete ja tõlkelugudega.
+- [Encyclopaedia Britannica: Karma](https://www.britannica.com/topic/karma) — sissejuhatav ülevaade, mis ei asenda India traditsioonide esmaseid allikaid.
 
 ### Laegna ja SpiReason
 
-- [Laegna introduction](https://laegna.notaku.site/).
+- [Laegna sissejuhatus](https://laegna.notaku.site/).
 - [SpiReason](https://spireason.neocities.org/).
 - [LaeSpiEssentialTheorems](https://github.com/tambetvali/LaeSpiEssentialTheorems).
-- [ObsidianLaegna export](https://github.com/tambetvali/ObsidianLaegna31122025).
+- [ObsidianLaegna eksport](https://github.com/tambetvali/ObsidianLaegna31122025).
 - [LaeGOS-Drivers-LaeAutomate](https://github.com/tambetvali/LaeGOS-Drivers-LaeAutomate).
-- [The Kybalion source note in the Laegna export](https://github.com/tambetvali/ObsidianLaegna31122025/blob/main/Laegna/Sources/Kybalion%201b475bfc115480f987a4d4f65b0fe15b.md).
-- [The All: Chapters IV and VII note](https://github.com/tambetvali/ObsidianLaegna31122025/blob/main/Laegna/Sources/Kybalion%20-%20Chapter%204%20and%207%20The%20All%201b375bfc115480b8a1dad00e8792781e.md).
+- [Kybalioni lähteteksti märkus Laegna ekspordis](https://github.com/tambetvali/ObsidianLaegna31122025/blob/main/Laegna/Sources/Kybalion%201b475bfc115480f987a4d4f65b0fe15b.md).
+- [„The All“: IV ja VII peatüki märkus](https://github.com/tambetvali/ObsidianLaegna31122025/blob/main/Laegna/Sources/Kybalion%20-%20Chapter%204%20and%207%20The%20All%201b375bfc115480b8a1dad00e8792781e.md).
 - [The Power of Negative Thinking](https://github.com/tambetvali/LaeGOS-Drivers-LaeAutomate/blob/main/WebSites/SpireasonsMainWebsite/The%20Power%20of%20Negative%20Thinking.txt).
 - [Yin and Yang in Meditation](https://github.com/tambetvali/LaeGOS-Drivers-LaeAutomate/blob/main/WebSites/SpireasonsMainWebsite/Yin%20and%20Yang%20in%20Meditation.txt).
 - [Octave Counter](https://github.com/tambetvali/LaeGOS-Drivers-LaeAutomate/blob/main/WebSites/SpireasonsMainWebsite/Playground/OctaveCounter/spirit.html).
 - [Inference Counter](https://github.com/tambetvali/LaeGOS-Drivers-LaeAutomate/blob/main/WebSites/SpireasonsMainWebsite/Playground/InferenceCounter/numerodynamics.html).
-- [ConsciousWalk / Wu Wei material](https://github.com/tambetvali/LaeGOS-Drivers-LaeAutomate/blob/main/WebSites/LaeArve-main/LaeArve-main/Books/ConsciousWalk/Unrel/wuwei.md).
+- [ConsciousWalk / Wu Wei materjal](https://github.com/tambetvali/LaeGOS-Drivers-LaeAutomate/blob/main/WebSites/LaeArve-main/LaeArve-main/Books/ConsciousWalk/Unrel/wuwei.md).
 
-Need on sissepääsud lähemal lugemiseks, mitte kinnitused igale väitele sidustatud veebisaitidel..
+Need lingid on edasiseks uurimiseks, mitte heakskiit kõigile lingitud saitide väidetele. Repositooriumide sisu ja veebilehed võivad muutuda; ükski link ei tähenda, et selle iga haru, lehekülge või väidet oleks käesoleva väljaande jaoks ammendavalt kontrollitud.
 
-### Teaduslikud viited
+### Teadusviited
 
-- Einstein, A. (1905), "Kas keha inertsia sõltub selle energia sisaldusest?" [DOI: 10.1002/andp.19053231314](https://doi.org/10.1002/andp.19053231314).
-- [Nobel Prize: Max Planck](https://www.nobelprize.org/prizes/physics/1918/planck/facts/).
-- [Nobel Prize: Albert Einstein](https://www.nobelprize.org/prizes/physics/1921/einstein/facts/).
-- [Nobel Prize: Louis de Broglie](https://www.nobelprize.org/prizes/physics/1929/broglie/facts/).
-- [Nobel Prize: Dennis Gabor](https://www.nobelprize.org/prizes/physics/1971/gabor/facts/).
-- [CERN: The Standard Model](https://home.cern/science/physics/standard-model).
-- [NASA: Universe](https://science.nasa.gov/universe/).
-- [OpenStax Biology 2e: The Science of Biology](https://openstax.org/books/biology-2e/pages/1-1-the-science-of-biology).
+- Einstein, A. (1905), „Does the Inertia of a Body Depend Upon Its Energy-Content?“ [DOI: 10.1002/andp.19053231314](https://doi.org/10.1002/andp.19053231314).
+- [Nobeli preemia: Max Planck](https://www.nobelprize.org/prizes/physics/1918/planck/facts/).
+- [Nobeli preemia: Albert Einstein](https://www.nobelprize.org/prizes/physics/1921/einstein/facts/).
+- [Nobeli preemia: Louis de Broglie](https://www.nobelprize.org/prizes/physics/1929/broglie/facts/).
+- [Nobeli preemia: Dennis Gabor](https://www.nobelprize.org/prizes/physics/1971/gabor/facts/).
+- [CERN: standardmudel](https://home.cern/science/physics/standard-model).
+- [NASA: universum](https://science.nasa.gov/universe/).
+- [OpenStax Biology 2e: bioloogiateadus](https://openstax.org/books/biology-2e/pages/1-1-the-science-of-biology).
 
-Need viited toetavad orientatsiooni ja faktilist konteksti..
-
----
-
-# X. Lõpuks: säilitada küsimus, parandada meetodit
-
-Kõnealune väärtus *Kybalion* ei sõltu sellest, kas iga lause on kaasaegne teadus või et selle vana-hermeetiline raamistik on tõestatud ajalugu. Selle kompaktsed põhimõtted kutsuvad üles püsivaid küsimusi ühtsuse, vastavuse, muutuse, vastuse, põhjuslikkuse, sündmuse ja osade ja tervikke vaheliste suhete kohta. Nende väärtus kui nõuete võib säilitada, kui selgitusi uuritakse kriitiliselt.
-
-Allikas võib jääda vanaks, sealhulgas tema keel, vigu, metaforid ja ajalooline atmosfäär. Autori materiaalsed vastaspooled ja Laegna/SpiReason tõlgendused võivad jääda loominguliseks ja läbivaatamiseks avatud. Matemaatilised mudelid võivad teha eeldusi eksplisiid ja tuletada tagajärgi. Empiirilised väited võivad katsetada vaatlustega. Metafüüsilised küsimused võivad jääda avatud, kui ei ole täpsustatud diskrimineerivat testi..
-
-Need lähenemisviisid ei pea konkureerima ühe staatuse nimel.:
-
-- Materiaalistlik kirjeldus suudab jälgida füüsilist teavet ja jälgitavaid protsesse, ilma et väita, et mõõdab lõpliku olemuse..
-- Laegna mudel suudab korraldada ulatusi, märke, suhteid ja võimalikke muutumisi, avaldades samal ajal oma määratlusi ja piire.
-- Tänapäeva teaduslik raamat võib kontrollida mõõdetavaid hüpoteesse, ilma et teeskleks, et iga tähendusrikka küsimus on juba lahendatud.
-- Ajalooline lugemine võib austada vanemaid traditsioone, eristades samal ajal nende tekste, kuupäevi, tõlke ja mõjuvõimu väiteid.
-
-Keskne distsipliin on öelda, millist sorti avaldust tehakse. Hoidke, mida allikas ütleb; nimetage, mida hilisem autor soovitab; tõestage ainult seda, mis tuleneb definitsioonidest; proovige, mida saab proovida; ja ärge sundige lahendamata vaimset küsimust varajassele teaduslikule järeldusele..
-
-**Loe allikas avalikult, tõlge hoolikalt, proovige, mida saab proovida, jäta lahendamata, ausalt lahendamata..**
+Need viited annavad taustainfot ja aitavad kontrollida fakte. Need ei kinnita raamatu metafüüsilisi väiteid ega Laegna hüpoteese.
 
 ---
 
-# XI. Allikas, atribuutsioon ja õigused
+# X. Kokkuvõte: säilita küsimus, täiusta meetodit
 
-Citatsioonid ja allikapital on esitatud *Kybalion*, ei ole tõestatud vanad sõnad Hermes. 1908. aasta pealkirja lehekülg on Three Initiates; täielik allikas, mis on edasi toodud, on Project Gutenberg eBook 14209 ja peegeldub selle 1912. aasta trükist. Täpset punktuaati, tipograafia ja variante tuleb kontrollida enne diplomaatilise transkriptsiooni nõude esitamist konkreetse väljaandega.
+*The Kybalioni* väärtus ei sõltu sellest, et iga lause oleks tänapäevane teadus, ega sellest, et raamatu muistne-hermeetiline taust oleks tõestatud ajalugu. Selle kokkuvõtlikud põhimõtted kutsuvad järjekindlalt uurima ühtsust, vastavust, muutumist, vastandlikkust, põhjuslikkust, loomist ning osade ja tervikute suhteid. Neid küsimusi esitava teksti väärtust saab säilitada, uurides samal ajal kriitiliselt selle seletusi.
 
-Allikaseksti, autori materjalide vastavad, Laegna tõlgendused ja redaktorlikud selgitused on erinevad päritolud ja ei tohiks anda ühtegi üldist autoriõigust ega litsentsi. Gutenbergi levitamise teade ja litsents säilitatakse selle reproduktiivses tekstis. Scan, transkriptsioon või kaasaegne väljaanne võib kandma erilisi tingimusi. Traditsiooni austatav kohtlemine ja hoolikast ajalooline atribuutsioon on kooskõlas juriidilise analüüsiga; mitte ükski ei asenda kohaldatavate tingimuste ja jurisdiktsiooni kontrollimist. Käesolev raamat ei anna õigusi kolmandate isikute materjalidele ega anna juriidilisi nõuandeid.
+Algteos võib jääda oma ajastu teoseks koos oma keele, vigade, metafooride ja ajaloolise õhustikuga. Autori käsitlus ainelisest vastavusest ning Laegna/SpiReasoni tõlgendused võivad jääda loovaks ja parandustele avatuks. Matemaatilised mudelid saavad teha eeldused selgesõnaliseks ja tuletada neist tagajärgi. Empiirilisi väiteid saab võrrelda vaatlustega. Metafüüsilised küsimused võivad jääda avatuks, kui pole määratletud katset, mis eristaks võimalikke vastuseid.
+
+Need lähenemisviisid ei pea võistlema ühe ja sama staatuse nimel:
+
+- Ainelise kirjeldusega saab jälgida füüsilist teavet ja vaadeldavaid protsesse, väitmata, et mõõdetakse ülimat olemust.
+- Laegna mudel saab korrastada käsitlusvaldkondi, tähiseid, seoseid ja võimalikke teisendusi, tuues ühtlasi välja oma määratlused ja piirid.
+- Tänapäevane teaduskäsitlus saab mõõdetavaid hüpoteese kontrollida, teesklemata, et kõik tähenduslikud küsimused on juba lahendatud.
+- Ajalooline käsitlus saab vanemaid traditsioone austada, eristades samal ajal nende tekste, dateeringuid, tõlkeid ja mõju kohta esitatud väiteid.
+
+Kõige olulisem on nimetada, mis liiki väitega on tegemist. Säilita allika sõnastatu; ütle selgelt, mida pakub hilisem autor; tõesta ainult seda, mis tuleneb määratlustest; kontrolli seda, mida saab kontrollida; ning ära sunni lahendamata vaimset küsimust ennatlikuks teaduslikuks järelduseks. Mudel ei tugevne liialdatud väidetest, vaid sellest, et näitab täpselt oma ulatuse piire ja seda, millised tõendid võiksid neid nihutada.
+
+**Loe algteksti avatud meelega. Tõlgenda hoolikalt. Kontrolli seda, mida saab kontrollida. Jäta lahendamata küsimus ausalt avatuks.**
 
 ---
 
-# XII. Originaal *Kibalion*: täielik allikasteksti
+# XI. Allikas, omistamine ja õigused
 
-Seejärel on projekt Gutenbergi e-raamatu 14209 täielik tekst, mis on toodetud selle plain-text väljaandes. Gutenbergi fail identifitseerib raamatut kui kolmest alustatud ja sisaldab 1912. aasta autoriõiguse avaldust..
+Tsitaadid ja allikapeatükid on esitatud *The Kybalioni* tekstina, mitte Hermes Trismegistose kontrollitud muistsete sõnadena. 1908. aasta tiitellehel omistatakse teos kolmele initsiaadile; järgnevalt esitatud täielik lähtetekst pärineb Project Gutenbergi e-raamatust 14209 ja põhineb 1912. aasta trükil. Enne väidet, et tegemist on konkreetse väljaande diplomaatilise transkriptsiooniga, tuleb kontrollida kirjavahemärke, tüpograafiat ja tekstivariante selle väljaande järgi.
 
-Gutenbergi e-raamatu enda levitamise teatis ja litsentsingimused on lisatud allpool esitatud allikate tekstiga..
+Algtekst, autori käsitlus ainelisest vastavusest, Laegna tõlgendused ja toimetuslikud selgitused on eri päritolu ning neile ei tohiks omistada üht ühist autorlust ega litsentsi. Project Gutenbergi levitamisinfo ja litsents on säilitatud selle reprodutseeritud tekstis. Skaneeringul, transkriptsioonil või tänapäevasel väljaandel võivad olla eraldi tingimused. Traditsiooni austav käsitlus ja hoolikas ajalooline omistamine sobivad kokku õigusliku analüüsiga; kumbki ei asenda kohaldatavate tingimuste ja jurisdiktsiooni kontrollimist. See raamat ei anna õigusi kolmandate isikute materjalidele ega kujuta endast õigusnõu.
 
-> **Keelemärkus.** Järgnev Kybalioni täielik lähtetekst ja Project Gutenbergi levitamis- ning litsentsiteave on säilitatud inglise keeles, et algallikas oleks kontrollitav.
+---
+
+# XII. *Kybalioni* algtekst: täielik allikatekst
+
+Järgneb Project Gutenbergi e-raamatu 14209 täielik tekst, mis on võetud selle lihttekstiväljaandest. Gutenbergi fail omistab raamatu kolmele initsiaadile ja sisaldab 1912. aasta autoriõiguse märget. Teost dateeritakse tavaliselt 1908. aastaga; käesolevat transkriptsiooni ei esitata kontrollitud esmatrüki skaneeringu ega selle trüki diplomaatilise transkriptsioonina.
+
+Gutenbergi e-raamatu enda levitamisinfo ja litsentsitingimused on lisatud allpool olevale lähtetekstile. Algtekst ja selle ajaloolised väited tuleb hoida lahus I–XI jaotise kommentaaridest.
+
+> **Keelemärkus.** Järgnev Kybalioni täielik lähtetekst ning Project Gutenbergi levitamis- ja litsentsiteave on säilitatud inglise keeles, et allikat saaks kontrollida.
 
 ```text
 The Project Gutenberg eBook of The Kybalion

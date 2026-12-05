@@ -10,9 +10,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-import ctranslate2
 import pymupdf
-import sentencepiece as spm
 import mistune
 from bs4 import BeautifulSoup
 from weasyprint import HTML
@@ -218,6 +216,9 @@ def split_text(text: str, limit: int = 550) -> list[str]:
 
 
 def translate_markdown(text: str, locale: dict) -> str:
+    import ctranslate2
+    import sentencepiece as spm
+
     lines = text.splitlines()
     model_root = Path(locale["model"])
     tokenizer = spm.SentencePieceProcessor(
@@ -560,8 +561,9 @@ a{{color:#245c72;text-decoration:none}}
 .content p{{margin:0 0 .11in;orphans:3;widows:3}}.content ul,.content ol{{padding-left:.24in;margin:.06in 0 .13in}}
 .content li{{margin:0 0 .035in}}.content blockquote{{margin:.11in 0 .16in;padding:.1in .14in;border-left:2.2pt solid #ad7b28;background:#f7f3e8;break-inside:auto}}
 .content blockquote p:last-child{{margin-bottom:0}}.content strong{{color:#1f4e5f}}
-.content table{{border-collapse:collapse;width:100%;margin:.12in 0 .18in;font-size:8.3pt}}
-.content th,.content td{{border-bottom:.5pt solid #d5c8a9;padding:.045in .06in;vertical-align:top}}
+.content table{{border-collapse:collapse;width:100%;table-layout:fixed;margin:.12in 0 .18in;font-size:8.3pt;text-align:left;hyphens:auto}}
+.content tr{{break-inside:avoid;page-break-inside:avoid}}
+.content th,.content td{{border-bottom:.5pt solid #d5c8a9;padding:.045in .06in;vertical-align:top;text-align:left}}
 .content th{{color:#1f4e5f;font-family:"DejaVu Sans",sans-serif;text-align:left}}
 .content pre{{white-space:pre-wrap;overflow-wrap:anywhere;font:9pt/1.35 "DejaVu Serif",serif;margin:.1in 0}}
 .content code{{font:8.3pt "DejaVu Sans Mono",monospace}}
@@ -583,6 +585,39 @@ a{{color:#245c72;text-decoration:none}}
 
 
 requested = set(sys.argv[1:])
+if "--render-only" in requested:
+    requested.remove("--render-only")
+    selected = False
+    for locale in LOCALes:
+        if requested and locale["code"] not in requested:
+            continue
+        selected = True
+        stem = ROOT / f"SpiReason-Kybalion-CoPilot-{locale['code']}"
+        markdown_path = stem.with_suffix(".md")
+        if not markdown_path.is_file():
+            raise FileNotFoundError(markdown_path)
+        translated = markdown_path.read_text(encoding="utf-8")
+        pages, extracted = render_pdf(
+            translated, locale, stem.with_suffix(".pdf")
+        )
+        if pages < 50 or len(extracted) < 100_000:
+            raise RuntimeError(
+                f"{locale['code']} PDF appears incomplete: {pages} pages, "
+                f"{len(extracted)} extracted characters"
+            )
+        if "THE KYBALION" not in extracted and "Kybalion" not in extracted:
+            raise RuntimeError(f"{locale['code']} PDF is missing the source title")
+        if "*** START OF THE PROJECT GUTENBERG EBOOK THE KYBALION ***" not in extracted:
+            raise RuntimeError(f"{locale['code']} PDF is missing its English appendix")
+        print(
+            f"{stem.name}.pdf: {pages} pages, "
+            f"{stem.with_suffix('.pdf').stat().st_size:,} bytes",
+            flush=True,
+        )
+    if not selected:
+        raise ValueError(f"No matching locale code: {', '.join(sorted(requested))}")
+    raise SystemExit(0)
+
 for locale in LOCALes:
     if requested and locale["code"] not in requested:
         continue
