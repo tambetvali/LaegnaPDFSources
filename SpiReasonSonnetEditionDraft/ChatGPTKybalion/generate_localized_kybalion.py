@@ -172,6 +172,7 @@ const {TeX}=require('mathjax-full/js/input/tex.js');
 const {SVG}=require('mathjax-full/js/output/svg.js');
 const {liteAdaptor}=require('mathjax-full/js/adaptors/liteAdaptor.js');
 const {RegisterHTMLHandler}=require('mathjax-full/js/handlers/html.js');
+require('mathjax-full/js/input/tex/ams/AmsConfiguration.js');
 const adaptor=liteAdaptor();
 RegisterHTMLHandler(adaptor);
 const mathDoc=mathjax.document('', {
@@ -181,7 +182,7 @@ const mathDoc=mathjax.document('', {
 const inputs=JSON.parse(require('fs').readFileSync(0,'utf8'));
 const outputs=inputs.map(({tex,display}) => {
   const rendered=adaptor.outerHTML(mathDoc.convert(tex,{display}));
-  if (rendered.includes('mjx-merror')) throw Error('MathJax failed to parse: '+tex);
+  if (/data-mml-node="merror"|data-mjx-error=|merror|mjx-error/.test(rendered)) throw Error('MathJax failed to parse: '+tex);
   const match=rendered.match(/<svg\b[\s\S]*?<\/svg>/);
   if (!match) throw Error('MathJax returned no SVG for: '+tex);
   return match[0];
@@ -568,7 +569,7 @@ a{{color:#245c72;text-decoration:none}}
 .content pre{{white-space:pre-wrap;overflow-wrap:anywhere;font:9pt/1.35 "DejaVu Serif",serif;margin:.1in 0}}
 .content code{{font:8.3pt "DejaVu Sans Mono",monospace}}
 .content .math-svg{{height:auto;max-width:100%;vertical-align:-.25em}}
-.content .math-display{{text-align:center;margin:.12in 0}}
+.content .math-display{{text-align:center;margin:.12in 0;break-before:avoid;page-break-before:avoid;break-inside:avoid;page-break-inside:avoid}}
 .content .math-display .math-svg{{display:block;margin:auto}}
 .content hr{{border:0;border-top:.6pt solid #d5c8a9;margin:.22in 0}}
 </style></head><body>

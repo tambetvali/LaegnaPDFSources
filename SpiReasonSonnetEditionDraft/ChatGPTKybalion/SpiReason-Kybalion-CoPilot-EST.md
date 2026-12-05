@@ -34,17 +34,17 @@ Autori materiaalsed vasted on paigutatud vastava põhimõtte juurde, mitte esita
 
 ## 1. Mentalism — mis on tegelik ja kuidas seda kujutatakse?
 
-> **Kybalion - 1908**
+> **Kybalion — 1908**
 >
 > „Kõik on Mõistus; Universum on mõistuslik.“
 
-> **Materiaalne vaste - autor**
+> **Materiaalne vaste — autor**
 >
 > „Olemasolev on füüsiline teave.“
 
 > **Laegna tõlgendus — autoripõhine parafraas**
 >
-> Iga asja kirjeldus sõltub kohaliku seisundi ja laiema konteksti suhetest. Küsi, mis on füüsiliselt olemas, millist teavet selle kohta saab ning millised kirjeldusosad sõltuvad kasutatavast mudelist. Autori väljend „intersum materiaalne aspekt“ pakub viisi, kuidas käsitleda lokaalsust ja terviklikkust koos; see ei ole katseliselt kinnitatud „teaduse algseadus“.
+> Iga asja kirjeldus sõltub kohaliku seisundi ja laiema konteksti suhetest. Tuleb küsida, mis on füüsiliselt olemas, millist teavet selle kohta saab ning millised kirjeldusosad sõltuvad kasutatavast mudelist. Autori väljend „intersum materiaalne aspekt“ pakub viisi, kuidas käsitleda lokaalsust ja terviklikkust koos; see ei ole katseliselt kinnitatud „teaduse algseadus“.
 
 **Tänapäevane käsitlus.** 1908. aasta väide on metafüüsiline: selle järgi on Mõistus kõige aluseks. Materiaalne vaste nihutab küsimuse teabe füüsilisele kodeerimisele ja kättesaadavusele. Need väited ei ole samaväärsed. Füüsikas ja infoteoorias määratletakse teave seoses olekute, eristatavuse, mõõtmis- või kodeerimisskeemi ning sageli ka süsteemi piiridega. „Füüsiline teave“ ei tähenda iseenesest, et universum on teadvusel või et kogu teave on mõõdetud.
 
@@ -52,7 +52,7 @@ Lõpliku olekuruumiga mudeli korral, kus olekuid tähistab $x$, kodeeringut $E$ 
 
 $$
 I_{\mathrm{obs}}(x;M,E)
-= \text{teave }x\text{ kohta, mis on E korral M-i kaudu taastatav}.
+= \text{teave }x\text{ kohta, mida saab }M\text{-i abil }E\text{ korral taastada}.
 $$
 
 Oluline on ka süsteemi piir. Tervikut võib kujutada võrguna $S=(V,R)$, mille lokaalsed komponendid on $v_i\in V$ ja mille seosed moodustavad $R$. Nii saadakse organiseeritud osade materiaalne mudel, kuid see ei lahenda Mõistuse metafüüsilise staatuse küsimust.
@@ -309,7 +309,7 @@ See definitsioon kirjeldab koonduvust. Sellest ei järeldu, et $L$ on füüsilis
 
 **Tänapäevane käsitlus.** Peatüki väited selle kohta, mida 19. sajandi „tänapäevane teadus“ oli tõestanud, kuuluvad ajaloolisse konteksti ega ole tänapäeva teaduse kokkuvõte. Ainel, energial, elul ja mõistusel on välja kujunenud erialased tähendused; ükski neist ei ole „Kõiksuse“ sünonüüm. Küsimus, kas teadvus taandub füüsikalistele protsessidele, on endiselt filosoofiline ja teaduslik aruteluteema, mitte peatüki sõnavaraga lahendatud probleem.
 
-Üks süsteemide esindus on:
+Üks süsteemi esitus on:
 
 $$
 S=(M,I,O,R),
@@ -488,19 +488,19 @@ Need ütlused seovad põhimõtted tähelepanu, tegevuse ja eneseregulatsiooni pr
 
 Vaatleme inimest, kes õpib keerukat oskust.
 
-> **Materiaalne Kybalion — näitlik parafraas**
+> **Materiaalne lugemine *Kybalionist* — näitlik parafraas**
 >
 > „Olemasolev on füüsiline teave.“
 
 Inimesel on keha, õpikeskkond, tegevused ja tagasiside ning tema soorituses saab mõõta muutusi. Materialistlik mudel võib jälgida harjutamisele kulunud aega, vigu, und ja sooritust, väitmata, et mõõdab reaalsuse ülimat olemust.
 
-> **Laegna Kybalion — näitlik parafraas**
+> **Laegna-põhine lugemine — näitlik parafraas**
 >
 > Kohalik viga ei ole lihtsalt eesmärgi vastand; see annab teavet järgmise paranduse tegemiseks. Korduvad parandused võivad muuta laiema mustri stabiilsemaks.
 
 See tõlgendus lähtub autori huvist eituse, Posetsiooni, kohalike ja globaalsete seoste ning eesmärgiloogika vastu. Tegemist on tõlgendusega, mitte üldtunnustatud teadusseadusega. Eriti oluline on säilitada „eituse“ ja „Posetsiooni“ Laegna-põhised määratlused, mitte asendada neid selgituseta tavapärase loogilise eitusega.
 
-> **Tänapäevane Kybalion — mudeli väide**
+> **Tänapäevane mudelisõnastus**
 >
 > „Mõõdetud harjutamisprotsess muudab sooritust tagasiside kaudu kindlaksmääratud tingimustel.“
 
@@ -518,9 +518,9 @@ See on optimeerimises levinud kuju, mitte inimese õppimise täielik teooria. Te
 
 # VI. Laegna/SpiReasoni süntees
 
-Eelmistes käsitlustes võrreldakse iga hermeetilist põhimõtet autori materiaalse vaste ja tänapäevase mudeliga. Selles osas vaadeldakse Laegna/SpiReasoni laiemaid motiive, mis neid võrdlusi seovad: käsitluse ulatust, sfääre, terviku ja osa suhet, mõõdetavaid omadusi, muutumist, põhjuslikkust, sümboolseid kategooriaid ning mudelite koostamise korda. Need on tõlgenduslikud seosed, mitte väited, et 1908. aasta autorid tundsid Laegnat või ennetasid tänapäeva teadust.
+Eelmistes osades võrreldi iga hermeetilist põhimõtet autori materiaalse vaste ja tänapäevase mudeliga. Selles osas vaadeldakse Laegna/SpiReasoni laiemaid motiive, mis neid võrdlusi seovad: käsitluse ulatust, sfääre, terviku ja osa suhet, mõõdetavaid omadusi, muutumist, põhjuslikkust, sümboolseid kategooriaid ning mudelite koostamise korda. Need on tõlgenduslikud seosed, mitte väited, et 1908. aasta autorid tundsid Laegnat või ennetasid tänapäeva teadust.
 
-## 1. Kolm tasandit, mitte suletud maailmad
+## 1. Kolm kirjeldustasandit, mitte eraldiseisvad maailmad
 
 VIII peatükis liigitatakse kogemus füüsiliseks, mentaalseks ja vaimseks. Ühes Laegna/SpiReasoni tõlgenduses seostatakse need kategooriad sümbolitega Z, X ja Y:
 
@@ -540,7 +540,7 @@ Kybalion kirjeldab tasandeid kattuvate ja mõtlemist hõlbustavate kategooriaten
 
 Sfäär võib tähistada käsitluse ulatust või kirjeldustasandit, olemata sõna otseses mõttes ruumis asuv kest. Üht süsteemi saab kirjeldada eri tasanditel: inimesena, kogukonnana, ökosüsteemina, planeedina või üksikasjalikumal bioloogilisel või füüsikalisel skaalal. Need kirjeldused võivad üksteist mõjutada, olemata üksteisele taandatavad.
 
-Olgu $s$ skaala parameeter ja $X_s$ süsteemi kirjeldus sellel skaalal. Mitmekordseid käsitlusulatuseid võib esitada nii:
+Olgu $s$ skaala parameeter ja $X_s$ süsteemi kirjeldus sellel skaalal. Skaala väärtuste geomeetrilist jada võib esitada nii:
 
 $$
 s_k=s_0b^k,\qquad k\in\mathbb{Z},\quad b>1
@@ -562,7 +562,7 @@ $$
 
 neljakordsed skaalamuutused võrdseteks sammudeks. Pöördteisendus $s/s_0\mapsto s_0/s$ teisendab $u$ väärtuseks $-u$. See on valitud matemaatilise mudeli täpne omadus. Mudelis võib see kujutada sisemise ja välimise ulatuse paari, kuid ei tõesta universumi neljakordset sümmeetriat.
 
-Autori nelja sümboli süsteem seostab ka I/O/A/E-d elementide kujunditega, näiteks kivi, vee, õhu ja tulega. See võib toimida isikliku sümboolse või mnemoonilise süsteemina. Seda ei tohiks esitada universaalse ajaloolise käsitlusena viikingite, norralaste või muude rahvaste kohta: Vana-Kreeka elementide skeemidel ja Põhja-Euroopa kosmoloogiatel on eri ajalugu ning nende kultuuridevaheline seostamine vajab konkreetseid allikaid.
+Autori nelja sümboli süsteem seostab ka sümbolid I/O/A/E elementide kujunditega, näiteks kivi, vee, õhu ja tulega. See võib toimida isikliku sümboolse või mnemoonilise süsteemina. Seda ei tohiks esitada universaalse ajaloolise käsitlusena viikingite, norralaste või muude rahvaste kohta: Vana-Kreeka elementide skeemidel ja Põhja-Euroopa kosmoloogiatel on eri ajalugu ning nende kultuuridevaheline seostamine vajab konkreetseid allikaid.
 
 Liikumine suunas $s\to0$ või $s\to\infty$ võib kirjeldada matemaatilise parameetri piirile lähenemist. See ei näita, et looduses leidub suvaliselt väikseid või lõpmata suuri objekte või vaimne tasand. Piirväärtusel on mõte vaid siis, kui funktsioon, jada, määramispiirkond ja koonduvuse tingimus on määratletud. Korduvate piirväärtuste järjekord võib tulemust muuta; sõna „piir“ kordamine ei defineeri tehet.
 
@@ -602,7 +602,7 @@ Varjatud olemuse üle arutledes tuleb tähele panna kaht loogilist probleemi:
 1. **Eitamise probleem:** vaatlused ei pruugi õigustada universaalset väidet, et midagi varjatut pole olemas.
 2. **Definitsiooni probleem:** definitsioonide kombineerimisel saadud tunnus võib olla nende definitsioonide tekitatud artefakt, mitte sõltumatult avastatud nähtus.
 
-Inimene võib väljendada sisemist kogemust kõne, käitumise, kirjutamise, kunsti või muu vaadeldava kaudu. Nii muutuvad mõned kogemuse tahud tõlgendatavaks ja uuritavaks. Ometi ei muutu subjektiivne kogemus täielikult läbipaistvaks ega taandu automaatselt väljast mõõdetavaks objektiks. Teadvuse ja hinge olemus jääb tõeliseks filosoofiliseks piiriks; selle tunnistamine ei muuda teaduslikke meetodeid müstiliseks.
+Inimene võib väljendada sisemist kogemust kõne, käitumise, kirjutamise, kunsti või muude vaadeldavate väljundite kaudu. Nii muutuvad mõned kogemuse tahud tõlgendatavaks ja uuritavaks. Ometi ei muutu subjektiivne kogemus täielikult läbipaistvaks ega taandu automaatselt väljast mõõdetavaks objektiks. Teadvuse ja hinge olemus jääb tõeliseks filosoofiliseks piiriks; selle tunnistamine ei muuda teaduslikke meetodeid müstiliseks.
 
 ## 5. Polaarsus, vastandamine ja eristuste tegemine
 
@@ -646,7 +646,7 @@ Kybalioni väide, et juhus on vaid nimi tundmata seadusele, on tugevam kui see, 
 
 ## 8. Vibratsioon, arv ja füüsiline mõõtmine
 
-„Vibratsioon“ võib tähistada füüsikalist võnkumist, lainet, perioodilist signaali, meeleolu metafoori või vaimset kujundit. Neid tähendusi ei tohiks segi ajada. Sagedus on määratletud perioodilise protsessi kordumiskiirus ja selle ühik on pöördaja. Objekt ega abstraktne arv ei ole seetõttu veel sagedus.
+„Vibratsioon“ võib tähistada füüsikalist võnkumist, lainet, perioodilist signaali, meeleolu metafoori või vaimset kujundit. Neid tähendusi ei tohiks segi ajada. Sagedus on määratletud perioodilise protsessi kordumiskiirus; selle SI-ühik herts võrdub sekundi pöördväärtusega. Objekt ega abstraktne arv ei ole seetõttu veel sagedus.
 
 Laine kiiruse $v$, sageduse $f$ ja lainepikkuse $\lambda$ vahel kehtib seos:
 
@@ -842,7 +842,7 @@ Selle raamatu mis tahes väite puhul küsi:
 2. Mis liiki väide see on: ajalookirjeldus, metafüüsiline seisukoht, määratlus, matemaatiline samasus, analoogia, hüpotees või empiiriline tulemus?
 3. Mis on väite käsitlusala: objekt, muutujad, skaalad, ühikud, kuupäevad ja piirid?
 4. Milline tõendusmaterjal võiks hinnangut muuta ja milline vaatlus läheks väitega vastuollu?
-5. Mida tulemus ei näita? Kas diagrammi, koodi simulatsiooni, matemaatilist mudelit või sõnalist sarnasust peetakse ekslikult looduse mõõdetud omaduseks?
+5. Mida tulemus ei näita? Kas diagrammi, koodisimulatsiooni, matemaatilist mudelit või sõnalist sarnasust peetakse ekslikult looduse mõõdetud omaduseks?
 
 Kui väite liik pole ilmne, kasuta järgmisi märgiseid:
 
@@ -854,11 +854,11 @@ Kui väite liik pole ilmne, kasuta järgmisi märgiseid:
 - **[HÜPOTEES]** Väide on piisavalt konkreetne, et sellest saaks tuletada seda toetavaid või nõrgendavaid vaatlusi.
 - **[TÕENDUSMATERJAL]** Esitatud on hüpoteesiga seotud vaatlus ning kirjeldatud meetodit ja piiranguid.
 - **[AVATUD / METAFÜÜSILINE]** Eristavat empiirilist katset pole määratletud.
-- **[INSENERTEHNILINE - VALIDEERIMATA]** Ettepanek pole läbinud praktiliseks või ohutuskriitiliseks kasutamiseks vajalikku sõltumatut kontrolli ega ohutushindamist.
+- **[INSENERTEHNILINE — VALIDEERIMATA]** Ettepanek pole läbinud praktiliseks või ohutuskriitiliseks kasutamiseks vajalikku sõltumatut kontrolli ega ohutushindamist.
 
 Ära tõsta [ANALOOGIAT] vaikimisi [TÕENDUSMATERJALIKS]. Matemaatiline tõestus kinnitab tulemust eelduste piires; see ei tõesta automaatselt, et eeldused kirjeldavad füüsilist universumit. Simulatsioon näitab rakendatud reeglite ja sisendite tagajärgi, mitte sõltumatut tõendusmaterjali nende reeglite paikapidavuse kohta.
 
-## 4. Lühike katsematriits
+## 4. Lühike testimaatriks
 
 | Ettepanek | Minimaalsed määratlused | Seda toetav tõendusmaterjal | Tulemus, mis ettepanekut nõrgendaks |
 |---|---|---|---|
